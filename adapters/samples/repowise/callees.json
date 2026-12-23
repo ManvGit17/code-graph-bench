@@ -1,0 +1,21 @@
+{
+ "symbol": "shop/checkout.py::checkout",
+ "raw": {
+  "calls": [
+   {
+    "tool": "get_context",
+    "args": {
+     "targets": [
+      "shop/checkout.py::checkout"
+     ],
+     "include": [
+      "callees"
+     ]
+    },
+    "reply": "{\"targets\":{\"shop/checkout.py::checkout\":{\"type\":\"symbol\",\"docs\":{\"name\":\"checkout\",\"kind\":\"function\",\"file_path\":\"shop/checkout.py\",\"qualified_name\":\"shop.checkout.checkout\",\"signature\":\"def checkout(items, discount: Discount)\",\"file_summary\":\"`checkout.py` defines `format_receipt` and `checkout`. It is imported by `tests/test_checkout.py`.\",\"used_by\":[\"tests/test_checkout.py\"]},\"hotspot\":false,\"callees\":[{\"symbol_id\":\"shop/checkout.py::format_receipt\",\"name\":\"format_receipt\",\"kind\":\"function\",\"file\":\"shop/checkout.py\",\"line\":8,\"confidence\":0.95,\"edge_type\":\"calls\",\"via\":\"same_file\"},{\"symbol_id\":\"shop/util.py::clamp\",\"name\":\"clamp\",\"kind\":\"function\",\"file\":\"shop/util.py\",\"line\":4,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"import_scoped\"},{\"symbol_id\":\"shop/discounts.py::Discount::apply\",\"name\":\"apply\",\"kind\":\"method\",\"file\":\"shop/discounts.py\",\"line\":5,\"confidence\":0.88,\"edge_type\":\"calls\",\"via\":\"receiver_typed_import\"}]}},\"_meta\":{\"index_scope\":{\"run_mode\":\"standard\",\"content_provenance\":\"template\",\"git_tier\":\"full\",\"status\":\"degraded\",\"degraded_analyses\":[\"No git commits here, so hotspots, ownership and decisions are empty. Commit this folder to git, then run repowise update.\"]},\"semantic_search\":false}}"
+   }
+  ],
+  "target": "shop/checkout.py::checkout",
+  "seconds": 0.058
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "symbol": "shop/pricing.py::subtotal",
+ "raw": {
+  "calls": [
+   {
+    "tool": "graph tests",
+    "args": "shop.pricing.subtotal",
+    "exit": 0,
+    "reply": "shop.pricing.subtotal  shop/pricing.py:6\n  0.90  import          tests.test_checkout.CheckoutTest.test_subtotal  tests/test_checkout.py:13\n",
+    "stderr": ""
+   }
+  ],
+  "seconds": 1.681
+ }
+}

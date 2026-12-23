@@ -1,0 +1,19 @@
+{
+ "symbol": "shop/util.py::clamp",
+ "raw": {
+  "calls": [
+   {
+    "tool": "query_graph_tool",
+    "args": {
+     "pattern": "callers_of",
+     "repo_root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+     "max_results": 100000,
+     "target": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/util.py::clamp"
+    },
+    "reply": "{\"status\":\"ok\",\"pattern\":\"callers_of\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/util.py::clamp\",\"description\":\"Find all functions that call a given function\",\"summary\":\"Found 2 call site(s) across 2 node(s) for callers_of('D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/util.py::clamp')\",\"result_count\":2,\"results_omitted\":0,\"results\":[{\"id\":3,\"kind\":\"Function\",\"name\":\"checkout\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/checkout.py::checkout\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/checkout.py\",\"line_start\":12,\"line_end\":15,\"language\":\"python\",\"parent_name\":null,\"is_test\":false,\"call_site\":{\"line\":15}},{\"id\":8,\"kind\":\"Function\",\"name\":\"apply\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/discounts.py::HalfOff.apply\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/discounts.py\",\"line_start\":10,\"line_end\":11,\"language\":\"python\",\"parent_name\":\"HalfOff\",\"is_test\":false,\"call_site\":{\"line\":11}}],\"edges\":[{\"id\":10,\"kind\":\"CALLS\",\"source\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/checkout.py::checkout\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/util.py::clamp\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/checkout.py\",\"line\":15,\"confidence\":1.0,\"confidence_tier\":\"EXTRACTED\"},{\"id\":18,\"kind\":\"CALLS\",\"source\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/discounts.py::HalfOff.apply\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/util.py::clamp\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/discounts.py\",\"line\":11,\"confidence\":1.0,\"confidence_tier\":\"EXTRACTED\"}],\"distinct_nodes\":2,\"resolution_split\":{\"direct\":2,\"unresolved\":0},\"_graph\":{\"updated_at\":\"2026-12-18T23:53:36\",\"age_seconds\":5}}"
+   }
+  ],
+  "root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+  "seconds": 0.007
+ }
+}

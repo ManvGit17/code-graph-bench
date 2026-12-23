@@ -1,0 +1,27 @@
+{
+ "symbol": "shop/util.py::clamp",
+ "raw": {
+  "calls": [
+   {
+    "tool": "serena_repl",
+    "args": {
+     "code": "s.lsp.find_referencing_symbols('clamp', 'shop/util.py')",
+     "session": "d955fd72"
+    },
+    "reply": "{\"shop\\\\checkout.py\": {\"File\": [{\"name_path\": \"checkout\", \"body_location\": {\"start_line\": 0, \"end_line\": 16}, \"content_around_reference\": \"...   1:from .discounts import Discount\\n  >   2:from .util import clamp as limit\\n...   3:from .util import logged\"}]}, \"shop\\\\discounts.py\": {\"File\": [{\"name_path\": \"discounts\", \"body_location\": {\"start_line\": 0, \"end_line\": 12}, \"content_around_reference\": \"  >   0:from .util import clamp\\n...   1:\"}], \"Method\": [{\"name_path\": \"HalfOff/apply\", \"body_location\": {\"start_line\": 9, \"end_line\": 10}, \"content_around_reference\": \"...   9:    def apply(self, total):\\n  >  10:        return clamp(total / 2)\\n...  11:\"}]}}"
+   }
+  ],
+  "import_lines": {
+   "shop/checkout.py": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "shop/discounts.py": [
+    1
+   ]
+  },
+  "seconds": 0.109
+ }
+}

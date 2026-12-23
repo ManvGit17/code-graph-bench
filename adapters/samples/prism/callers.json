@@ -1,0 +1,15 @@
+{
+ "symbol": "shop/util.py::clamp",
+ "raw": {
+  "calls": [
+   {
+    "tool": "graph callers",
+    "args": "shop.util.clamp",
+    "exit": 0,
+    "reply": "shop.util.clamp  shop/util.py:4\n  0.90  import          shop.checkout.checkout  shop/checkout.py:15\n  0.90  import          shop.discounts.HalfOff.apply  shop/discounts.py:11\n",
+    "stderr": ""
+   }
+  ],
+  "seconds": 1.663
+ }
+}

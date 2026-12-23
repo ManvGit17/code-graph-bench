@@ -1,0 +1,19 @@
+{
+ "symbol": "shop/pricing.py::subtotal",
+ "raw": {
+  "calls": [
+   {
+    "tool": "query_graph_tool",
+    "args": {
+     "pattern": "tests_for",
+     "repo_root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+     "max_results": 100000,
+     "target": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/pricing.py::subtotal"
+    },
+    "reply": "{\"status\":\"ok\",\"pattern\":\"tests_for\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/pricing.py::subtotal\",\"description\":\"Find all tests for a given function or class\",\"summary\":\"Found 1 result(s) for tests_for('D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/shop/pricing.py::subtotal'); 1 of them guesses (see inferred_by)\",\"result_count\":1,\"results_omitted\":0,\"results\":[{\"id\":23,\"kind\":\"Test\",\"name\":\"test_subtotal\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/tests/test_checkout.py::CheckoutTest.test_subtotal\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/tests/test_checkout.py\",\"line_start\":12,\"line_end\":13,\"language\":\"python\",\"parent_name\":\"CheckoutTest\",\"is_test\":true,\"indirect\":false,\"inferred_by\":\"naming_convention\"}],\"edges\":[],\"_graph\":{\"updated_at\":\"2026-12-18T23:53:36\",\"age_seconds\":4}}"
+   }
+  ],
+  "root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+  "seconds": 0.007
+ }
+}

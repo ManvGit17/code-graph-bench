@@ -1,0 +1,15 @@
+{
+ "symbol": "shop/checkout.py::checkout",
+ "raw": {
+  "calls": [
+   {
+    "tool": "graph callees",
+    "args": "shop.checkout.checkout",
+    "exit": 0,
+    "reply": "shop.checkout.checkout  shop/checkout.py:12\n  0.95  same_file       shop.checkout.format_receipt  shop/checkout.py:15\n  0.90  import          shop.pricing.subtotal  shop/checkout.py:13\n  0.90  import          shop.util.clamp  shop/checkout.py:15\n",
+    "stderr": ""
+   }
+  ],
+  "seconds": 1.833
+ }
+}

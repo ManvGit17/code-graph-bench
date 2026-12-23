@@ -1,0 +1,21 @@
+{
+ "symbol": "shop/util.py::clamp",
+ "raw": {
+  "calls": [
+   {
+    "tool": "get_context",
+    "args": {
+     "targets": [
+      "shop/util.py::clamp"
+     ],
+     "include": [
+      "callers"
+     ]
+    },
+    "reply": "{\"targets\":{\"shop/util.py::clamp\":{\"type\":\"symbol\",\"docs\":{\"name\":\"clamp\",\"kind\":\"function\",\"file_path\":\"shop/util.py\",\"qualified_name\":\"shop.util.clamp\",\"signature\":\"def clamp(value)\",\"file_summary\":\"`util.py` defines `clamp` and `logged`. It is imported by `shop/checkout.py` and `shop/discounts.py`.\",\"used_by\":[\"shop/discounts.py\",\"shop/checkout.py\"]},\"hotspot\":false,\"callers\":[{\"symbol_id\":\"shop/checkout.py::checkout\",\"name\":\"checkout\",\"kind\":\"function\",\"file\":\"shop/checkout.py\",\"line\":12,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"import_scoped\",\"call_line\":15,\"text\":\"return format_receipt(limit(total))\"},{\"symbol_id\":\"shop/discounts.py::HalfOff::apply\",\"name\":\"apply\",\"kind\":\"method\",\"file\":\"shop/discounts.py\",\"line\":10,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"import_scoped\",\"call_line\":11,\"text\":\"return clamp(total / 2)\"}]}},\"_meta\":{\"index_scope\":{\"run_mode\":\"standard\",\"content_provenance\":\"template\",\"git_tier\":\"full\",\"status\":\"degraded\",\"degraded_analyses\":[\"No git commits here, so hotspots, ownership and decisions are empty. Commit this folder to git, then run repowise update.\"]},\"semantic_search\":false}}"
+   }
+  ],
+  "target": "shop/util.py::clamp",
+  "seconds": 0.043
+ }
+}
