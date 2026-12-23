@@ -1,0 +1,6 @@
+{
+  "name": "cgb-fixture",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test test/checkout.test.ts" }
+}

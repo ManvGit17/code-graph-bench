@@ -1,0 +1,589 @@
+{
+  "conventions": {
+    "ids": "<path relative to the language folder>::<qualified name>",
+    "calls": "Source-level function-to-function calls between the listed functions. Constructors, record accessors, library calls and module-level code are left out.",
+    "dispatch": "A virtual call points at the declared type's method. The override that runs is listed under may_dispatch_to and is not part of callers/callees.",
+    "decorator": "A call to a decorated function points at the function itself; the decorator is not a caller.",
+    "impact_depth2": "Callers, and callers of callers.",
+    "tests_covering": "Tests from which the function is reachable through calls, at any depth."
+  },
+  "languages": {
+    "python": {
+      "functions": [
+        "shop/checkout.py::checkout",
+        "shop/checkout.py::format_receipt",
+        "shop/discounts.py::Discount.apply",
+        "shop/discounts.py::HalfOff.apply",
+        "shop/pricing.py::line_total",
+        "shop/pricing.py::subtotal",
+        "shop/report.py::Report.apply",
+        "shop/util.py::clamp",
+        "shop/util.py::logged",
+        "tests/test_checkout.py::CheckoutTest.test_checkout_half_off",
+        "tests/test_checkout.py::CheckoutTest.test_subtotal"
+      ],
+      "tests": [
+        "tests/test_checkout.py::CheckoutTest.test_checkout_half_off",
+        "tests/test_checkout.py::CheckoutTest.test_subtotal"
+      ],
+      "calls": [
+        {
+          "from": "shop/pricing.py::subtotal",
+          "to": "shop/pricing.py::line_total",
+          "kind": "direct"
+        },
+        {
+          "from": "shop/discounts.py::HalfOff.apply",
+          "to": "shop/util.py::clamp",
+          "kind": "direct"
+        },
+        {
+          "from": "shop/checkout.py::checkout",
+          "to": "shop/pricing.py::subtotal",
+          "kind": "re-export alias"
+        },
+        {
+          "from": "shop/checkout.py::checkout",
+          "to": "shop/discounts.py::Discount.apply",
+          "kind": "dynamic dispatch (declared target)"
+        },
+        {
+          "from": "shop/checkout.py::checkout",
+          "to": "shop/util.py::clamp",
+          "kind": "import alias"
+        },
+        {
+          "from": "shop/checkout.py::checkout",
+          "to": "shop/checkout.py::format_receipt",
+          "kind": "decorated function"
+        },
+        {
+          "from": "tests/test_checkout.py::CheckoutTest.test_checkout_half_off",
+          "to": "shop/checkout.py::checkout",
+          "kind": "direct"
+        },
+        {
+          "from": "tests/test_checkout.py::CheckoutTest.test_subtotal",
+          "to": "shop/pricing.py::subtotal",
+          "kind": "re-export alias"
+        }
+      ],
+      "may_dispatch_to": [
+        {
+          "from": "shop/checkout.py::checkout",
+          "declared": "shop/discounts.py::Discount.apply",
+          "also": "shop/discounts.py::HalfOff.apply"
+        }
+      ],
+      "answers": {
+        "shop/checkout.py::checkout": {
+          "callers": [
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off"
+          ],
+          "callees": [
+            "shop/checkout.py::format_receipt",
+            "shop/discounts.py::Discount.apply",
+            "shop/pricing.py::subtotal",
+            "shop/util.py::clamp"
+          ],
+          "impact_depth2": [
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off"
+          ],
+          "tests_covering": [
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off"
+          ]
+        },
+        "shop/checkout.py::format_receipt": {
+          "callers": [
+            "shop/checkout.py::checkout"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "shop/checkout.py::checkout",
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off"
+          ],
+          "tests_covering": [
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off"
+          ]
+        },
+        "shop/discounts.py::Discount.apply": {
+          "callers": [
+            "shop/checkout.py::checkout"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "shop/checkout.py::checkout",
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off"
+          ],
+          "tests_covering": [
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off"
+          ]
+        },
+        "shop/discounts.py::HalfOff.apply": {
+          "callers": [],
+          "callees": [
+            "shop/util.py::clamp"
+          ],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "shop/pricing.py::line_total": {
+          "callers": [
+            "shop/pricing.py::subtotal"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "shop/checkout.py::checkout",
+            "shop/pricing.py::subtotal",
+            "tests/test_checkout.py::CheckoutTest.test_subtotal"
+          ],
+          "tests_covering": [
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off",
+            "tests/test_checkout.py::CheckoutTest.test_subtotal"
+          ]
+        },
+        "shop/pricing.py::subtotal": {
+          "callers": [
+            "shop/checkout.py::checkout",
+            "tests/test_checkout.py::CheckoutTest.test_subtotal"
+          ],
+          "callees": [
+            "shop/pricing.py::line_total"
+          ],
+          "impact_depth2": [
+            "shop/checkout.py::checkout",
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off",
+            "tests/test_checkout.py::CheckoutTest.test_subtotal"
+          ],
+          "tests_covering": [
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off",
+            "tests/test_checkout.py::CheckoutTest.test_subtotal"
+          ]
+        },
+        "shop/report.py::Report.apply": {
+          "callers": [],
+          "callees": [],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "shop/util.py::clamp": {
+          "callers": [
+            "shop/checkout.py::checkout",
+            "shop/discounts.py::HalfOff.apply"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "shop/checkout.py::checkout",
+            "shop/discounts.py::HalfOff.apply",
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off"
+          ],
+          "tests_covering": [
+            "tests/test_checkout.py::CheckoutTest.test_checkout_half_off"
+          ]
+        },
+        "shop/util.py::logged": {
+          "callers": [],
+          "callees": [],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "tests/test_checkout.py::CheckoutTest.test_checkout_half_off": {
+          "callers": [],
+          "callees": [
+            "shop/checkout.py::checkout"
+          ],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "tests/test_checkout.py::CheckoutTest.test_subtotal": {
+          "callers": [],
+          "callees": [
+            "shop/pricing.py::subtotal"
+          ],
+          "impact_depth2": [],
+          "tests_covering": []
+        }
+      }
+    },
+    "typescript": {
+      "functions": [
+        "src/checkout.ts::checkout",
+        "src/checkout.ts::formatReceipt",
+        "src/discounts.ts::Discount.apply",
+        "src/discounts.ts::HalfOff.apply",
+        "src/pricing.ts::lineTotal",
+        "src/pricing.ts::subtotal",
+        "src/report.ts::Report.apply",
+        "src/util.ts::clamp",
+        "test/checkout.test.ts::testCheckoutHalfOff",
+        "test/checkout.test.ts::testSubtotal"
+      ],
+      "tests": [
+        "test/checkout.test.ts::testCheckoutHalfOff",
+        "test/checkout.test.ts::testSubtotal"
+      ],
+      "calls": [
+        {
+          "from": "src/pricing.ts::subtotal",
+          "to": "src/pricing.ts::lineTotal",
+          "kind": "direct"
+        },
+        {
+          "from": "src/discounts.ts::HalfOff.apply",
+          "to": "src/util.ts::clamp",
+          "kind": "direct"
+        },
+        {
+          "from": "src/checkout.ts::checkout",
+          "to": "src/pricing.ts::subtotal",
+          "kind": "re-export alias"
+        },
+        {
+          "from": "src/checkout.ts::checkout",
+          "to": "src/discounts.ts::Discount.apply",
+          "kind": "dynamic dispatch (declared target)"
+        },
+        {
+          "from": "src/checkout.ts::checkout",
+          "to": "src/util.ts::clamp",
+          "kind": "import alias"
+        },
+        {
+          "from": "src/checkout.ts::checkout",
+          "to": "src/checkout.ts::formatReceipt",
+          "kind": "direct"
+        },
+        {
+          "from": "test/checkout.test.ts::testCheckoutHalfOff",
+          "to": "src/checkout.ts::checkout",
+          "kind": "direct"
+        },
+        {
+          "from": "test/checkout.test.ts::testSubtotal",
+          "to": "src/pricing.ts::subtotal",
+          "kind": "re-export alias"
+        }
+      ],
+      "may_dispatch_to": [
+        {
+          "from": "src/checkout.ts::checkout",
+          "declared": "src/discounts.ts::Discount.apply",
+          "also": "src/discounts.ts::HalfOff.apply"
+        }
+      ],
+      "answers": {
+        "src/checkout.ts::checkout": {
+          "callers": [
+            "test/checkout.test.ts::testCheckoutHalfOff"
+          ],
+          "callees": [
+            "src/checkout.ts::formatReceipt",
+            "src/discounts.ts::Discount.apply",
+            "src/pricing.ts::subtotal",
+            "src/util.ts::clamp"
+          ],
+          "impact_depth2": [
+            "test/checkout.test.ts::testCheckoutHalfOff"
+          ],
+          "tests_covering": [
+            "test/checkout.test.ts::testCheckoutHalfOff"
+          ]
+        },
+        "src/checkout.ts::formatReceipt": {
+          "callers": [
+            "src/checkout.ts::checkout"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "src/checkout.ts::checkout",
+            "test/checkout.test.ts::testCheckoutHalfOff"
+          ],
+          "tests_covering": [
+            "test/checkout.test.ts::testCheckoutHalfOff"
+          ]
+        },
+        "src/discounts.ts::Discount.apply": {
+          "callers": [
+            "src/checkout.ts::checkout"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "src/checkout.ts::checkout",
+            "test/checkout.test.ts::testCheckoutHalfOff"
+          ],
+          "tests_covering": [
+            "test/checkout.test.ts::testCheckoutHalfOff"
+          ]
+        },
+        "src/discounts.ts::HalfOff.apply": {
+          "callers": [],
+          "callees": [
+            "src/util.ts::clamp"
+          ],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "src/pricing.ts::lineTotal": {
+          "callers": [
+            "src/pricing.ts::subtotal"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "src/checkout.ts::checkout",
+            "src/pricing.ts::subtotal",
+            "test/checkout.test.ts::testSubtotal"
+          ],
+          "tests_covering": [
+            "test/checkout.test.ts::testCheckoutHalfOff",
+            "test/checkout.test.ts::testSubtotal"
+          ]
+        },
+        "src/pricing.ts::subtotal": {
+          "callers": [
+            "src/checkout.ts::checkout",
+            "test/checkout.test.ts::testSubtotal"
+          ],
+          "callees": [
+            "src/pricing.ts::lineTotal"
+          ],
+          "impact_depth2": [
+            "src/checkout.ts::checkout",
+            "test/checkout.test.ts::testCheckoutHalfOff",
+            "test/checkout.test.ts::testSubtotal"
+          ],
+          "tests_covering": [
+            "test/checkout.test.ts::testCheckoutHalfOff",
+            "test/checkout.test.ts::testSubtotal"
+          ]
+        },
+        "src/report.ts::Report.apply": {
+          "callers": [],
+          "callees": [],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "src/util.ts::clamp": {
+          "callers": [
+            "src/checkout.ts::checkout",
+            "src/discounts.ts::HalfOff.apply"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "src/checkout.ts::checkout",
+            "src/discounts.ts::HalfOff.apply",
+            "test/checkout.test.ts::testCheckoutHalfOff"
+          ],
+          "tests_covering": [
+            "test/checkout.test.ts::testCheckoutHalfOff"
+          ]
+        },
+        "test/checkout.test.ts::testCheckoutHalfOff": {
+          "callers": [],
+          "callees": [
+            "src/checkout.ts::checkout"
+          ],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "test/checkout.test.ts::testSubtotal": {
+          "callers": [],
+          "callees": [
+            "src/pricing.ts::subtotal"
+          ],
+          "impact_depth2": [],
+          "tests_covering": []
+        }
+      }
+    },
+    "java": {
+      "functions": [
+        "src/main/java/shop/Checkout.java::Checkout.checkout",
+        "src/main/java/shop/Checkout.java::Checkout.formatReceipt",
+        "src/main/java/shop/Discount.java::Discount.apply",
+        "src/main/java/shop/HalfOff.java::HalfOff.apply",
+        "src/main/java/shop/Pricing.java::Pricing.lineTotal",
+        "src/main/java/shop/Pricing.java::Pricing.subtotal",
+        "src/main/java/shop/Report.java::Report.apply",
+        "src/main/java/shop/Util.java::Util.clamp",
+        "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff",
+        "src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal"
+      ],
+      "tests": [
+        "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff",
+        "src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal"
+      ],
+      "calls": [
+        {
+          "from": "src/main/java/shop/Pricing.java::Pricing.subtotal",
+          "to": "src/main/java/shop/Pricing.java::Pricing.lineTotal",
+          "kind": "direct"
+        },
+        {
+          "from": "src/main/java/shop/HalfOff.java::HalfOff.apply",
+          "to": "src/main/java/shop/Util.java::Util.clamp",
+          "kind": "static import"
+        },
+        {
+          "from": "src/main/java/shop/Checkout.java::Checkout.checkout",
+          "to": "src/main/java/shop/Pricing.java::Pricing.subtotal",
+          "kind": "direct"
+        },
+        {
+          "from": "src/main/java/shop/Checkout.java::Checkout.checkout",
+          "to": "src/main/java/shop/Discount.java::Discount.apply",
+          "kind": "dynamic dispatch (declared target)"
+        },
+        {
+          "from": "src/main/java/shop/Checkout.java::Checkout.checkout",
+          "to": "src/main/java/shop/Util.java::Util.clamp",
+          "kind": "direct"
+        },
+        {
+          "from": "src/main/java/shop/Checkout.java::Checkout.checkout",
+          "to": "src/main/java/shop/Checkout.java::Checkout.formatReceipt",
+          "kind": "direct"
+        },
+        {
+          "from": "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff",
+          "to": "src/main/java/shop/Checkout.java::Checkout.checkout",
+          "kind": "direct"
+        },
+        {
+          "from": "src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal",
+          "to": "src/main/java/shop/Pricing.java::Pricing.subtotal",
+          "kind": "direct"
+        }
+      ],
+      "may_dispatch_to": [
+        {
+          "from": "src/main/java/shop/Checkout.java::Checkout.checkout",
+          "declared": "src/main/java/shop/Discount.java::Discount.apply",
+          "also": "src/main/java/shop/HalfOff.java::HalfOff.apply"
+        }
+      ],
+      "answers": {
+        "src/main/java/shop/Checkout.java::Checkout.checkout": {
+          "callers": [
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff"
+          ],
+          "callees": [
+            "src/main/java/shop/Checkout.java::Checkout.formatReceipt",
+            "src/main/java/shop/Discount.java::Discount.apply",
+            "src/main/java/shop/Pricing.java::Pricing.subtotal",
+            "src/main/java/shop/Util.java::Util.clamp"
+          ],
+          "impact_depth2": [
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff"
+          ],
+          "tests_covering": [
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff"
+          ]
+        },
+        "src/main/java/shop/Checkout.java::Checkout.formatReceipt": {
+          "callers": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout",
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff"
+          ],
+          "tests_covering": [
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff"
+          ]
+        },
+        "src/main/java/shop/Discount.java::Discount.apply": {
+          "callers": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout",
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff"
+          ],
+          "tests_covering": [
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff"
+          ]
+        },
+        "src/main/java/shop/HalfOff.java::HalfOff.apply": {
+          "callers": [],
+          "callees": [
+            "src/main/java/shop/Util.java::Util.clamp"
+          ],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "src/main/java/shop/Pricing.java::Pricing.lineTotal": {
+          "callers": [
+            "src/main/java/shop/Pricing.java::Pricing.subtotal"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout",
+            "src/main/java/shop/Pricing.java::Pricing.subtotal",
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal"
+          ],
+          "tests_covering": [
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff",
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal"
+          ]
+        },
+        "src/main/java/shop/Pricing.java::Pricing.subtotal": {
+          "callers": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout",
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal"
+          ],
+          "callees": [
+            "src/main/java/shop/Pricing.java::Pricing.lineTotal"
+          ],
+          "impact_depth2": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout",
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff",
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal"
+          ],
+          "tests_covering": [
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff",
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal"
+          ]
+        },
+        "src/main/java/shop/Report.java::Report.apply": {
+          "callers": [],
+          "callees": [],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "src/main/java/shop/Util.java::Util.clamp": {
+          "callers": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout",
+            "src/main/java/shop/HalfOff.java::HalfOff.apply"
+          ],
+          "callees": [],
+          "impact_depth2": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout",
+            "src/main/java/shop/HalfOff.java::HalfOff.apply",
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff"
+          ],
+          "tests_covering": [
+            "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff"
+          ]
+        },
+        "src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff": {
+          "callers": [],
+          "callees": [
+            "src/main/java/shop/Checkout.java::Checkout.checkout"
+          ],
+          "impact_depth2": [],
+          "tests_covering": []
+        },
+        "src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal": {
+          "callers": [],
+          "callees": [
+            "src/main/java/shop/Pricing.java::Pricing.subtotal"
+          ],
+          "impact_depth2": [],
+          "tests_covering": []
+        }
+      }
+    }
+  }
+}
