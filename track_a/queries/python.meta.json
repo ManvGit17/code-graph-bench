@@ -1,0 +1,41 @@
+{
+  "questions": 2368,
+  "seed": 20261219,
+  "sha256": "3c7777aec0dbff4bf9c02edd5b3f9d636665d55d5db9f10d092aef1293c44d15",
+  "symbols": {
+    "attrs": 157,
+    "click": 160,
+    "httpx": 155,
+    "requests": 157
+  },
+  "truth_files": {
+    "attrs": {
+      "pytest-summary.json.gz": "c1b13d51cc80c1d7ecc770d93061e2309ca09563eabca2d253f803d5beca6df5",
+      "runtime.jsonl.gz": "aef045df1f737b396421beaa2ef994d15c7a38c6420955df97136c947ea54090",
+      "static.jsonl.gz": "6f095c5b7f117e0b62d6f9ed43a96d0bce79f92535d8a68ededcd35bae5c47cb",
+      "symbols.jsonl.gz": "d5ed491a0023e4823f923c814190ca0e818bded19bae0d3adfa280f41e0abb63",
+      "tests_covering.jsonl.gz": "7f97c9cd4fc688ab2f7b102fa631e94a1c492e48730e1fb080d5c61c0eaa5f78"
+    },
+    "click": {
+      "pytest-summary.json.gz": "4ace9a55e6ca47c25713300bf8b67f405a352cf1e9493664df04d1d9bbc62bd0",
+      "runtime.jsonl.gz": "68927fef51a79b41de772feee0b232d97bb17cbfb49a723bd1704ee69fce6650",
+      "static.jsonl.gz": "4b027bf0d6aa70fd525b7e097acb8d021f9ca115820a05e750c71d6447614f87",
+      "symbols.jsonl.gz": "9d5bfc32ffc26ef9daae4af157637d49b9d72a86c86dfe3c16f7f7e0212d0c37",
+      "tests_covering.jsonl.gz": "cc6c44406e4af97af13a816d83d806d04f0152ca858f2ac5a14596a7d975fa33"
+    },
+    "httpx": {
+      "pytest-summary.json.gz": "6ba76a0eb53f0df807206b7c380a5df98f732d36fbf2c83b740010cbf06a761e",
+      "runtime.jsonl.gz": "31aafd26d91cc182ee0a1578c6ffd13574d19a5c132a29a6805915fc90764c57",
+      "static.jsonl.gz": "b898d43667fc2e6eac81005bc04f33eb749d05ad98cee7488245756867688484",
+      "symbols.jsonl.gz": "d1e490c30a33652452a11c0a7585460adca2ca483dcf72ce456b8f6dc7566487",
+      "tests_covering.jsonl.gz": "345dca890ed654bdaae5143af5c3d62e79b727fb213a812235fb8b8104449214"
+    },
+    "requests": {
+      "pytest-summary.json.gz": "62d6247f51b31b00ac724b6abfb557cc2189396517cc2d0457ff4465112158e1",
+      "runtime.jsonl.gz": "7c4587ab589fa559806a571949af2e2c1ffd004b432025b9846788a0963893de",
+      "static.jsonl.gz": "e97615d11b5fa9892f10993f1a621b1fbbe5999bbed1e701439920eb06d0826d",
+      "symbols.jsonl.gz": "df06f2cb5114ae35058cf834e6babec2b55db29576a1c08aa048b98586f06066",
+      "tests_covering.jsonl.gz": "dfae8c3a0f3067dae0de5a79a2175415ae0573a971c3e37a4abe3219bd89f144"
+    }
+  }
+}
