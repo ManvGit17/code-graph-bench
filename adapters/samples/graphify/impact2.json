@@ -1,0 +1,28 @@
+{
+ "symbol": "shop/pricing.py::line_total",
+ "raw": {
+  "calls": [
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "shop/pricing.py::line_total()"
+    },
+    "reply": "Node: line_total()\n  ID: shop_pricing_line_total\n  Source: shop/pricing.py L1\n  Type: code\n  Community: test_checkout.py\n  Degree: 2"
+   },
+   {
+    "tool": "affected",
+    "args": {
+     "target": "shop_pricing_line_total",
+     "relations": [
+      "calls",
+      "indirect_call"
+     ],
+     "depth": 2
+    },
+    "reply": "Affected nodes for line_total()\nRelations: calls, indirect_call\nDepth: 2\n- subtotal() [calls] shop/pricing.py:L7\n- checkout() [calls] shop/checkout.py:L13\n- .test_subtotal() [calls] tests/test_checkout.py:L13"
+   }
+  ],
+  "node": "shop_pricing_line_total",
+  "seconds": 0.004
+ }
+}

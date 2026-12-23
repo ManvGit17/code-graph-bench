@@ -1,0 +1,17 @@
+{
+ "symbol": "shop/checkout.py::checkout",
+ "raw": {
+  "calls": [
+   {
+    "tool": "context",
+    "args": {
+     "name": "checkout",
+     "file_path": "shop/checkout.py",
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture"
+    },
+    "reply": "{\n  \"status\": \"found\",\n  \"symbol\": {\n    \"uid\": \"Function:shop/checkout.py:checkout\",\n    \"name\": \"checkout\",\n    \"kind\": \"Function\",\n    \"filePath\": \"shop/checkout.py\",\n    \"startLine\": 12,\n    \"endLine\": 15\n  },\n  \"epistemic\": \"exact\",\n  \"incoming\": {\n    \"calls\": [\n      {\n        \"uid\": \"Method:tests/test_checkout.py:CheckoutTest.test_checkout_half_off#0\",\n        \"name\": \"test_checkout_half_off\",\n        \"filePath\": \"tests/test_checkout.py\"\n      }\n    ]\n  },\n  \"outgoing\": {\n    \"calls\": [\n      {\n        \"uid\": \"Function:shop/checkout.py:format_receipt\",\n        \"name\": \"format_receipt\",\n        \"filePath\": \"shop/checkout.py\"\n      },\n      {\n        \"uid\": \"Function:shop/pricing.py:subtotal\",\n        \"name\": \"subtotal\",\n        \"filePath\": \"shop/pricing.py\"\n      },\n      {\n        \"uid\": \"Function:shop/util.py:clamp\",\n        \"name\": \"clamp\",\n        \"filePath\": \"shop/util.py\"\n      },\n      {\n        \"uid\": \"Method:shop/discounts.py:Discount.apply#1\",\n        \"name\": \"apply\",\n        \"filePath\": \"shop/discounts.py\"\n      }\n    ]\n  },\n  \"processes\": [\n    {\n      \"id\": \"proc_0_checkout\",\n      \"name\": \"Checkout \u2192 Line_total\",\n      \"step_index\": 1,\n      \"step_count\": 3\n    }\n  ]\n}\n\n---\n**Next:** If planning changes, use impact({target: \"checkout\", direction: \"upstream\", repo: \"D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture\"}) to check blast radius. To see execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes."
+   }
+  ],
+  "seconds": 0.096
+ }
+}

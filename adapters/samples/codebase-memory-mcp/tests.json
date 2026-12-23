@@ -1,0 +1,34 @@
+{
+ "symbol": "shop/pricing.py::subtotal",
+ "raw": {
+  "calls": [
+   {
+    "tool": "search_graph",
+    "args": {
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture",
+     "name_pattern": "^subtotal$",
+     "format": "json",
+     "limit": 1000,
+     "max_output_tokens": 1000000
+    },
+    "reply": "{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"label\",\"lines\",\"in\",\"out\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.pricing\",\"file\":\"shop/pricing.py\",\"rows\":[[\"subtotal\",\"Function\",\"6-7\",1,1]]}],\"total\":1,\"returned\":1,\"count\":1,\"has_more\":false,\"truncated\":false}"
+   },
+   {
+    "tool": "trace_path",
+    "args": {
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture",
+     "function_name": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.pricing.subtotal",
+     "direction": "inbound",
+     "depth": 15,
+     "include_tests": true,
+     "format": "json",
+     "limit": 5000,
+     "max_output_tokens": 1000000
+    },
+    "reply": "{\"function\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.pricing.subtotal\",\"direction\":\"inbound\",\"self_recursive\":false,\"recursive\":false,\"self_call_policy\":\"omitted\",\"callers_total\":1,\"callers_total_relation\":\"eq\",\"callers\":{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"hop\",\"test\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.tests.test_checkout.CheckoutTest\",\"rows\":[[\"test_subtotal\",1,true]]}]}}"
+   }
+  ],
+  "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture",
+  "seconds": 0.03
+ }
+}

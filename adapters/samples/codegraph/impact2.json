@@ -1,0 +1,18 @@
+{
+ "symbol": "shop/pricing.py::line_total",
+ "raw": {
+  "calls": [
+   {
+    "tool": "codegraph_impact",
+    "args": {
+     "symbol": "line_total",
+     "file": "shop/pricing.py",
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "depth": 2
+    },
+    "reply": "**Impact: \"line_total\" affects 7 symbols**\n\n**shop/pricing.py:**\nline_total:1, subtotal:6\n\n**shop/checkout.py:**\ncheckout:12, checkout.py:1\n\n**tests/test_checkout.py:**\ntest_subtotal:12, test_checkout.py:1\n\n**shop/__init__.py:**\n__init__.py:1\n"
+   }
+  ],
+  "seconds": 0.003
+ }
+}

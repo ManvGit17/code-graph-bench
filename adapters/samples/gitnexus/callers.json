@@ -1,0 +1,17 @@
+{
+ "symbol": "shop/util.py::clamp",
+ "raw": {
+  "calls": [
+   {
+    "tool": "context",
+    "args": {
+     "name": "clamp",
+     "file_path": "shop/util.py",
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture"
+    },
+    "reply": "{\n  \"status\": \"found\",\n  \"symbol\": {\n    \"uid\": \"Function:shop/util.py:clamp\",\n    \"name\": \"clamp\",\n    \"kind\": \"Function\",\n    \"filePath\": \"shop/util.py\",\n    \"startLine\": 4,\n    \"endLine\": 5\n  },\n  \"epistemic\": \"exact\",\n  \"incoming\": {\n    \"calls\": [\n      {\n        \"uid\": \"Function:shop/checkout.py:checkout\",\n        \"name\": \"checkout\",\n        \"filePath\": \"shop/checkout.py\"\n      },\n      {\n        \"uid\": \"Method:shop/discounts.py:HalfOff.apply#1\",\n        \"name\": \"apply\",\n        \"filePath\": \"shop/discounts.py\"\n      }\n    ]\n  },\n  \"outgoing\": {},\n  \"processes\": []\n}\n\n---\n**Next:** If planning changes, use impact({target: \"clamp\", direction: \"upstream\", repo: \"D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture\"}) to check blast radius. To see execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes."
+   }
+  ],
+  "seconds": 0.099
+ }
+}

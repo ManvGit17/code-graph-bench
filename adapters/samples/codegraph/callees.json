@@ -1,0 +1,18 @@
+{
+ "symbol": "shop/checkout.py::checkout",
+ "raw": {
+  "calls": [
+   {
+    "tool": "codegraph_callees",
+    "args": {
+     "symbol": "checkout",
+     "file": "shop/checkout.py",
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "limit": 1000
+    },
+    "reply": "**Callees of checkout (4 found)**\n\n- clamp (function) - shop/util.py:4\n- subtotal (function) - shop/pricing.py:6\n- format_receipt (function) - shop/checkout.py:8\n- apply (method) - shop/discounts.py:5"
+   }
+  ],
+  "seconds": 0.004
+ }
+}

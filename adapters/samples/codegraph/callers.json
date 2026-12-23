@@ -1,0 +1,18 @@
+{
+ "symbol": "shop/util.py::clamp",
+ "raw": {
+  "calls": [
+   {
+    "tool": "codegraph_callers",
+    "args": {
+     "symbol": "clamp",
+     "file": "shop/util.py",
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "limit": 1000
+    },
+    "reply": "**Callers of clamp (4 found)**\n\n- checkout (function) - shop/checkout.py:15\n- apply (method) - shop/discounts.py:11\n- checkout.py (file) - shop/checkout.py:3 \u2014 via import\n- discounts.py (file) - shop/discounts.py:1 \u2014 via import"
+   }
+  ],
+  "seconds": 0.003
+ }
+}

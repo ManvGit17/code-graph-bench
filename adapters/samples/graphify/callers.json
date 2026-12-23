@@ -1,0 +1,24 @@
+{
+ "symbol": "shop/util.py::clamp",
+ "raw": {
+  "calls": [
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "shop/util.py::clamp()"
+    },
+    "reply": "Node: clamp()\n  ID: shop_util_clamp\n  Source: shop/util.py L4\n  Type: code\n  Community: checkout.py\n  Degree: 5"
+   },
+   {
+    "tool": "get_neighbors",
+    "args": {
+     "node_id": "shop_util_clamp",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of clamp():\n  <-- checkout() [calls] [EXTRACTED] at=shop/checkout.py:L15\n  <-- .apply() [calls] [EXTRACTED] at=shop/discounts.py:L11\n  <-- checkout.py [imports] [EXTRACTED] at=shop/checkout.py:L3\n  <-- discounts.py [imports] [EXTRACTED] at=shop/discounts.py:L1\n  <-- util.py [contains] [EXTRACTED] at=shop/util.py:L4"
+   }
+  ],
+  "node": "shop_util_clamp",
+  "seconds": 0.003
+ }
+}

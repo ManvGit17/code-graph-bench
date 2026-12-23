@@ -1,0 +1,18 @@
+{
+ "symbol": "shop/pricing.py::subtotal",
+ "raw": {
+  "calls": [
+   {
+    "tool": "codegraph_impact",
+    "args": {
+     "symbol": "subtotal",
+     "file": "shop/pricing.py",
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "depth": 10
+    },
+    "reply": "**Impact: \"subtotal\" affects 7 symbols**\n\n**shop/pricing.py:**\nsubtotal:6\n\n**shop/checkout.py:**\ncheckout:12, checkout.py:1\n\n**tests/test_checkout.py:**\ntest_checkout_half_off:9, test_checkout.py:1, test_subtotal:12\n\n**shop/__init__.py:**\n__init__.py:1\n"
+   }
+  ],
+  "seconds": 0.003
+ }
+}

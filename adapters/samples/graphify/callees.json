@@ -1,0 +1,115 @@
+{
+ "symbol": "shop/checkout.py::checkout",
+ "raw": {
+  "calls": [
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "shop/checkout.py::checkout()"
+    },
+    "reply": "Node: checkout()\n  ID: shop_checkout_checkout\n  Source: shop/checkout.py L12\n  Type: code\n  Community: checkout\n  Degree: 8"
+   },
+   {
+    "tool": "get_neighbors",
+    "args": {
+     "node_id": "shop_checkout_checkout",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of checkout():\n  --> clamp() [calls] [EXTRACTED] at=shop/checkout.py:L15\n  --> subtotal() [calls] [EXTRACTED] at=shop/checkout.py:L13\n  --> format_receipt() [calls] [EXTRACTED] at=shop/checkout.py:L15\n  --> .apply() [calls] [INFERRED 0.85] at=shop/checkout.py:L14\n  --> Discount [uses] [INFERRED 0.95] at=shop/checkout.py:L12\n  <-- .test_checkout_half_off() [calls] [EXTRACTED] at=tests/test_checkout.py:L10\n  <-- test_checkout.py [imports] [EXTRACTED] at=tests/test_checkout.py:L4\n  <-- checkout.py [contains] [EXTRACTED] at=shop/checkout.py:L12"
+   },
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "clamp()"
+    },
+    "reply": "Node: clamp()\n  ID: shop_util_clamp\n  Source: shop/util.py L4\n  Type: code\n  Community: checkout.py\n  Degree: 5"
+   },
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "subtotal()"
+    },
+    "reply": "Node: subtotal()\n  ID: shop_pricing_subtotal\n  Source: shop/pricing.py L6\n  Type: code\n  Community: test_checkout.py\n  Degree: 7"
+   },
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "format_receipt()"
+    },
+    "reply": "Node: format_receipt()\n  ID: shop_checkout_format_receipt\n  Source: shop/checkout.py L8\n  Type: code\n  Community: checkout.py\n  Degree: 3"
+   },
+   {
+    "tool": "get_node",
+    "args": {
+     "label": ".apply()"
+    },
+    "reply": "Ambiguous: '.apply()' matches 2 nodes in different files.\n  shop/discounts.py\n    id: shop_discounts_halfoff_apply\n  shop/report.py\n    id: shop_report_report_apply\nRetry with path::symbol using one of the paths above (e.g. <path>::.apply()) or the full node id."
+   },
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "shop/discounts.py::.apply()"
+    },
+    "reply": "Ambiguous: 'shop/discounts.py::.apply()' matches 2 nodes in shop/discounts.py.\n  L10\n    id: shop_discounts_halfoff_apply\n  L5\n    id: shop_discounts_discount_apply\nRetry with the full node id."
+   },
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "shop/report.py::.apply()"
+    },
+    "reply": "Node: .apply()\n  ID: shop_report_report_apply\n  Source: shop/report.py L3\n  Type: code\n  Community: Report\n  Degree: 1"
+   },
+   {
+    "tool": "get_neighbors",
+    "args": {
+     "node_id": "shop_discounts_halfoff_apply",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of .apply():\n  --> clamp() [calls] [EXTRACTED] at=shop/discounts.py:L11\n  <-- HalfOff [method] [EXTRACTED] at=shop/discounts.py:L10"
+   },
+   {
+    "tool": "get_neighbors",
+    "args": {
+     "node_id": "shop_report_report_apply",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of .apply():\n  <-- Report [method] [EXTRACTED] at=shop/report.py:L3"
+   },
+   {
+    "tool": "get_neighbors",
+    "args": {
+     "node_id": "shop_discounts_discount_apply",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of .apply():\n  <-- Discount [method] [EXTRACTED] at=shop/discounts.py:L5\n  <-- checkout() [calls] [INFERRED 0.85] at=shop/checkout.py:L14"
+   },
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "shop_discounts_discount_apply"
+    },
+    "reply": "Node: .apply()\n  ID: shop_discounts_discount_apply\n  Source: shop/discounts.py L5\n  Type: code\n  Community: checkout\n  Degree: 2"
+   }
+  ],
+  "node": "shop_checkout_checkout",
+  "resolved": {
+   "clamp()@15": [
+    "shop/util.py",
+    4
+   ],
+   "subtotal()@13": [
+    "shop/pricing.py",
+    6
+   ],
+   "format_receipt()@15": [
+    "shop/checkout.py",
+    8
+   ],
+   ".apply()@14": [
+    "shop/discounts.py",
+    5
+   ]
+  },
+  "seconds": 0.028
+ }
+}

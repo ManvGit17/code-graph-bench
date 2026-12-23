@@ -1,0 +1,34 @@
+{
+ "symbol": "shop/util.py::clamp",
+ "raw": {
+  "calls": [
+   {
+    "tool": "search_graph",
+    "args": {
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture",
+     "name_pattern": "^clamp$",
+     "format": "json",
+     "limit": 1000,
+     "max_output_tokens": 1000000
+    },
+    "reply": "{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"label\",\"lines\",\"in\",\"out\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.util\",\"file\":\"shop/util.py\",\"rows\":[[\"clamp\",\"Function\",\"4-5\",2,0]]}],\"total\":1,\"returned\":1,\"count\":1,\"has_more\":false,\"truncated\":false}"
+   },
+   {
+    "tool": "trace_path",
+    "args": {
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture",
+     "function_name": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.util.clamp",
+     "direction": "inbound",
+     "depth": 1,
+     "include_tests": true,
+     "format": "json",
+     "limit": 5000,
+     "max_output_tokens": 1000000
+    },
+    "reply": "{\"function\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.util.clamp\",\"direction\":\"inbound\",\"self_recursive\":false,\"recursive\":false,\"self_call_policy\":\"omitted\",\"callers_total\":2,\"callers_total_relation\":\"eq\",\"callers\":{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"hop\",\"test\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.checkout\",\"rows\":[[\"checkout\",1,false]]},{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.discounts.HalfOff\",\"rows\":[[\"apply\",1,false]]}]}}"
+   }
+  ],
+  "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture",
+  "seconds": 0.029
+ }
+}

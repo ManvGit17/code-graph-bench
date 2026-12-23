@@ -1,0 +1,28 @@
+{
+ "symbol": "shop/pricing.py::subtotal",
+ "raw": {
+  "calls": [
+   {
+    "tool": "get_node",
+    "args": {
+     "label": "shop/pricing.py::subtotal()"
+    },
+    "reply": "Node: subtotal()\n  ID: shop_pricing_subtotal\n  Source: shop/pricing.py L6\n  Type: code\n  Community: test_checkout.py\n  Degree: 7"
+   },
+   {
+    "tool": "affected",
+    "args": {
+     "target": "shop_pricing_subtotal",
+     "relations": [
+      "calls",
+      "indirect_call"
+     ],
+     "depth": 10
+    },
+    "reply": "Affected nodes for subtotal()\nRelations: calls, indirect_call\nDepth: 6\n- checkout() [calls] shop/checkout.py:L13\n- .test_subtotal() [calls] tests/test_checkout.py:L13\n- .test_checkout_half_off() [calls] tests/test_checkout.py:L10"
+   }
+  ],
+  "node": "shop_pricing_subtotal",
+  "seconds": 0.004
+ }
+}

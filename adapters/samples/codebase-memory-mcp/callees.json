@@ -1,0 +1,34 @@
+{
+ "symbol": "shop/checkout.py::checkout",
+ "raw": {
+  "calls": [
+   {
+    "tool": "search_graph",
+    "args": {
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture",
+     "name_pattern": "^checkout$",
+     "format": "json",
+     "limit": 1000,
+     "max_output_tokens": 1000000
+    },
+    "reply": "{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"label\",\"lines\",\"in\",\"out\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.checkout\",\"file\":\"shop/checkout.py\",\"rows\":[[\"checkout\",\"Function\",\"12-15\",1,3]]}],\"total\":1,\"returned\":1,\"count\":1,\"has_more\":false,\"truncated\":false}"
+   },
+   {
+    "tool": "trace_path",
+    "args": {
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture",
+     "function_name": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.checkout.checkout",
+     "direction": "outbound",
+     "depth": 1,
+     "include_tests": true,
+     "format": "json",
+     "limit": 5000,
+     "max_output_tokens": 1000000
+    },
+    "reply": "{\"function\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.checkout.checkout\",\"direction\":\"outbound\",\"self_recursive\":false,\"recursive\":false,\"self_call_policy\":\"omitted\",\"callees_total\":3,\"callees_total_relation\":\"eq\",\"callees\":{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"hop\",\"test\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.checkout\",\"rows\":[[\"format_receipt\",1,false]]},{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.discounts.Discount\",\"rows\":[[\"apply\",1,false]]},{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.shop.util\",\"rows\":[[\"clamp\",1,false]]}]}}"
+   }
+  ],
+  "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture",
+  "seconds": 0.03
+ }
+}

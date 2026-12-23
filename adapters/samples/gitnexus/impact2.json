@@ -1,0 +1,33 @@
+{
+ "symbol": "shop/pricing.py::line_total",
+ "raw": {
+  "calls": [
+   {
+    "tool": "context",
+    "args": {
+     "name": "line_total",
+     "file_path": "shop/pricing.py",
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture"
+    },
+    "reply": "{\n  \"status\": \"found\",\n  \"symbol\": {\n    \"uid\": \"Function:shop/pricing.py:line_total\",\n    \"name\": \"line_total\",\n    \"kind\": \"Function\",\n    \"filePath\": \"shop/pricing.py\",\n    \"startLine\": 1,\n    \"endLine\": 3\n  },\n  \"epistemic\": \"exact\",\n  \"incoming\": {\n    \"calls\": [\n      {\n        \"uid\": \"Function:shop/pricing.py:subtotal\",\n        \"name\": \"subtotal\",\n        \"filePath\": \"shop/pricing.py\"\n      }\n    ]\n  },\n  \"outgoing\": {},\n  \"processes\": [\n    {\n      \"id\": \"proc_0_checkout\",\n      \"name\": \"Checkout \u2192 Line_total\",\n      \"step_index\": 3,\n      \"step_count\": 3\n    }\n  ]\n}\n\n---\n**Next:** If planning changes, use impact({target: \"line_total\", direction: \"upstream\", repo: \"D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture\"}) to check blast radius. To see execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes."
+   },
+   {
+    "tool": "impact",
+    "args": {
+     "target": "line_total",
+     "target_uid": "Function:shop/pricing.py:line_total",
+     "direction": "upstream",
+     "maxDepth": 2,
+     "includeTests": true,
+     "relationTypes": [
+      "CALLS"
+     ],
+     "limit": 10000,
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture"
+    },
+    "reply": "{\n  \"target\": {\n    \"id\": \"Function:shop/pricing.py:line_total\",\n    \"name\": \"line_total\",\n    \"type\": \"Function\",\n    \"filePath\": \"shop/pricing.py\"\n  },\n  \"direction\": \"upstream\",\n  \"impactedCount\": 3,\n  \"risk\": \"LOW\",\n  \"riskSharedAxes\": \"LOW\",\n  \"riskScale\": {\n    \"comparableAcrossKinds\": true,\n    \"unusedAxes\": []\n  },\n  \"epistemic\": \"exact\",\n  \"summary\": {\n    \"direct\": 1,\n    \"processes_affected\": 1,\n    \"modules_affected\": 1\n  },\n  \"byDepthCounts\": {\n    \"1\": 1,\n    \"2\": 2\n  },\n  \"affected_processes\": [\n    {\n      \"name\": \"checkout\",\n      \"type\": \"Function\",\n      \"filePath\": \"shop/checkout.py\",\n      \"affected_process_count\": 1,\n      \"total_hits\": 2,\n      \"earliest_broken_step\": 1\n    }\n  ],\n  \"affected_modules\": [\n    {\n      \"name\": \"Shop\",\n      \"hits\": 3,\n      \"impact\": \"direct\"\n    }\n  ],\n  \"byDepth\": {\n    \"1\": [\n      {\n        \"depth\": 1,\n        \"id\": \"Function:shop/pricing.py:subtotal\",\n        \"name\": \"subtotal\",\n        \"filePath\": \"shop/pricing.py\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": [\n          {\n            \"id\": \"proc_0_checkout\",\n            \"label\": \"Checkout \u2192 Line_total\",\n            \"processType\": \"cross_community\",\n            \"step\": 2\n          }\n        ]\n      }\n    ],\n    \"2\": [\n      {\n        \"depth\": 2,\n        \"id\": \"Function:shop/checkout.py:checkout\",\n        \"name\": \"checkout\",\n        \"filePath\": \"shop/checkout.py\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": [\n          {\n            \"id\": \"proc_0_checkout\",\n            \"label\": \"Checkout \u2192 Line_total\",\n            \"processType\": \"cross_community\",\n            \"step\": 1\n          }\n        ]\n      },\n      {\n        \"depth\": 2,\n        \"id\": \"Method:tests/test_checkout.py:CheckoutTest.test_subtotal#0\",\n        \"name\": \"test_subtotal\",\n        \"filePath\": \"tests/test_checkout.py\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": []\n      }\n    ]\n  }\n}\n\n---\n**Next:** Review d=1 items first (WILL BREAK). To check affected execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes."
+   }
+  ],
+  "seconds": 0.226
+ }
+}
