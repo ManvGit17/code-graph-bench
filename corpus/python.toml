@@ -1,0 +1,47 @@
+# Python corpus for Code Graph Bench (Phase 1). Pinned 2026-12-18.
+# `install` is passed to `uv pip install` inside the clone; `test_args` to pytest.
+# rich was left out on purpose: prism's own docs report tuning its indexer on it.
+
+[[repo]]
+name = "requests"
+url = "https://github.com/psf/requests"
+commit = "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60"   # PipesHub's pin (calibration cell)
+commit_date = "2026-09-21"
+licence = "Apache-2.0"
+python = "3.13.18"
+install = ["-e", ".[socks]", "-r", "requirements-dev.txt", "pytest-mock"]
+test_args = []
+skipped_tests = []
+
+[[repo]]
+name = "click"
+url = "https://github.com/pallets/click"
+commit = "656c391b60c93f2cb052967f7e9c66a8d678900d"
+commit_date = "2026-12-10"
+licence = "BSD-3-Clause"
+python = "3.13.18"
+install = ["-e", ".", "pytest"]
+test_args = []
+skipped_tests = []
+
+[[repo]]
+name = "attrs"
+url = "https://github.com/python-attrs/attrs"
+commit = "89350d09c3756e115917cf5c472cdb1313a239fd"
+commit_date = "2026-12-16"
+licence = "MIT"
+python = "3.13.18"
+install = ["-e", ".", "--group", "tests"]
+test_args = ["--hypothesis-seed=0"]   # same generated inputs in the traced and untraced runs
+skipped_tests = []
+
+[[repo]]
+name = "httpx"
+url = "https://github.com/encode/httpx"
+commit = "e347fb5e93b91f7cf63a575f595f33db8d90fe20"
+commit_date = "2026-11-26"
+licence = "BSD-3-Clause"
+python = "3.13.18"
+install = ["-r", "requirements.txt"]
+test_args = []
+skipped_tests = []
