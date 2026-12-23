@@ -1,0 +1,532 @@
+repo,symbol,caller,how,evidence
+attrs,src/attr/_funcs.py::assoc,tests/test_funcs.py::TestAssoc.test_change,direct,tests/test_funcs.py:658
+attrs,src/attr/_funcs.py::assoc,tests/test_funcs.py::TestAssoc.test_empty,direct,tests/test_funcs.py:630
+attrs,src/attr/_funcs.py::assoc,tests/test_funcs.py::TestAssoc.test_frozen,direct,tests/test_funcs.py:685
+attrs,src/attr/_funcs.py::assoc,tests/test_funcs.py::TestAssoc.test_no_changes,direct,tests/test_funcs.py:641
+attrs,src/attr/_funcs.py::assoc,tests/test_funcs.py::TestAssoc.test_unknown,direct,tests/test_funcs.py:671
+attrs,src/attr/_funcs.py::assoc,typing_tests/baseline.py::<module>,direct,typing_tests/baseline.py:27
+attrs,src/attr/_make.py::Attribute.evolve,src/attr/_make.py::_collect_base_attrs,direct,src/attr/_make.py:335
+attrs,src/attr/_make.py::Attribute.evolve,src/attr/_make.py::_collect_base_attrs_broken,direct,src/attr/_make.py:373
+attrs,src/attr/_make.py::Attribute.evolve,src/attr/_make.py::_transform_attrs,direct,src/attr/_make.py:463
+attrs,src/attr/_make.py::Attribute.evolve,tests/test_hooks.py::TestTransformHook.test_hook_add_field.hook,direct,tests/test_hooks.py:97
+attrs,src/attr/_make.py::Attribute.evolve,tests/test_hooks.py::TestTransformHook.test_hook_applied_modify_attrib.hook,direct,tests/test_hooks.py:63
+attrs,src/attr/_make.py::Attribute.evolve,tests/test_hooks.py::TestTransformHook.test_hook_evolve_alias_sets_not_default.hook,direct,tests/test_hooks.py:371
+attrs,src/attr/_make.py::Attribute.evolve,tests/test_hooks.py::TestTransformHook.test_hook_evolve_name_keeps_explicit_alias.hook,direct,tests/test_hooks.py:292
+attrs,src/attr/_make.py::Attribute.evolve,tests/test_hooks.py::TestTransformHook.test_hook_evolve_name_updates_auto_alias.hook,direct,tests/test_hooks.py:272
+attrs,src/attr/_make.py::Attribute.evolve,tests/test_hooks.py::TestTransformHook.test_hook_override_alias.use_dataclass_names,direct,tests/test_hooks.py:112
+attrs,src/attr/_make.py::Attribute.evolve,typing_tests/baseline.py::<module>,direct,typing_tests/baseline.py:46
+attrs,src/attr/_make.py::ClassProps.KeywordOnly,(none),,
+attrs,src/attr/_make.py::_ClassBuilder.add_eq,src/attr/_make.py::attrs.wrap,direct,src/attr/_make.py:1583
+attrs,src/attr/_make.py::_ClassBuilder.add_eq,tests/test_make.py::TestClassBuilder.test_returns_self,direct,tests/test_make.py:2135
+attrs,src/attr/_make.py::_make_order.__lt__,tests/test_dunders.py::TestEqOrder.test_lt,dispatch,tests/test_dunders.py:209
+attrs,src/attr/_make.py::_make_order.__lt__,tests/test_dunders.py::TestEqOrder.test_lt_callable,dispatch,tests/test_dunders.py:221
+attrs,src/attr/_make.py::_make_order.__lt__,tests/test_dunders.py::TestEqOrder.test_lt_unordable,direct,tests/test_dunders.py:230
+attrs,src/attr/_make.py::_make_order.__lt__,tests/test_make.py::TestAutoDetect.test_override_order,dispatch,tests/test_make.py:3011 (added after comparing)
+attrs,src/attr/_make.py::_make_order.__lt__,tests/test_make.py::TestMakeOrder.test_subclasses_cannot_be_compared,direct,tests/test_make.py:2590
+attrs,src/attr/_make.py::_make_order.__lt__,tests/test_next_gen.py::TestNextGen.test_no_order,dispatch,tests/test_next_gen.py:85 (added after comparing)
+attrs,src/attr/_make.py::attrs,src/attr/_make.py::<module>,direct,src/attr/_make.py:3368 (ast pattern)
+attrs,src/attr/_make.py::attrs,src/attr/_make.py::make_class,direct,src/attr/_make.py:3356 (ast pattern)
+attrs,src/attr/_make.py::attrs,src/attr/_next_gen.py::define.do_it,direct,src/attr/_next_gen.py:363 (ast pattern)
+attrs,src/attr/_make.py::attrs,src/attr/_version_info.py::<module>,direct,src/attr/_version_info.py:11 (ast pattern)
+attrs,src/attr/_make.py::attrs,src/attr/validators.py::<module>,direct,src/attr/validators.py:93 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_annotations_strings,direct,tests/test_annotations.py:404 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_auto_attribs,direct,tests/test_annotations.py:106 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_auto_attribs_subclassing,direct,tests/test_annotations.py:183 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_auto_attribs_unannotated,direct,tests/test_annotations.py:163 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_base_class_variable,direct,tests/test_annotations.py:484 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_basic_annotations,direct,tests/test_annotations.py:42 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_basic_resolve,direct,tests/test_annotations.py:528 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_catches_basic_type_conflict,direct,tests/test_annotations.py:59 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_converter_annotations,direct,tests/test_annotations.py:212 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_converter_attrib_annotations,direct,tests/test_annotations.py:236 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_forward_reference,direct,tests/test_annotations.py:623 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_init_type_hints,direct,tests/test_annotations.py:645 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_init_type_hints_fake_module,direct,tests/test_annotations.py:661 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_keyword_only_auto_attribs,direct,tests/test_annotations.py:459 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_missing_classvar_import,direct,tests/test_annotations.py:446 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_non_comparable_defaults,direct,tests/test_annotations.py:518 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_non_introspectable_converter,direct,tests/test_annotations.py:248 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_nullary_converter,direct,tests/test_annotations.py:260 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_only_attrs_annotations_collected,direct,tests/test_annotations.py:88 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_removes_none_too,direct,tests/test_annotations.py:496 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_resolve_types_auto_attrib,direct,tests/test_annotations.py:573 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_resolve_types_decorator,direct,tests/test_annotations.py:593 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_self_reference,direct,tests/test_annotations.py:608 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_typing_annotations,direct,tests/test_annotations.py:73 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_annotations.py::TestAnnotations.test_typing_extensions_classvar,direct,tests/test_annotations.py:431 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_converters.py::TestConverter.test_falsey_converter,direct,tests/test_converters.py:127 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_converters.py::TestOptionalPipe.test_instance,direct,tests/test_converters.py:328 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_converters.py::TestPipe.test_sugar,direct,tests/test_converters.py:262 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_converters.py::TestPipe.test_wrapped_annotation,direct,tests/test_converters.py:287 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_dunders.py::<module>,direct,tests/test_dunders.py:40 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_dunders.py::TestAddHash.test_copy_hash_cleared,direct,tests/test_dunders.py:692 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_dunders.py::TestAddHash.test_copy_two_arg_reduce,direct,tests/test_dunders.py:741 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_dunders.py::TestAddRepr.test_custom_repr_works,direct,tests/test_dunders.py:373 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_dunders.py::TestAddRepr.test_infinite_recursion,direct,tests/test_dunders.py:385 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_dunders.py::TestAddRepr.test_infinite_recursion_long_cycle,direct,tests/test_dunders.py:400 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_dunders.py::TestAddRepr.test_str,direct,tests/test_dunders.py:442 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_filters.py::<module>,direct,tests/test_filters.py:15 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestAsDict.test_named_tuple_retain_type,direct,tests/test_funcs.py:265 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestAsDict.test_retain_keys_are_tuples,direct,tests/test_funcs.py:228 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestAsDict.test_tuple_keys,direct,tests/test_funcs.py:246 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestAsDict.test_type_error_with_retain_type,direct,tests/test_funcs.py:291 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestAsTuple.test_named_tuple_retain_type,direct,tests/test_funcs.py:501 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestAsTuple.test_type_error_with_retain_type,direct,tests/test_funcs.py:527 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestAssoc.test_empty,direct,tests/test_funcs.py:625 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestAssoc.test_frozen,direct,tests/test_funcs.py:680 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestEvolve.test_dicts,direct,tests/test_funcs.py:834 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestEvolve.test_empty,direct,tests/test_funcs.py:699 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestEvolve.test_non_init_attrs,direct,tests/test_funcs.py:796 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestEvolve.test_private,direct,tests/test_funcs.py:779 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestEvolve.test_regression_attrs_classes,direct,tests/test_funcs.py:810 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestEvolve.test_validator_failure,direct,tests/test_funcs.py:764 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::TestHas.test_positive_empty,direct,tests/test_funcs.py:570 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_funcs.py::_C,direct,tests/test_funcs.py:38 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::<module>,direct,tests/test_functional.py:25 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_attrib_cmp_shortcut,direct,tests/test_functional.py:653 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_attrib_overwrite,direct,tests/test_functional.py:375 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_auto_exc,direct,tests/test_functional.py:566 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_auto_exc_one_attrib,direct,tests/test_functional.py:621 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_default_decorator,direct,tests/test_functional.py:358 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_dict_patch_class,direct,tests/test_functional.py:389 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_eq_false,direct,tests/test_functional.py:458 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_eq_only,direct,tests/test_functional.py:632 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_frozen_slots_combo,direct,tests/test_functional.py:519 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_handles_different_defaults,direct,tests/test_functional.py:425 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_hash_by_id,direct,tests/test_functional.py:400 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_init_subclass,direct,tests/test_functional.py:771 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_no_setattr_if_convert_without_converters,direct,tests/test_functional.py:690 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_no_setattr_if_validate_without_validators,direct,tests/test_functional.py:669 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_on_setattr_detect_inherited_validators,direct,tests/test_functional.py:739 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_overwrite_base,direct,tests/test_functional.py:476 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_renaming,direct,tests/test_functional.py:180 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_tuple_class_aliasing,direct,tests/test_functional.py:550 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_unsafe_hash,direct,tests/test_functional.py:759 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestFunctional.test_unsafe_hash_false_eq_false,direct,tests/test_functional.py:442 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_functional.py::TestReplace.test_already_has_one,direct,tests/test_functional.py:801 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestAsDictHook.test_asdict,dispatch,tests/test_hooks.py:395 (added after comparing)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestAsDictHook.test_asdict_calls,dispatch,tests/test_hooks.py:432 (added after comparing)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_attrs_attrclass,direct,tests/test_hooks.py:214 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_add_field,direct,tests/test_hooks.py:100 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_alias_available,direct,tests/test_hooks.py:251 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_applied,direct,tests/test_hooks.py:29 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_applied_auto_attrib,direct,tests/test_hooks.py:49 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_applied_modify_attrib,direct,tests/test_hooks.py:65 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_conflicting_defaults_after_reorder,direct,tests/test_hooks.py:169 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_evolve_alias_sets_not_default,direct,tests/test_hooks.py:373 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_evolve_name_keeps_explicit_alias,direct,tests/test_hooks.py:294 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_evolve_name_updates_auto_alias,direct,tests/test_hooks.py:274 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_explicit_alias_matching_default,direct,tests/test_hooks.py:353 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_generator,direct,tests/test_hooks.py:232 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_new_field_without_alias,direct,tests/test_hooks.py:336 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_override_alias,direct,tests/test_hooks.py:114 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_remove_field,direct,tests/test_hooks.py:83 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_reorder_fields,direct,tests/test_hooks.py:132 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_reorder_fields_before_order_check,direct,tests/test_hooks.py:149 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_hooks.py::TestTransformHook.test_hook_with_inheritance,direct,tests/test_hooks.py:196 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_init_subclass.py::test_init_subclass_attrs,direct,tests/test_init_subclass.py:33 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_init_subclass.py::test_init_subclass_vanilla,direct,tests/test_init_subclass.py:16 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::<module>,direct,tests/test_make.py:1385 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_adds_all_by_default,direct,tests/test_make.py:664 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_clean_class,direct,tests/test_make.py:957 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_empty,direct,tests/test_make.py:632 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_factory_sugar,direct,tests/test_make.py:970 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_inherited_does_not_affect_hashing_and_equality,direct,tests/test_make.py:1003 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_name_not_overridden,direct,tests/test_make.py:759 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_post_init,direct,tests/test_make.py:905 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_pre_init,direct,tests/test_make.py:774 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_pre_init_args,direct,tests/test_make.py:789 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_pre_init_kwargs,direct,tests/test_make.py:807 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_pre_init_kwargs_only,direct,tests/test_make.py:826 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_pre_post_init_order,direct,tests/test_make.py:923 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_repr_fake_qualname,direct,tests/test_make.py:745 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_repr_qualname,direct,tests/test_make.py:728 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_respects_add_arguments,direct,tests/test_make.py:705 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_respects_init_attrs_init,direct,tests/test_make.py:719 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_sets_attrs,direct,tests/test_make.py:549 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_sets_attrs_props,direct,tests/test_make.py:562 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_sets_attrs_props_defaults,direct,tests/test_make.py:604 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_sugar_callable,direct,tests/test_make.py:993 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_sugar_factory_mutex,direct,tests/test_make.py:982 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAttributes.test_types,direct,tests/test_make.py:942 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_detect_auto_eq,direct,tests/test_make.py:2856 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_detect_auto_hash,direct,tests/test_make.py:2842 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_detect_auto_init,direct,tests/test_make.py:2795 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_detect_auto_order,direct,tests/test_make.py:2900 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_detect_auto_repr,direct,tests/test_make.py:2809 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_detects_setstate_getstate,direct,tests/test_make.py:3069 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_hash_uses_eq,direct,tests/test_make.py:2824 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_make_all_by_default,direct,tests/test_make.py:2774 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_override_eq,direct,tests/test_make.py:2968 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_override_hash,direct,tests/test_make.py:2954 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_override_init,direct,tests/test_make.py:2926 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_override_order,direct,tests/test_make.py:2999 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_override_repr,direct,tests/test_make.py:2940 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestAutoDetect.test_total_ordering,direct,tests/test_make.py:3040 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestClassBuilder.test_attaches_meta_dunders,direct,tests/test_make.py:2167 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestClassBuilder.test_copy,direct,tests/test_make.py:2332 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestClassBuilder.test_copy_custom_setstate,direct,tests/test_make.py:2347 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestClassBuilder.test_no_references_to_original,direct,tests/test_make.py:2268 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestClassBuilder.test_no_references_to_original_when_using_cached_property,direct,tests/test_make.py:2287 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestClassBuilder.test_weakref_setstate,direct,tests/test_make.py:2254 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestDocs.test_docs,direct,tests/test_make.py:2731 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestInitAlias.test_default_and_specify,direct,tests/test_make.py:2384 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestInitAlias.test_evolve,direct,tests/test_make.py:2438 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_adds_keyword_only_arguments,direct,tests/test_make.py:1028 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_attr_level_kw_only_and_class_level_kw_only,direct,tests/test_make.py:1252 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_ignores_kw_only_when_init_is_false,direct,tests/test_make.py:1047 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_init_false_attribute_after_keyword_attribute,direct,tests/test_make.py:1197 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_init_false_attribute_after_keyword_attribute_with_inheritance,direct,tests/test_make.py:1225 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_keyword_only_attributes_allow_subclassing,direct,tests/test_make.py:1125 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_keyword_only_attributes_can_come_in_any_order,direct,tests/test_make.py:1096 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_keyword_only_attributes_presence,direct,tests/test_make.py:1063 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_keyword_only_attributes_unexpected,direct,tests/test_make.py:1079 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_keyword_only_class_level,direct,tests/test_make.py:1144 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestKeywordOnlyAttributes.test_keyword_only_class_level_subclassing,direct,tests/test_make.py:1163 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestMakeClass.test_dict,direct,tests/test_make.py:1419 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestMakeClass.test_simple,direct,tests/test_make.py:1404 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestMakeOrder.test_subclasses_cannot_be_compared,direct,tests/test_make.py:2572 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestTransformAttrs.test_empty,direct,tests/test_make.py:248 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestTransformAttrs.test_inherited,direct,tests/test_make.py:514 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestTransformAttrs.test_kw_only,direct,tests/test_make.py:301 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestTransformAttrs.test_mro,direct,tests/test_make.py:483 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestTransformAttrs.test_multiple_inheritance_old,direct,tests/test_make.py:394 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestTransformAttrs.test_multiple_inheritance_proper_mro,direct,tests/test_make.py:446 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestTransformAttrs.test_overwrite_proper_mro,direct,tests/test_make.py:429 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestTransformAttrs.test_these_leave_body,direct,tests/test_make.py:366 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_make.py::TestTransformAttrs.test_these_ordered,direct,tests/test_make.py:381 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_next_gen.py::TestNextGen.test_discard_context,dispatch,tests/test_next_gen.py:317 (added after comparing)
+attrs,src/attr/_make.py::attrs,tests/test_next_gen.py::TestNextGen.test_setting_exception_mutable_attributes,dispatch,tests/test_next_gen.py:347 (added after comparing)
+attrs,src/attr/_make.py::attrs,tests/test_pattern_matching.py::TestPatternMatching.test_simple_match_case,dispatch,tests/test_pattern_matching.py:20 (added after comparing)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::<module>,direct,tests/test_setattr.py:15 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_change,direct,tests/test_setattr.py:35 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_change_with_generator_hook,direct,tests/test_setattr.py:59 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_frozen_attribute,direct,tests/test_setattr.py:101 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_frozen_on_setattr_attribute_is_caught,direct,tests/test_setattr.py:402 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_frozen_on_setattr_class_is_caught,direct,tests/test_setattr.py:389 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_frozen_on_setattr_nops,direct,tests/test_setattr.py:414 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_generator_hook_class_level,direct,tests/test_setattr.py:246 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_generator_hook_executes_after_yielding,direct,tests/test_setattr.py:82 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_generator_hook_not_called_in_init,direct,tests/test_setattr.py:202 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_generator_post_yield_exception,direct,tests/test_setattr.py:292 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_generator_pre_yield_exception,direct,tests/test_setattr.py:271 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_generator_yields_multiple_times,direct,tests/test_setattr.py:318 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_no_validator_no_converter,direct,tests/test_setattr.py:349 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_pipe,direct,tests/test_setattr.py:167 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_setattr_auto_detect_frozen,direct,tests/test_setattr.py:566 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_setattr_auto_detect_if_no_custom_setattr,direct,tests/test_setattr.py:533 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_setattr_auto_detect_on_setattr,direct,tests/test_setattr.py:581 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_setattr_inherited_do_not_reset,direct,tests/test_setattr.py:458 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_setattr_inherited_do_not_reset_intermediate,direct,tests/test_setattr.py:602 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_setattr_reset_if_no_custom_setattr,direct,tests/test_setattr.py:429 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_setattr_restore_respects_auto_detect,direct,tests/test_setattr.py:551 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_slotted_class_can_have_custom_setattr,direct,tests/test_setattr.py:495 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_slotted_confused,direct,tests/test_setattr.py:513 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_validate_respects_run_validators_config,direct,tests/test_setattr.py:364 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_setattr.py::TestSetAttr.test_validator,direct,tests/test_setattr.py:126 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::<module>,direct,tests/test_slots.py:30 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::TestClosureCellRewriting.test_cls_static,direct,tests/test_slots.py:484 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::TestClosureCellRewriting.test_inheritance,direct,tests/test_slots.py:453 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::TestPickle.test_no_getstate_setstate_if_option_false,direct,tests/test_slots.py:665 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_bare_inheritance_from_slots,direct,tests/test_slots.py:354 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_implicitly_weakrefable,direct,tests/test_slots.py:525 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_inheritance_from_nonslots,direct,tests/test_slots.py:151 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_inheritance_from_slots,direct,tests/test_slots.py:247 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_inheritance_from_slots_with_attribute_override,direct,tests/test_slots.py:293 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_inherited_slot_reuses_slot_descriptor,direct,tests/test_slots.py:334 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_nonslots_these,direct,tests/test_slots.py:210 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_not_weakrefable,direct,tests/test_slots.py:507 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_base_of_slotted,direct,tests/test_slots.py:116 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_cached_properties_work_independently,direct,tests/test_slots.py:1128 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_cached_property_allows_call,direct,tests/test_slots.py:744 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_cached_property_called_independent_across_instances,direct,tests/test_slots.py:1108 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_cached_property_class_does_not_have__dict__,direct,tests/test_slots.py:760 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_cached_property_is_not_called_at_construction,direct,tests/test_slots.py:1067 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_cached_property_raising_attributeerror,direct,tests/test_slots.py:837 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_cached_property_repeat_call_only_once,direct,tests/test_slots.py:1087 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_cached_property_with_empty_getattr_raises_attribute_error_of_requested,direct,tests/test_slots.py:814 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_cached_property_with_getattr_calls_getattr_for_missing_attributes,direct,tests/test_slots.py:872 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_empty_cell,direct,tests/test_slots.py:615 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_getattr_in_subclass_gets_superclass_cached_property,direct,tests/test_slots.py:916 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_getattr_in_superclass__is_called_for_missing_attributes_when_cached_property_present,direct,tests/test_slots.py:893 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_sub_class_avoids_duplicated_slots,direct,tests/test_slots.py:1022 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_sub_class_with_actual_slot,direct,tests/test_slots.py:1045 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_sub_class_with_independent_cached_properties_both_work,direct,tests/test_slots.py:946 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_super_property_get,direct,tests/test_slots.py:690 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_super_property_get_shortcut,direct,tests/test_slots.py:721 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_unpickle_after_attr_added,direct,tests/test_slots.py:1186 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_unpickle_after_attr_removed,direct,tests/test_slots.py:1163 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slots_with_multiple_cached_property_subclasses_works,direct,tests/test_slots.py:969 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_slotted_cached_property_can_access_super,direct,tests/test_slots.py:1004 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_weakref_does_not_add_a_field,direct,tests/test_slots.py:555 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::test_weakrefable,direct,tests/test_slots.py:540 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::tests_weakref_does_not_add_when_inheriting_with_weakref,direct,tests/test_slots.py:568 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_slots.py::tests_weakref_does_not_add_with_weakref_attribute,direct,tests/test_slots.py:588 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestAnd.test_sugar,direct,tests/test_validators.py:316 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestIn_.test_is_hashable,direct,tests/test_validators.py:463 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestLtLeGeGtNe.test_check_invalid,direct,tests/test_validators.py:943 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestLtLeGeGtNe.test_check_valid,direct,tests/test_validators.py:924 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestLtLeGeGtNe.test_retrieve_bound,direct,tests/test_validators.py:902 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMatchesRe.test_different_func,direct,tests/test_validators.py:235 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMatchesRe.test_flags,direct,tests/test_validators.py:201 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMatchesRe.test_match,direct,tests/test_validators.py:184 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMatchesRe.test_precompiled_pattern,direct,tests/test_validators.py:213 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMaxLen.test_check_invalid,direct,tests/test_validators.py:1018 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMaxLen.test_check_valid,direct,tests/test_validators.py:1000 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMaxLen.test_retrieve_max_len,direct,tests/test_validators.py:977 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMinLen.test_check_invalid,direct,tests/test_validators.py:1089 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMinLen.test_check_valid,direct,tests/test_validators.py:1071 (ast pattern)
+attrs,src/attr/_make.py::attrs,tests/test_validators.py::TestMinLen.test_retrieve_min_len,direct,tests/test_validators.py:1050 (ast pattern)
+attrs,src/attr/_make.py::attrs,typing_tests/classic_api.py::<module>,direct,typing_tests/classic_api.py:18 (ast pattern)
+attrs,src/attr/_make.py::attrs,typing_tests/converters.py::<module>,direct,typing_tests/converters.py:117 (ast pattern)
+attrs,src/attr/_make.py::attrs,typing_tests/defaults.py::<module>,direct,typing_tests/defaults.py:43 (ast pattern)
+attrs,src/attr/_make.py::attrs,typing_tests/mypy.py::<module>,direct,typing_tests/mypy.py:17 (ast pattern)
+attrs,src/attr/validators.py::_DeepMapping.__call__,tests/test_validators.py::TestDeepMapping.test_fail_invalid_key,direct,tests/test_validators.py:732
+attrs,src/attr/validators.py::_DeepMapping.__call__,tests/test_validators.py::TestDeepMapping.test_fail_invalid_mapping,direct,tests/test_validators.py:721
+attrs,src/attr/validators.py::_DeepMapping.__call__,tests/test_validators.py::TestDeepMapping.test_fail_invalid_member,direct,tests/test_validators.py:743
+attrs,src/attr/validators.py::_DeepMapping.__call__,tests/test_validators.py::TestDeepMapping.test_key_validator_can_be_none,direct,tests/test_validators.py:781
+attrs,src/attr/validators.py::_DeepMapping.__call__,tests/test_validators.py::TestDeepMapping.test_success,direct,tests/test_validators.py:678
+attrs,src/attr/validators.py::_DeepMapping.__call__,tests/test_validators.py::TestDeepMapping.test_value_validator_can_be_none,direct,tests/test_validators.py:790
+attrs,src/attr/validators.py::_SubclassOfValidator.__call__,src/attr/validators.py::_DeepIterable.__call__,dispatch,src/attr/validators.py:661 member_validator
+attrs,src/attr/validators.py::_SubclassOfValidator.__call__,tests/test_validators.py::TestSubclassOf.test_fail,direct,tests/test_validators.py:1130
+attrs,src/attr/validators.py::_SubclassOfValidator.__call__,tests/test_validators.py::TestSubclassOf.test_subclass,direct,tests/test_validators.py:1121
+attrs,src/attr/validators.py::_SubclassOfValidator.__call__,tests/test_validators.py::TestSubclassOf.test_success,direct,tests/test_validators.py:1113
+attrs,typing_tests/baseline.py::ValidatedSetter2,(none),,
+attrs,typing_tests/classic_api.py::GG,typing_tests/classic_api.py::<module>,direct,typing_tests/classic_api.py:47
+attrs,typing_tests/defaults.py::DecoratorDefaultAfterDefault,typing_tests/defaults.py::<module>,direct,typing_tests/defaults.py:36
+click,examples/imagepipe/imagepipe.py::cli,(none),,
+click,src/click/_compat.py::_find_binary_writer,src/click/_compat.py::_force_correct_text_stream,dispatch,src/click/_compat.py:262
+click,src/click/_compat.py::_find_binary_writer,src/click/_compat.py::get_binary_stderr,direct,src/click/_compat.py:334
+click,src/click/_compat.py::_find_binary_writer,src/click/_compat.py::get_binary_stdout,direct,src/click/_compat.py:327
+click,src/click/_compat.py::_find_binary_writer,src/click/utils.py::echo,direct,src/click/utils.py:316
+click,src/click/_compat.py::get_binary_stdout,src/click/_compat.py::open_stream,direct,src/click/_compat.py:389
+click,src/click/_compat.py::get_binary_stdout,src/click/utils.py::_get_binary_stream,dispatch,src/click/utils.py:343
+click,src/click/decorators.py::pass_context.new_func,src/click/core.py::Context.invoke,dispatch,src/click/core.py:922
+click,src/click/shell_completion.py::BashComplete.format_completion,src/click/shell_completion.py::ShellComplete.complete,dispatch,src/click/shell_completion.py:384
+click,src/click/shell_completion.py::FishComplete,src/click/shell_completion.py::shell_complete,dispatch,src/click/shell_completion.py:44
+click,src/click/shell_completion.py::FishComplete,tests/test_shell_completion.py::test_fish_format_completion_escapes_help,direct,tests/test_shell_completion.py:624
+click,src/click/termui.py::confirm,src/click/core.py::Option.prompt_for_value,direct,src/click/core.py:4080
+click,src/click/termui.py::confirm,tests/test_termui.py::test_prompt_and_confirm_ansi_respects_color.cli,dispatch,tests/test_termui.py:1438 (added after comparing)
+click,src/click/termui.py::confirm,tests/test_utils/test_confirm.py::test_prompts.test,direct,tests/test_utils/test_confirm.py:7
+click,src/click/termui.py::confirm,tests/test_utils/test_confirm.py::test_prompts.test_no,direct,tests/test_utils/test_confirm.py:26
+click,src/click/termui.py::confirm,tests/test_utils/test_echo.py::test_echo_writing_to_standard_error,direct,tests/test_utils/test_echo.py:134
+click,src/click/termui.py::confirm,tests/test_utils/test_prompt.py::<module>,direct,tests/test_utils/test_prompt.py:67
+click,src/click/testing.py::BytesIOCopy.write,(open),,called by TextIOWrapper for every write to the replaced sys.stdout/stderr
+click,src/click/testing.py::StreamMixer,src/click/testing.py::CliRunner.isolation,direct,src/click/testing.py:472
+click,src/click/testing.py::StreamMixer,tests/test_stream_lifecycle.py::test_mixer_buffers_survive_wrapper_gc,direct,tests/test_stream_lifecycle.py:119
+click,src/click/testing.py::_NamedTextIOWrapper.__init__,(none),,
+click,src/click/types.py::FloatRange._clamp,src/click/types.py::_NumberRangeBase.convert,dispatch,src/click/types.py:654
+click,src/click/types.py::NumberRangeInfoDict,(none),,
+click,src/click/types.py::UnprocessedParamType,src/click/types.py::<module>,direct,src/click/types.py:1382
+click,src/click/utils.py::_LazyFile,src/click/types.py::File.convert,direct,src/click/types.py:968
+click,src/click/utils.py::_LazyFile,src/click/utils.py::open_file,direct,src/click/utils.py:384
+click,src/click/utils.py::_LazyFile,tests/test_utils/test_LazyFile.py::test_iter_lazyfile,direct,tests/test_utils/test_LazyFile.py:9
+httpx,httpx/_api.py::patch,tests/test_api.py::test_patch,direct,tests/test_api.py:64
+httpx,httpx/_auth.py::BasicAuth,httpx/_client.py::BaseClient._build_auth,direct,httpx/_client.py:449
+httpx,httpx/_auth.py::BasicAuth,httpx/_client.py::BaseClient._build_request_auth,direct,httpx/_client.py:471
+httpx,httpx/_auth.py::BasicAuth,tests/test_auth.py::test_basic_auth,direct,tests/test_auth.py:15
+httpx,httpx/_client.py::BaseClient._get_proxy_map,httpx/_client.py::AsyncClient.__init__,direct,httpx/_client.py:1400
+httpx,httpx/_client.py::BaseClient._get_proxy_map,httpx/_client.py::Client.__init__,direct,httpx/_client.py:686
+httpx,httpx/_client.py::Client.__init__,(none),,
+httpx,httpx/_config.py::create_ssl_context,httpx/_transports/default.py::AsyncHTTPTransport.__init__,direct,httpx/_transports/default.py:297
+httpx,httpx/_config.py::create_ssl_context,httpx/_transports/default.py::HTTPTransport.__init__,direct,httpx/_transports/default.py:153
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_SSLContext_with_get_request,direct,tests/test_config.py:83
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_config,direct,tests/test_config.py:12
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_config_cert_and_encrypted_key,direct,tests/test_config.py:54
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_config_cert_and_key,direct,tests/test_config.py:44
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_config_cert_and_key_invalid_password,direct,tests/test_config.py:64
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_config_cert_without_key_raises,direct,tests/test_config.py:72
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_config_no_verify,direct,tests/test_config.py:77
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_config_verify_directory,direct,tests/test_config.py:37
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_config_verify_existing_file,direct,tests/test_config.py:30
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_config_verify_non_existing_file,direct,tests/test_config.py:19
+httpx,httpx/_config.py::create_ssl_context,tests/test_config.py::test_load_ssl_with_keylog,direct,tests/test_config.py:25
+httpx,httpx/_decoders.py::ContentDecoder.flush,httpx/_decoders.py::MultiDecoder.flush,direct,httpx/_decoders.py:224
+httpx,httpx/_decoders.py::ContentDecoder.flush,httpx/_models.py::Response.aiter_bytes,direct,httpx/_models.py:1001
+httpx,httpx/_decoders.py::ContentDecoder.flush,httpx/_models.py::Response.iter_bytes,direct,httpx/_models.py:901
+httpx,httpx/_decoders.py::TextDecoder.__init__,(none),,
+httpx,httpx/_exceptions.py::ConnectError,httpx/_transports/default.py::map_httpcore_exceptions,dispatch,httpx/_transports/default.py:118
+httpx,httpx/_exceptions.py::ProtocolError,httpx/_auth.py::DigestAuth._parse_challenge,direct,httpx/_auth.py:253
+httpx,httpx/_exceptions.py::ProtocolError,httpx/_auth.py::DigestAuth._resolve_qop,direct,httpx/_auth.py:340
+httpx,httpx/_exceptions.py::ProtocolError,httpx/_transports/default.py::map_httpcore_exceptions,dispatch,httpx/_transports/default.py:118
+httpx,httpx/_models.py::Response,httpx/_transports/asgi.py::ASGITransport.handle_async_request,direct,httpx/_transports/asgi.py:187 (ast pattern)
+httpx,httpx/_models.py::Response,httpx/_transports/default.py::AsyncHTTPTransport.handle_async_request,direct,httpx/_transports/default.py:398 (ast pattern)
+httpx,httpx/_models.py::Response,httpx/_transports/default.py::HTTPTransport.handle_request,direct,httpx/_transports/default.py:254 (ast pattern)
+httpx,httpx/_models.py::Response,httpx/_transports/wsgi.py::WSGITransport.handle_request,direct,httpx/_transports/wsgi.py:149 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_async_client.py::hello_world,direct,tests/client/test_async_client.py:256 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_async_client.py::mounted,direct,tests/client/test_async_client.py:298 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_async_client.py::test_async_mock_transport.hello_world,direct,tests/client/test_async_client.py:319 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_async_client.py::test_cancellation_during_stream.response_with_cancel_during_stream,direct,tests/client/test_async_client.py:357 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_async_client.py::unmounted,direct,tests/client/test_async_client.py:293 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_auth.py::App.__call__,direct,tests/client/test_auth.py:35 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_auth.py::DigestApp.__call__,direct,tests/client/test_auth.py:57 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_auth.py::DigestApp.challenge_send,direct,tests/client/test_auth.py:84 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_client.py::echo_raw_headers,direct,tests/client/test_client.py:341 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_client.py::hello_world,direct,tests/client/test_client.py:302 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_client.py::mounted,direct,tests/client/test_client.py:374 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_client.py::test_client_decode_text_using_autodetect.cp1252_but_no_content_type,direct,tests/client/test_client.py:426 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_client.py::test_client_decode_text_using_explicit_encoding.cp1252_but_no_content_type,direct,tests/client/test_client.py:453 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_client.py::unmounted,direct,tests/client/test_client.py:369 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_cookies.py::get_and_set_cookies,direct,tests/client/test_cookies.py:11 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_event_hooks.py::app,direct,tests/client/test_event_hooks.py:8 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_headers.py::echo_headers,direct,tests/client/test_headers.py:10 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_headers.py::echo_repeated_headers_items,direct,tests/client/test_headers.py:20 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_headers.py::echo_repeated_headers_multi_items,direct,tests/client/test_headers.py:15 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_queryparams.py::hello_world,direct,tests/client/test_queryparams.py:5 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_redirects.py::cookie_sessions,direct,tests/client/test_redirects.py:377 (ast pattern)
+httpx,httpx/_models.py::Response,tests/client/test_redirects.py::redirects,direct,tests/client/test_redirects.py:16 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_cookies.py::test_multiple_set_cookie,direct,tests/models/test_cookies.py:72 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_headers.py::test_parse_header_links,direct,tests/models/test_headers.py:213 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_headers.py::test_parse_header_links_no_link,direct,tests/models/test_headers.py:218 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aclose_on_sync,direct,tests/models/test_responses.py:511 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aiter_bytes,direct,tests/models/test_responses.py:574 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aiter_bytes_with_chunk_size,direct,tests/models/test_responses.py:587 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aiter_lines,direct,tests/models/test_responses.py:673 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aiter_raw,direct,tests/models/test_responses.py:472 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aiter_raw_increments_updates_counter,direct,tests/models/test_responses.py:522 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aiter_raw_on_sync,direct,tests/models/test_responses.py:500 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aiter_raw_with_chunksize,direct,tests/models/test_responses.py:482 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aiter_text,direct,tests/models/test_responses.py:636 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aiter_text_with_chunk_size,direct,tests/models/test_responses.py:649 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_aread,direct,tests/models/test_responses.py:353 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_async_streaming_response,direct,tests/models/test_responses.py:702 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_cannot_access_unset_request,direct,tests/models/test_responses.py:935 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_cannot_aread_after_response_closed,direct,tests/models/test_responses.py:759 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_cannot_aread_after_stream_consumed,direct,tests/models/test_responses.py:733 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_cannot_read_after_response_closed,direct,tests/models/test_responses.py:747 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_cannot_read_after_stream_consumed,direct,tests/models/test_responses.py:718 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_close_on_async,direct,tests/models/test_responses.py:452 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_decode_error_with_request,direct,tests/models/test_responses.py:893 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_elapsed_not_available_until_closed,direct,tests/models/test_responses.py:771 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_empty_aread,direct,tests/models/test_responses.py:372 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_empty_read,direct,tests/models/test_responses.py:337 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_generator_with_content_length_header,direct,tests/models/test_responses.py:954 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_generator_with_transfer_encoding_header,direct,tests/models/test_responses.py:945 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_bytes,direct,tests/models/test_responses.py:531 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_bytes_doesnt_return_empty_chunks,direct,tests/models/test_responses.py:566 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_bytes_with_chunk_size,direct,tests/models/test_responses.py:540 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_bytes_with_empty_response,direct,tests/models/test_responses.py:554 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_lines,direct,tests/models/test_responses.py:663 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_raw,direct,tests/models/test_responses.py:387 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_raw_doesnt_return_empty_chunks,direct,tests/models/test_responses.py:423 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_raw_increments_updates_counter,direct,tests/models/test_responses.py:462 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_raw_on_async,direct,tests/models/test_responses.py:442 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_raw_on_iterable,direct,tests/models/test_responses.py:430 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_raw_with_chunksize,direct,tests/models/test_responses.py:399 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_text,direct,tests/models/test_responses.py:601 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_iter_text_with_chunk_size,direct,tests/models/test_responses.py:613 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_json_with_options,direct,tests/models/test_responses.py:805 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_json_with_specified_charset,direct,tests/models/test_responses.py:855 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_json_with_specified_encoding,direct,tests/models/test_responses.py:793 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_json_without_specified_charset,direct,tests/models/test_responses.py:830 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_link_headers,direct,tests/models/test_responses.py:880 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_raise_for_status,direct,tests/models/test_responses.py:95 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_read,direct,tests/models/test_responses.py:319 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response,direct,tests/models/test_responses.py:32 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_async_streaming_picklable,direct,tests/models/test_responses.py:978 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_content,direct,tests/models/test_responses.py:47 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_content_type_encoding,direct,tests/models/test_responses.py:163 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_decode_text_using_autodetect,direct,tests/models/test_responses.py:1010 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_decode_text_using_explicit_encoding,direct,tests/models/test_responses.py:1035 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_default_to_utf8_encoding,direct,tests/models/test_responses.py:177 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_fallback_to_utf8_encoding,direct,tests/models/test_responses.py:191 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_force_encoding,direct,tests/models/test_responses.py:290 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_force_encoding_after_text_accessed,direct,tests/models/test_responses.py:302 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_html,direct,tests/models/test_responses.py:68 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_json,direct,tests/models/test_responses.py:80 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_no_charset_with_ascii_content,direct,tests/models/test_responses.py:207 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_no_charset_with_cp_1252_content,direct,tests/models/test_responses.py:254 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_no_charset_with_iso_8859_1_content,direct,tests/models/test_responses.py:240 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_no_charset_with_utf8_content,direct,tests/models/test_responses.py:224 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_non_text_encoding,direct,tests/models/test_responses.py:266 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_picklable,direct,tests/models/test_responses.py:959 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_repr,direct,tests/models/test_responses.py:150 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_set_explicit_encoding,direct,tests/models/test_responses.py:279 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_text,direct,tests/models/test_responses.py:56 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_response_with_unset_request,direct,tests/models/test_responses.py:917 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_set_request_after_init,direct,tests/models/test_responses.py:926 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_sync_streaming_response,direct,tests/models/test_responses.py:685 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_unknown_status_code,direct,tests/models/test_responses.py:781 (ast pattern)
+httpx,httpx/_models.py::Response,tests/models/test_responses.py::test_value_error_without_request,direct,tests/models/test_responses.py:913 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_auth.py::set_cookies,direct,tests/test_auth.py:113 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_auth.py::test_basic_auth,direct,tests/test_auth.py:24 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_auth.py::test_digest_auth_rfc_2069,direct,tests/test_auth.py:166 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_auth.py::test_digest_auth_rfc_7616_md5,direct,tests/test_auth.py:217 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_auth.py::test_digest_auth_rfc_7616_sha_256,direct,tests/test_auth.py:277 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_auth.py::test_digest_auth_setting_cookie_in_request,direct,tests/test_auth.py:139 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_auth.py::test_digest_auth_with_200,direct,tests/test_auth.py:39 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_auth.py::test_digest_auth_with_401,direct,tests/test_auth.py:57 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_auth.py::test_digest_auth_with_401_nonce_counting,direct,tests/test_auth.py:82 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_content.py::test_allow_nan_false,direct,tests/test_content.py:514 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_content.py::test_ensure_ascii_false_with_french_characters,direct,tests/test_content.py:491 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_content.py::test_response_aiterator_content,direct,tests/test_content.py:471 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_content.py::test_response_bytes_content,direct,tests/test_content.py:434 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_content.py::test_response_empty_content,direct,tests/test_content.py:420 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_content.py::test_response_invalid_argument,direct,tests/test_content.py:486 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_content.py::test_response_iterator_content,direct,tests/test_content.py:452 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_content.py::test_separators_for_compact_json,direct,tests/test_content.py:500 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_brotli,direct,tests/test_decoders.py:70 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_decoders_empty_cases,direct,tests/test_decoders.py:218 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_decoding_errors,direct,tests/test_decoders.py:228 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_deflate,direct,tests/test_decoders.py:25 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_empty_content,direct,tests/test_decoders.py:207 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_gzip,direct,tests/test_decoders.py:57 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_invalid_content_encoding_header,direct,tests/test_decoders.py:350 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_line_decoder_cr,direct,tests/test_decoders.py:318 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_line_decoder_crnl,direct,tests/test_decoders.py:332 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_line_decoder_nl,direct,tests/test_decoders.py:304 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_multi,direct,tests/test_decoders.py:156 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_multi_with_identity,direct,tests/test_decoders.py:169 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_streaming,direct,tests/test_decoders.py:195 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_streaming_text_decoder,direct,tests/test_decoders.py:299 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_text_decoder_empty_cases,direct,tests/test_decoders.py:284 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_text_decoder_known_encoding,direct,tests/test_decoders.py:273 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_text_decoder_with_autodetect,direct,tests/test_decoders.py:254 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_zlib,direct,tests/test_decoders.py:43 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_zstd,direct,tests/test_decoders.py:83 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_zstd_decoding_error,direct,tests/test_decoders.py:96 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_zstd_empty,direct,tests/test_decoders.py:105 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_zstd_multiframe,direct,tests/test_decoders.py:139 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_decoders.py::test_zstd_truncated,direct,tests/test_decoders.py:115 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_multipart.py::echo_request_content,direct,tests/test_multipart.py:13 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_utils.py::test_bad_utf_like_encoding,direct,tests/test_utils.py:33 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_utils.py::test_encoded,direct,tests/test_utils.py:27 (ast pattern)
+httpx,httpx/_models.py::Response,tests/test_utils.py::test_guess_by_bom,direct,tests/test_utils.py:49 (ast pattern)
+httpx,httpx/_transports/wsgi.py::WSGITransport.handle_request.start_response,tests/test_wsgi.py::application_factory.application,dispatch,tests/test_wsgi.py:25
+httpx,httpx/_transports/wsgi.py::WSGITransport.handle_request.start_response,tests/test_wsgi.py::echo_body,dispatch,tests/test_wsgi.py:43
+httpx,httpx/_transports/wsgi.py::WSGITransport.handle_request.start_response,tests/test_wsgi.py::echo_body_with_response_stream,dispatch,tests/test_wsgi.py:55
+httpx,httpx/_transports/wsgi.py::WSGITransport.handle_request.start_response,tests/test_wsgi.py::raise_exc,dispatch,tests/test_wsgi.py:83
+httpx,httpx/_transports/wsgi.py::WSGITransport.handle_request.start_response,tests/test_wsgi.py::test_wsgi_server_protocol.app,dispatch,tests/test_wsgi.py:194
+httpx,httpx/_utils.py::URLPattern,httpx/_client.py::AsyncClient.__init__,direct,httpx/_client.py:1413
+httpx,httpx/_utils.py::URLPattern,httpx/_client.py::Client.__init__,direct,httpx/_client.py:698
+httpx,httpx/_utils.py::URLPattern,tests/test_utils.py::test_pattern_priority,direct,tests/test_utils.py:139
+httpx,httpx/_utils.py::URLPattern,tests/test_utils.py::test_url_matches,direct,tests/test_utils.py:133
+httpx,httpx/_utils.py::is_ipv6_hostname,httpx/_utils.py::get_environment_proxies,direct,httpx/_utils.py:69
+requests,src/requests/_types.py::SupportsRead,(none),,
+requests,src/requests/auth.py::HTTPDigestAuth.build_digest_header.KD,src/requests/auth.py::HTTPDigestAuth.build_digest_header,direct,src/requests/auth.py:242
+requests,src/requests/auth.py::HTTPDigestAuth.build_digest_header.sha256_utf8,src/requests/auth.py::HTTPDigestAuth.build_digest_header,dispatch,src/requests/auth.py:224
+requests,src/requests/auth.py::HTTPDigestAuth.build_digest_header.sha256_utf8,src/requests/auth.py::HTTPDigestAuth.build_digest_header.KD,dispatch,src/requests/auth.py:211
+requests,src/requests/cookies.py::MockRequest.origin_req_host,src/requests/cookies.py::extract_cookies_to_jar,external,src/requests/cookies.py:150
+requests,src/requests/cookies.py::MockRequest.origin_req_host,src/requests/cookies.py::get_cookie_header,external,src/requests/cookies.py:160
+requests,src/requests/cookies.py::RequestsCookieJar,src/requests/cookies.py::RequestsCookieJar.copy,direct,src/requests/cookies.py:469
+requests,src/requests/cookies.py::RequestsCookieJar,src/requests/cookies.py::cookiejar_from_dict,direct,src/requests/cookies.py:593
+requests,src/requests/cookies.py::RequestsCookieJar,src/requests/sessions.py::Session.prepare_request,direct,src/requests/sessions.py:532
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_requests.py::TestRequests.test_cookie_as_dict_items,direct,tests/test_requests.py:1394
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_requests.py::TestRequests.test_cookie_as_dict_keeps_items,direct,tests/test_requests.py:1343
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_requests.py::TestRequests.test_cookie_as_dict_keeps_len,direct,tests/test_requests.py:1323
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_requests.py::TestRequests.test_cookie_as_dict_keys,direct,tests/test_requests.py:1362
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_requests.py::TestRequests.test_cookie_as_dict_values,direct,tests/test_requests.py:1378
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_requests.py::TestRequests.test_cookie_duplicate_names_different_domains,direct,tests/test_requests.py:1409
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_requests.py::TestRequests.test_cookie_duplicate_names_raises_cookie_conflict_error,direct,tests/test_requests.py:1429
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_requests.py::TestRequests.test_cookie_parameters,direct,tests/test_requests.py:1305
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_requests.py::TestRequests.test_cookie_policy_copy,direct,tests/test_requests.py:1439
+requests,src/requests/cookies.py::RequestsCookieJar,tests/test_utils.py::<module>,direct,tests/test_utils.py:800
+requests,src/requests/cookies.py::create_cookie,src/requests/cookies.py::RequestsCookieJar.set,direct,src/requests/cookies.py:246
+requests,src/requests/cookies.py::create_cookie,src/requests/cookies.py::cookiejar_from_dict,direct,src/requests/cookies.py:599
+requests,src/requests/cookies.py::create_cookie,src/requests/cookies.py::morsel_to_cookie,direct,src/requests/cookies.py:543
+requests,src/requests/exceptions.py::ConnectTimeout,src/requests/adapters.py::HTTPAdapter.send,direct,src/requests/adapters.py:717
+requests,src/requests/exceptions.py::ContentDecodingError,src/requests/models.py::Response.iter_content.generate,direct,src/requests/models.py:943
+requests,src/requests/models.py::PreparedRequest.prepare_url,src/requests/models.py::PreparedRequest.prepare,direct,src/requests/models.py:441
+requests,src/requests/models.py::Response.__exit__,tests/test_requests.py::TestRequests.test_response_context_manager,dispatch,tests/test_requests.py:2186
+requests,src/requests/models.py::Response.__repr__,(none),,
+requests,src/requests/utils.py::proxy_bypass,src/requests/utils.py::should_bypass_proxies,direct,src/requests/utils.py:863

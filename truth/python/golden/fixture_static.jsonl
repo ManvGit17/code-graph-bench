@@ -1,0 +1,10 @@
+{"from": "shop/checkout.py::<module>", "kinds": ["decorator", "module"], "lines": [7], "to": "shop/util.py::logged"}
+{"from": "shop/checkout.py::checkout", "kinds": ["call"], "lines": [15], "to": "shop/checkout.py::format_receipt"}
+{"from": "shop/checkout.py::checkout", "kinds": ["call"], "lines": [14], "to": "shop/discounts.py::Discount.apply"}
+{"from": "shop/checkout.py::checkout", "kinds": ["call"], "lines": [13], "to": "shop/pricing.py::subtotal"}
+{"from": "shop/checkout.py::checkout", "kinds": ["call"], "lines": [15], "to": "shop/util.py::clamp"}
+{"from": "shop/discounts.py::HalfOff.apply", "kinds": ["call"], "lines": [11], "to": "shop/util.py::clamp"}
+{"from": "shop/pricing.py::subtotal", "kinds": ["call"], "lines": [7], "to": "shop/pricing.py::line_total"}
+{"from": "tests/test_checkout.py::CheckoutTest.test_checkout_half_off", "kinds": ["call"], "lines": [10], "to": "shop/checkout.py::checkout"}
+{"from": "tests/test_checkout.py::CheckoutTest.test_checkout_half_off", "kinds": ["ctor"], "lines": [10], "to": "shop/discounts.py::HalfOff"}
+{"from": "tests/test_checkout.py::CheckoutTest.test_subtotal", "kinds": ["call"], "lines": [13], "to": "shop/pricing.py::subtotal"}

@@ -1,0 +1,16 @@
+{"end": 15, "id": "shop/checkout.py::checkout", "kind": "function", "line": 12}
+{"end": 9, "id": "shop/checkout.py::format_receipt", "kind": "function", "line": 8}
+{"end": 6, "id": "shop/discounts.py::Discount", "kind": "class", "line": 4}
+{"end": 6, "id": "shop/discounts.py::Discount.apply", "kind": "method", "line": 5}
+{"end": 11, "id": "shop/discounts.py::HalfOff", "kind": "class", "line": 9}
+{"end": 11, "id": "shop/discounts.py::HalfOff.apply", "kind": "method", "line": 10}
+{"end": 3, "id": "shop/pricing.py::line_total", "kind": "function", "line": 1}
+{"end": 7, "id": "shop/pricing.py::subtotal", "kind": "function", "line": 6}
+{"end": 4, "id": "shop/report.py::Report", "kind": "class", "line": 2}
+{"end": 4, "id": "shop/report.py::Report.apply", "kind": "method", "line": 3}
+{"end": 5, "id": "shop/util.py::clamp", "kind": "function", "line": 4}
+{"end": 13, "id": "shop/util.py::logged", "kind": "function", "line": 8}
+{"end": 11, "id": "shop/util.py::logged.wrapper", "kind": "function", "line": 10}
+{"end": 13, "id": "tests/test_checkout.py::CheckoutTest", "kind": "class", "line": 8}
+{"end": 10, "id": "tests/test_checkout.py::CheckoutTest.test_checkout_half_off", "kind": "method", "line": 9}
+{"end": 13, "id": "tests/test_checkout.py::CheckoutTest.test_subtotal", "kind": "method", "line": 12}
