@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "hono",
+    "--tool",
+    "codebase-memory-mcp",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-21T13:41:14+00:00",
+  "index": {
+    "output": "{\"project\":\"D-cgb-data-work-track_a-codebase-memory-mcp-hono-hono\",\"excluded\":{\"dirs\":[\".git\",\".vscode\",\"runtime-tests/deno/.vscode\",\"benchmarks/routers-deno/.vscode\",\"benchmarks/deno/.vscode\"],\"count\":5,\"truncated\":false},\"not_indexed_files_count\":6,\"not_indexed_files\":{\"files\":[{\"path\":\"runtime-tests/deno/favicon.ico\",\"reason\":\"ignored-suffix\"},{\"path\":\"runtime-tests/bun/favicon.ico\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/images/hono-logo-monochrome.svg\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/images/hono-logo.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/images/hono-logo.svg\",\"reason\":\"ignored-suffix\"}],\"count\":6,\"truncated\":true,\"note\":\"Excluded by design (gitignore/.cbmignore/skip-lists); examples only \u2014 full list in 'logfile'.\"},\"skipped_count\":0,\"unresolved_calls_count\":148,\"logfile\":\"D:/cgb-data/cbm-private/cache/logs/D-cgb-data-work-track_a-codebase-memory-mcp-hono-hono-1797860454.log\",\"parse_partial_count\":7,\"parse_partial\":{\"files\":[{\"path\":\"src/context.ts\",\"error_ranges\":\"96-96,97-98,106-106,107-108,127-131,131-136,136-140,161-165,189-189,190-197,225-229\"},{\"path\":\"src/helper/ssg/middleware.ts\",\"error_ranges\":\"32-32,33-34\"},{\"path\":\"src/jsx/dom/index.ts\",\"error_ranges\":\"169-169\"},{\"path\":\"src/jsx/hooks/index.ts\",\"error_ranges\":\"179-180\"},{\"path\":\"src/jsx/index.ts\",\"error_ranges\":\"112-112\"}],\"count\":7,\"truncated\":true,\"note\":\"Indexed, but constructs in these line ranges may be missing (best-effort signal); examples only \u2014 full list via index_status or 'logfile'.\"},\"parse_unusable_count\":1,\"parse_unusable\":{\"files\":[{\"path\":\"src/helper/factory/index.ts\",\"whole_file\":true,\"range_end\":375}],\"count\":1,\"truncated\":false,\"note\":\"Indexed, but the parse failed across nearly the whole file, so line ranges are not useful here \u2014 read the source directly.\"},\"files_indexed\":445,\"parse_partial_pct\":1.5,\"nodes\":4252,\"edges\":12881,\"expected_nodes\":4252,\"expected_edges\":12881,\"adr_present\":false,\"adr_hint\":\"Project indexed. Consider creating an Architecture Decision Re"
+  },
+  "index_seconds": 17.1,
+  "peak_memory_mb": 863,
+  "queries_sha256": "fb2714e3b9098adf0d2c72db8fac0b084dfd8355795a472b6df786765fbe102a",
+  "raw_published": true,
+  "raw_sha256": "a018662b985ed598057a16d9bb5ad4600fa9b5a9377666396c2895ddc410609b",
+  "repo": "hono",
+  "started": "2026-12-21T13:40:42+00:00",
+  "tool": "codebase-memory-mcp",
+  "wall_seconds": 32.7
+}

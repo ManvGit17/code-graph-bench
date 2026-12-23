@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand",
+    "--tool",
+    "repowise",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-21T04:13:11+00:00",
+  "index": {
+    "output": "code\n  Scope                   Built from code \u00b7 git full \u00b7 last 5,000 commits                           \n  Indexed                 79 files \u00b7 200 symbols \u00b7 typescript 46%, javascript 20%, yaml 15%, json   \n                          9% +2 more                                                                \n  Documentation           42 pages built from code, not written by a model                          \n  Search                  full-text only                                                            \n  Elapsed                 32.7s                                                                     \n\n  What stood out                                                                                    \n  Hotspot       src/middleware/devtools.ts, changed in 56 commits  \n                Also in the dashboard: health and dead code.                                        \n\n  Connected         Claude Code, VS Code  \n  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         \n  Also installed    Cursor, OpenCode, GitHub Copilot CLI                        \n                    repowise agents add --target=cursor,opencode,copilot --yes  \n\n  Next              Ask your agent                                                                  \n                    \"Before I change src/middleware/devtools.ts, use Repowise to tell me what       \n                    depends on it, who knows it best, and what tends to break with it.\"             \n  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           \n  Repo report  .repowise/reports/repo-report.html  (template, free)                                 \n  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        \n  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   \n\n  Health check: 4/20 lowest-health files had a bug fix in the last 6 months, 2.08x the 10% baseline.\n\n"
+  },
+  "index_seconds": 55.1,
+  "peak_memory_mb": 477,
+  "queries_sha256": "fb2714e3b9098adf0d2c72db8fac0b084dfd8355795a472b6df786765fbe102a",
+  "raw_published": true,
+  "raw_sha256": "9ff33eba46868dfa8a2ca3c7d280ff53a44e45e3d61ba64d0c7384e6fd151feb",
+  "repo": "zustand",
+  "started": "2026-12-21T04:12:02+00:00",
+  "tool": "repowise",
+  "wall_seconds": 69.0
+}

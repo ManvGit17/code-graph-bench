@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand",
+    "--tool",
+    "gitnexus",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-21T04:11:06+00:00",
+  "index": {
+    "output": "ess (GITNEXUS_LBUG_EXTENSION_INSTALL=auto) or pre-installed for offline use. Run `gitnexus doctor` for details.\n\n  Repository indexed successfully (12.7s)\n\n  1,483 nodes | 2,827 edges | 96 clusters | 31 flows\n  D:\\cgb-data\\work\\track_a\\gitnexus\\zustand\\zustand\n\n  Warning: full-text/BM25 search is disabled \u2014 the LadybugDB FTS extension was unavailable.\n  Install it once with network access (GITNEXUS_LBUG_EXTENSION_INSTALL=auto), then run\n  `gitnexus analyze --repair-fts` to build the search indexes. Run `gitnexus doctor` for details.\n\n\n  GitNexus Analyzer (1.6.12)\n\n  GitNexus Analyzer (1.6.12)\n(node:9456) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n{\"level\":40,\"time\":1797826215797,\"name\":\"gitnexus\",\"msg\":\"[scope-resolution] 8 property read/write site(s) name a field that IS defined in this workspace, but only in another language, so per-language inference declined to link them. Queries for these fields return an empty result that does NOT mean \\\"unused\\\" \u2014 it means the definition anchor is in a different language. Affected: count (typescript), value (typescript), version (typescript)\"}\n{\"level\":40,\"time\":1797826220162,\"name\":\"gitnexus\",\"msg\":\"GitNexus: FTS extension unavailable; continuing without FTS features. extension install for fts failed with exit code 1: Error: IO exception: HTTP Returns: 404, Failed to download extension: \\\"fts\\\" from https://extension.ladybugdb.com/v0.18.1/win_amd64/fts/libfts.lbug_extension.; LOAD fts had failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts.\"}\n{\"level\":30,\"time\":1797826220263,\"name\":\"gitnexus\",\"msg\":\"name-fallback resolution: 8 call sites (8 distinct caller-file/name pairs), 0 refused as impossible (guessed/refused by language: javascript 8/0)\"}\n"
+  },
+  "index_seconds": 64.1,
+  "peak_memory_mb": 2607,
+  "queries_sha256": "fb2714e3b9098adf0d2c72db8fac0b084dfd8355795a472b6df786765fbe102a",
+  "raw_published": true,
+  "raw_sha256": "604f75fc2e91474ba3bf4ae55f93d04f47e767913e8c61f692ba6db40db93efd",
+  "repo": "zustand",
+  "started": "2026-12-21T04:09:17+00:00",
+  "tool": "gitnexus",
+  "wall_seconds": 109.5
+}

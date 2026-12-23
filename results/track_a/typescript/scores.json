@@ -1,0 +1,3260 @@
+{
+ "flags": {},
+ "other_kinds": [
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callers",
+   "tool": "graphify"
+  },
+  {
+   "expected": 398,
+   "found": 8,
+   "key": "static",
+   "kind": "module",
+   "question": "callers",
+   "tool": "graphify"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callers",
+   "tool": "graphify"
+  },
+  {
+   "expected": 121,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callers",
+   "tool": "graphify"
+  },
+  {
+   "expected": 1,
+   "found": 1,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callers",
+   "tool": "graphify"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callees",
+   "tool": "graphify"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "module",
+   "question": "callees",
+   "tool": "graphify"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callees",
+   "tool": "graphify"
+  },
+  {
+   "expected": 21,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callees",
+   "tool": "graphify"
+  },
+  {
+   "expected": 3,
+   "found": 1,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callees",
+   "tool": "graphify"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callers",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 402,
+   "found": 181,
+   "key": "static",
+   "kind": "module",
+   "question": "callers",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callers",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 121,
+   "found": 2,
+   "key": "static",
+   "kind": "property",
+   "question": "callers",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 1,
+   "found": 1,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callers",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callees",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "module",
+   "question": "callees",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callees",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 21,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callees",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 3,
+   "found": 3,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callees",
+   "tool": "codegraph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callers",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 334,
+   "found": 158,
+   "key": "static",
+   "kind": "module",
+   "question": "callers",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callers",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 121,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callers",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 1,
+   "found": 0,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callers",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callees",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "module",
+   "question": "callees",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callees",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 21,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callees",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 3,
+   "found": 0,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callees",
+   "tool": "codebase-memory-mcp"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callers",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 402,
+   "found": 175,
+   "key": "static",
+   "kind": "module",
+   "question": "callers",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callers",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 121,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callers",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 1,
+   "found": 1,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callers",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callees",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "module",
+   "question": "callees",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callees",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 21,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callees",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 3,
+   "found": 3,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callees",
+   "tool": "gitnexus"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callers",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 360,
+   "found": 162,
+   "key": "static",
+   "kind": "module",
+   "question": "callers",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callers",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 121,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callers",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 1,
+   "found": 1,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callers",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callees",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "module",
+   "question": "callees",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callees",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 21,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callees",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 3,
+   "found": 3,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callees",
+   "tool": "code-review-graph"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callers",
+   "tool": "repowise"
+  },
+  {
+   "expected": 362,
+   "found": 199,
+   "key": "static",
+   "kind": "module",
+   "question": "callers",
+   "tool": "repowise"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callers",
+   "tool": "repowise"
+  },
+  {
+   "expected": 121,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callers",
+   "tool": "repowise"
+  },
+  {
+   "expected": 1,
+   "found": 1,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callers",
+   "tool": "repowise"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "decorator",
+   "question": "callees",
+   "tool": "repowise"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "module",
+   "question": "callees",
+   "tool": "repowise"
+  },
+  {
+   "expected": 0,
+   "found": 0,
+   "key": "static",
+   "kind": "via_external",
+   "question": "callees",
+   "tool": "repowise"
+  },
+  {
+   "expected": 21,
+   "found": 0,
+   "key": "static",
+   "kind": "property",
+   "question": "callees",
+   "tool": "repowise"
+  },
+  {
+   "expected": 3,
+   "found": 1,
+   "key": "static",
+   "kind": "jsx",
+   "question": "callees",
+   "tool": "repowise"
+  }
+ ],
+ "queries_sha256": "fb2714e3b9098adf0d2c72db8fac0b084dfd8355795a472b6df786765fbe102a",
+ "scores": [
+  {
+   "asked": 74,
+   "emitted": 31,
+   "empty_answers": 33,
+   "error": 0,
+   "expected": 58,
+   "key": "static",
+   "not_found": 16,
+   "ok": 58,
+   "precision": 0.9032,
+   "precision_ci": [
+    0.8125,
+    1.0
+   ],
+   "precision_mean": 0.9467,
+   "question": "callers",
+   "quiet_when_nothing": [
+    19,
+    19
+   ],
+   "recall": 0.4828,
+   "recall_all_asked": 0.3944,
+   "recall_ci": [
+    0.3226,
+    0.6458
+   ],
+   "recall_mean": 0.5962,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 28,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 105,
+   "empty_answers": 37,
+   "error": 0,
+   "expected": 134,
+   "key": "static",
+   "not_found": 12,
+   "ok": 90,
+   "precision": 0.9714,
+   "precision_ci": [
+    0.9254,
+    1.0
+   ],
+   "precision_mean": 0.9528,
+   "question": "callers",
+   "quiet_when_nothing": [
+    31,
+    33
+   ],
+   "recall": 0.7612,
+   "recall_all_asked": 0.6986,
+   "recall_ci": [
+    0.6742,
+    0.8542
+   ],
+   "recall_mean": 0.8541,
+   "repo": "h3",
+   "repos": 1,
+   "right": 102,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 78,
+   "empty_answers": 45,
+   "error": 0,
+   "expected": 120,
+   "key": "static",
+   "not_found": 10,
+   "ok": 97,
+   "precision": 0.859,
+   "precision_ci": [
+    0.7692,
+    0.9512
+   ],
+   "precision_mean": 0.8673,
+   "question": "callers",
+   "quiet_when_nothing": [
+    33,
+    38
+   ],
+   "recall": 0.5583,
+   "recall_all_asked": 0.5537,
+   "recall_ci": [
+    0.4308,
+    0.7053
+   ],
+   "recall_mean": 0.6858,
+   "repo": "hono",
+   "repos": 1,
+   "right": 67,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 214,
+   "empty_answers": 115,
+   "error": 0,
+   "expected": 312,
+   "key": "static",
+   "not_found": 38,
+   "ok": 245,
+   "precision": 0.9206,
+   "precision_ci": [
+    0.8667,
+    0.961
+   ],
+   "precision_mean": 0.9174,
+   "question": "callers",
+   "quiet_when_nothing": [
+    83,
+    90
+   ],
+   "recall": 0.6314,
+   "recall_all_asked": 0.5828,
+   "recall_ci": [
+    0.5443,
+    0.7143
+   ],
+   "recall_mean": 0.7251,
+   "repo": "all",
+   "repos": 3,
+   "right": 197,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 29,
+   "empty_answers": 44,
+   "error": 0,
+   "expected": 48,
+   "key": "static",
+   "not_found": 16,
+   "ok": 58,
+   "precision": 0.8966,
+   "precision_ci": [
+    0.7059,
+    1.0
+   ],
+   "precision_mean": 0.881,
+   "question": "callees",
+   "quiet_when_nothing": [
+    36,
+    37
+   ],
+   "recall": 0.5417,
+   "recall_all_asked": 0.4643,
+   "recall_ci": [
+    0.3556,
+    0.7188
+   ],
+   "recall_mean": 0.5269,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 26,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 75,
+   "empty_answers": 46,
+   "error": 0,
+   "expected": 76,
+   "key": "static",
+   "not_found": 12,
+   "ok": 81,
+   "precision": 0.9867,
+   "precision_ci": [
+    0.962,
+    1.0
+   ],
+   "precision_mean": 0.9968,
+   "question": "callees",
+   "quiet_when_nothing": [
+    45,
+    45
+   ],
+   "recall": 0.9737,
+   "recall_all_asked": 0.8605,
+   "recall_ci": [
+    0.9326,
+    1.0
+   ],
+   "recall_mean": 0.9653,
+   "repo": "h3",
+   "repos": 1,
+   "right": 74,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 82,
+   "empty_answers": 36,
+   "error": 0,
+   "expected": 105,
+   "key": "static",
+   "not_found": 10,
+   "ok": 86,
+   "precision": 0.9146,
+   "precision_ci": [
+    0.8182,
+    0.9857
+   ],
+   "precision_mean": 0.925,
+   "question": "callees",
+   "quiet_when_nothing": [
+    32,
+    33
+   ],
+   "recall": 0.7143,
+   "recall_all_asked": 0.7009,
+   "recall_ci": [
+    0.5739,
+    0.8475
+   ],
+   "recall_mean": 0.8121,
+   "repo": "hono",
+   "repos": 1,
+   "right": 75,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 186,
+   "empty_answers": 126,
+   "error": 0,
+   "expected": 229,
+   "key": "static",
+   "not_found": 38,
+   "ok": 225,
+   "precision": 0.9409,
+   "precision_ci": [
+    0.893,
+    0.9786
+   ],
+   "precision_mean": 0.9442,
+   "question": "callees",
+   "quiet_when_nothing": [
+    113,
+    115
+   ],
+   "recall": 0.7642,
+   "recall_all_asked": 0.7028,
+   "recall_ci": [
+    0.6797,
+    0.8511
+   ],
+   "recall_mean": 0.8078,
+   "repo": "all",
+   "repos": 3,
+   "right": 175,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 41,
+   "empty_answers": 33,
+   "error": 0,
+   "expected": 101,
+   "key": "static",
+   "not_found": 16,
+   "ok": 58,
+   "precision": 0.9756,
+   "precision_ci": [
+    0.9167,
+    1.0
+   ],
+   "precision_mean": 0.98,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    19,
+    19
+   ],
+   "recall": 0.396,
+   "recall_all_asked": 0.2778,
+   "recall_ci": [
+    0.2727,
+    0.525
+   ],
+   "recall_mean": 0.4527,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 40,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 161,
+   "empty_answers": 39,
+   "error": 0,
+   "expected": 237,
+   "key": "static",
+   "not_found": 12,
+   "ok": 90,
+   "precision": 0.9379,
+   "precision_ci": [
+    0.8849,
+    0.9921
+   ],
+   "precision_mean": 0.9718,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    33,
+    33
+   ],
+   "recall": 0.6371,
+   "recall_all_asked": 0.5634,
+   "recall_ci": [
+    0.5663,
+    0.7222
+   ],
+   "recall_mean": 0.7035,
+   "repo": "h3",
+   "repos": 1,
+   "right": 151,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 153,
+   "empty_answers": 47,
+   "error": 0,
+   "expected": 206,
+   "key": "static",
+   "not_found": 10,
+   "ok": 97,
+   "precision": 0.732,
+   "precision_ci": [
+    0.5533,
+    0.9167
+   ],
+   "precision_mean": 0.8541,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    34,
+    38
+   ],
+   "recall": 0.5437,
+   "recall_all_asked": 0.5385,
+   "recall_ci": [
+    0.3991,
+    0.6904
+   ],
+   "recall_mean": 0.6369,
+   "repo": "hono",
+   "repos": 1,
+   "right": 112,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 355,
+   "empty_answers": 119,
+   "error": 0,
+   "expected": 544,
+   "key": "static",
+   "not_found": 38,
+   "ok": 245,
+   "precision": 0.8535,
+   "precision_ci": [
+    0.7435,
+    0.9383
+   ],
+   "precision_mean": 0.9267,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    86,
+    90
+   ],
+   "recall": 0.557,
+   "recall_all_asked": 0.4887,
+   "recall_ci": [
+    0.4872,
+    0.6223
+   ],
+   "recall_mean": 0.615,
+   "repo": "all",
+   "repos": 3,
+   "right": 303,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 1,
+   "empty_answers": 57,
+   "error": 0,
+   "expected": 148,
+   "key": "static",
+   "not_found": 16,
+   "ok": 58,
+   "precision": 1.0,
+   "precision_ci": [
+    1.0,
+    1.0
+   ],
+   "precision_mean": 1.0,
+   "question": "tests",
+   "quiet_when_nothing": [
+    16,
+    16
+   ],
+   "recall": 0.0068,
+   "recall_all_asked": 0.0047,
+   "recall_ci": [
+    0.0,
+    0.0205
+   ],
+   "recall_mean": 0.0018,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 1,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 27,
+   "empty_answers": 74,
+   "error": 0,
+   "expected": 367,
+   "key": "static",
+   "not_found": 12,
+   "ok": 81,
+   "precision": 1.0,
+   "precision_ci": [
+    1.0,
+    1.0
+   ],
+   "precision_mean": 1.0,
+   "question": "tests",
+   "quiet_when_nothing": [
+    15,
+    15
+   ],
+   "recall": 0.0736,
+   "recall_all_asked": 0.0663,
+   "recall_ci": [
+    0.0168,
+    0.1452
+   ],
+   "recall_mean": 0.0555,
+   "repo": "h3",
+   "repos": 1,
+   "right": 27,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 8,
+   "empty_answers": 79,
+   "error": 0,
+   "expected": 489,
+   "key": "static",
+   "not_found": 10,
+   "ok": 86,
+   "precision": 0.875,
+   "precision_ci": [
+    0.6667,
+    1.0
+   ],
+   "precision_mean": 0.9286,
+   "question": "tests",
+   "quiet_when_nothing": [
+    17,
+    17
+   ],
+   "recall": 0.0143,
+   "recall_all_asked": 0.0142,
+   "recall_ci": [
+    0.0044,
+    0.0316
+   ],
+   "recall_mean": 0.0323,
+   "repo": "hono",
+   "repos": 1,
+   "right": 7,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 36,
+   "empty_answers": 210,
+   "error": 0,
+   "expected": 1004,
+   "key": "static",
+   "not_found": 38,
+   "ok": 225,
+   "precision": 0.9722,
+   "precision_ci": [
+    0.8974,
+    1.0
+   ],
+   "precision_mean": 0.9667,
+   "question": "tests",
+   "quiet_when_nothing": [
+    48,
+    48
+   ],
+   "recall": 0.0349,
+   "recall_all_asked": 0.0315,
+   "recall_ci": [
+    0.0132,
+    0.0642
+   ],
+   "recall_mean": 0.0337,
+   "repo": "all",
+   "repos": 3,
+   "right": 35,
+   "tool": "graphify",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 63,
+   "empty_answers": 25,
+   "error": 0,
+   "expected": 71,
+   "key": "static",
+   "not_found": 0,
+   "ok": 74,
+   "precision": 0.7778,
+   "precision_ci": [
+    0.6552,
+    0.8793
+   ],
+   "precision_mean": 0.7381,
+   "question": "callers",
+   "quiet_when_nothing": [
+    13,
+    23
+   ],
+   "recall": 0.6901,
+   "recall_all_asked": 0.6901,
+   "recall_ci": [
+    0.5294,
+    0.8472
+   ],
+   "recall_mean": 0.7255,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 49,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 146,
+   "empty_answers": 43,
+   "error": 0,
+   "expected": 146,
+   "key": "static",
+   "not_found": 0,
+   "ok": 102,
+   "precision": 0.8219,
+   "precision_ci": [
+    0.6235,
+    0.949
+   ],
+   "precision_mean": 0.8559,
+   "question": "callers",
+   "quiet_when_nothing": [
+    30,
+    35
+   ],
+   "recall": 0.8219,
+   "recall_all_asked": 0.8219,
+   "recall_ci": [
+    0.6706,
+    0.9202
+   ],
+   "recall_mean": 0.7736,
+   "repo": "h3",
+   "repos": 1,
+   "right": 120,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 118,
+   "empty_answers": 38,
+   "error": 0,
+   "expected": 121,
+   "key": "static",
+   "not_found": 2,
+   "ok": 105,
+   "precision": 0.7881,
+   "precision_ci": [
+    0.6729,
+    0.8852
+   ],
+   "precision_mean": 0.7866,
+   "question": "callers",
+   "quiet_when_nothing": [
+    34,
+    45
+   ],
+   "recall": 0.7686,
+   "recall_all_asked": 0.7686,
+   "recall_ci": [
+    0.6288,
+    0.8969
+   ],
+   "recall_mean": 0.8739,
+   "repo": "hono",
+   "repos": 1,
+   "right": 93,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 327,
+   "empty_answers": 106,
+   "error": 0,
+   "expected": 338,
+   "key": "static",
+   "not_found": 2,
+   "ok": 281,
+   "precision": 0.8012,
+   "precision_ci": [
+    0.7069,
+    0.8782
+   ],
+   "precision_mean": 0.7964,
+   "question": "callers",
+   "quiet_when_nothing": [
+    77,
+    103
+   ],
+   "recall": 0.7751,
+   "recall_all_asked": 0.7751,
+   "recall_ci": [
+    0.6791,
+    0.8527
+   ],
+   "recall_mean": 0.7936,
+   "repo": "all",
+   "repos": 3,
+   "right": 262,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 48,
+   "empty_answers": 53,
+   "error": 0,
+   "expected": 56,
+   "key": "static",
+   "not_found": 0,
+   "ok": 74,
+   "precision": 0.7917,
+   "precision_ci": [
+    0.5682,
+    0.9375
+   ],
+   "precision_mean": 0.7738,
+   "question": "callees",
+   "quiet_when_nothing": [
+    48,
+    51
+   ],
+   "recall": 0.6786,
+   "recall_all_asked": 0.6786,
+   "recall_ci": [
+    0.4638,
+    0.8431
+   ],
+   "recall_mean": 0.7433,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 38,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 92,
+   "empty_answers": 49,
+   "error": 0,
+   "expected": 86,
+   "key": "static",
+   "not_found": 0,
+   "ok": 93,
+   "precision": 0.9022,
+   "precision_ci": [
+    0.814,
+    0.9688
+   ],
+   "precision_mean": 0.8668,
+   "question": "callees",
+   "quiet_when_nothing": [
+    49,
+    54
+   ],
+   "recall": 0.9651,
+   "recall_all_asked": 0.9651,
+   "recall_ci": [
+    0.9101,
+    1.0
+   ],
+   "recall_mean": 0.984,
+   "repo": "h3",
+   "repos": 1,
+   "right": 83,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 110,
+   "empty_answers": 41,
+   "error": 0,
+   "expected": 106,
+   "key": "static",
+   "not_found": 2,
+   "ok": 94,
+   "precision": 0.8455,
+   "precision_ci": [
+    0.75,
+    0.9314
+   ],
+   "precision_mean": 0.8695,
+   "question": "callees",
+   "quiet_when_nothing": [
+    38,
+    40
+   ],
+   "recall": 0.8774,
+   "recall_all_asked": 0.8692,
+   "recall_ci": [
+    0.7778,
+    0.9551
+   ],
+   "recall_mean": 0.8876,
+   "repo": "hono",
+   "repos": 1,
+   "right": 93,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 250,
+   "empty_answers": 143,
+   "error": 0,
+   "expected": 248,
+   "key": "static",
+   "not_found": 2,
+   "ok": 261,
+   "precision": 0.856,
+   "precision_ci": [
+    0.7897,
+    0.9148
+   ],
+   "precision_mean": 0.8515,
+   "question": "callees",
+   "quiet_when_nothing": [
+    135,
+    145
+   ],
+   "recall": 0.8629,
+   "recall_all_asked": 0.8594,
+   "recall_ci": [
+    0.7972,
+    0.9235
+   ],
+   "recall_mean": 0.8914,
+   "repo": "all",
+   "repos": 3,
+   "right": 214,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 100,
+   "empty_answers": 28,
+   "error": 0,
+   "expected": 144,
+   "key": "static",
+   "not_found": 0,
+   "ok": 74,
+   "precision": 0.78,
+   "precision_ci": [
+    0.679,
+    0.875
+   ],
+   "precision_mean": 0.7819,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    16,
+    23
+   ],
+   "recall": 0.5417,
+   "recall_all_asked": 0.5417,
+   "recall_ci": [
+    0.4191,
+    0.6733
+   ],
+   "recall_mean": 0.5915,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 78,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 567,
+   "empty_answers": 40,
+   "error": 0,
+   "expected": 268,
+   "key": "static",
+   "not_found": 0,
+   "ok": 102,
+   "precision": 0.3968,
+   "precision_ci": [
+    0.2242,
+    0.6906
+   ],
+   "precision_mean": 0.7713,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    29,
+    35
+   ],
+   "recall": 0.8396,
+   "recall_all_asked": 0.8396,
+   "recall_ci": [
+    0.7156,
+    0.9205
+   ],
+   "recall_mean": 0.7971,
+   "repo": "h3",
+   "repos": 1,
+   "right": 225,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 505,
+   "empty_answers": 39,
+   "error": 0,
+   "expected": 208,
+   "key": "static",
+   "not_found": 2,
+   "ok": 105,
+   "precision": 0.3307,
+   "precision_ci": [
+    0.1898,
+    0.6502
+   ],
+   "precision_mean": 0.7096,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    35,
+    45
+   ],
+   "recall": 0.8029,
+   "recall_all_asked": 0.8029,
+   "recall_ci": [
+    0.687,
+    0.9096
+   ],
+   "recall_mean": 0.8657,
+   "repo": "hono",
+   "repos": 1,
+   "right": 167,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 1172,
+   "empty_answers": 107,
+   "error": 0,
+   "expected": 620,
+   "key": "static",
+   "not_found": 2,
+   "ok": 281,
+   "precision": 0.401,
+   "precision_ci": [
+    0.2685,
+    0.5997
+   ],
+   "precision_mean": 0.7507,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    80,
+    103
+   ],
+   "recall": 0.7581,
+   "recall_all_asked": 0.7581,
+   "recall_ci": [
+    0.6854,
+    0.8206
+   ],
+   "recall_mean": 0.7613,
+   "repo": "all",
+   "repos": 3,
+   "right": 470,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 376,
+   "empty_answers": 23,
+   "error": 0,
+   "expected": 212,
+   "key": "static",
+   "not_found": 0,
+   "ok": 74,
+   "precision": 0.3856,
+   "precision_ci": [
+    0.2871,
+    0.4948
+   ],
+   "precision_mean": 0.451,
+   "question": "tests",
+   "quiet_when_nothing": [
+    10,
+    20
+   ],
+   "recall": 0.684,
+   "recall_all_asked": 0.684,
+   "recall_ci": [
+    0.5212,
+    0.8371
+   ],
+   "recall_mean": 0.7593,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 145,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 2327,
+   "empty_answers": 36,
+   "error": 0,
+   "expected": 407,
+   "key": "static",
+   "not_found": 0,
+   "ok": 93,
+   "precision": 0.0976,
+   "precision_ci": [
+    0.0641,
+    0.1412
+   ],
+   "precision_mean": 0.2205,
+   "question": "tests",
+   "quiet_when_nothing": [
+    14,
+    19
+   ],
+   "recall": 0.5577,
+   "recall_all_asked": 0.5577,
+   "recall_ci": [
+    0.3805,
+    0.7586
+   ],
+   "recall_mean": 0.6937,
+   "repo": "h3",
+   "repos": 1,
+   "right": 227,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 656,
+   "empty_answers": 28,
+   "error": 0,
+   "expected": 490,
+   "key": "static",
+   "not_found": 2,
+   "ok": 94,
+   "precision": 0.3262,
+   "precision_ci": [
+    0.2176,
+    0.4835
+   ],
+   "precision_mean": 0.628,
+   "question": "tests",
+   "quiet_when_nothing": [
+    15,
+    24
+   ],
+   "recall": 0.4367,
+   "recall_all_asked": 0.435,
+   "recall_ci": [
+    0.2912,
+    0.6558
+   ],
+   "recall_mean": 0.704,
+   "repo": "hono",
+   "repos": 1,
+   "right": 214,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 3359,
+   "empty_answers": 87,
+   "error": 0,
+   "expected": 1109,
+   "key": "static",
+   "not_found": 2,
+   "ok": 261,
+   "precision": 0.1745,
+   "precision_ci": [
+    0.1391,
+    0.2238
+   ],
+   "precision_mean": 0.4426,
+   "question": "tests",
+   "quiet_when_nothing": [
+    39,
+    63
+   ],
+   "recall": 0.5284,
+   "recall_all_asked": 0.5275,
+   "recall_ci": [
+    0.4159,
+    0.6627
+   ],
+   "recall_mean": 0.7152,
+   "repo": "all",
+   "repos": 3,
+   "right": 586,
+   "tool": "codegraph",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 72,
+   "empty_answers": 15,
+   "error": 0,
+   "expected": 54,
+   "key": "static",
+   "not_found": 19,
+   "ok": 55,
+   "precision": 0.5833,
+   "precision_ci": [
+    0.3662,
+    0.8333
+   ],
+   "precision_mean": 0.7583,
+   "question": "callers",
+   "quiet_when_nothing": [
+    13,
+    17
+   ],
+   "recall": 0.7778,
+   "recall_all_asked": 0.5915,
+   "recall_ci": [
+    0.5968,
+    0.931
+   ],
+   "recall_mean": 0.8202,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 42,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 121,
+   "empty_answers": 33,
+   "error": 0,
+   "expected": 116,
+   "key": "static",
+   "not_found": 15,
+   "ok": 87,
+   "precision": 0.9008,
+   "precision_ci": [
+    0.7529,
+    0.9907
+   ],
+   "precision_mean": 0.9459,
+   "question": "callers",
+   "quiet_when_nothing": [
+    31,
+    33
+   ],
+   "recall": 0.9397,
+   "recall_all_asked": 0.7466,
+   "recall_ci": [
+    0.8684,
+    0.9849
+   ],
+   "recall_mean": 0.933,
+   "repo": "h3",
+   "repos": 1,
+   "right": 109,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 118,
+   "empty_answers": 38,
+   "error": 0,
+   "expected": 118,
+   "key": "static",
+   "not_found": 12,
+   "ok": 95,
+   "precision": 0.7458,
+   "precision_ci": [
+    0.6071,
+    0.885
+   ],
+   "precision_mean": 0.7905,
+   "question": "callers",
+   "quiet_when_nothing": [
+    30,
+    38
+   ],
+   "recall": 0.7458,
+   "recall_all_asked": 0.7273,
+   "recall_ci": [
+    0.5929,
+    0.8673
+   ],
+   "recall_mean": 0.786,
+   "repo": "hono",
+   "repos": 1,
+   "right": 88,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 311,
+   "empty_answers": 86,
+   "error": 0,
+   "expected": 288,
+   "key": "static",
+   "not_found": 46,
+   "ok": 237,
+   "precision": 0.7685,
+   "precision_ci": [
+    0.6475,
+    0.8714
+   ],
+   "precision_mean": 0.8375,
+   "question": "callers",
+   "quiet_when_nothing": [
+    74,
+    88
+   ],
+   "recall": 0.8299,
+   "recall_all_asked": 0.7071,
+   "recall_ci": [
+    0.7469,
+    0.9038
+   ],
+   "recall_mean": 0.848,
+   "repo": "all",
+   "repos": 3,
+   "right": 239,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 42,
+   "empty_answers": 35,
+   "error": 0,
+   "expected": 56,
+   "key": "static",
+   "not_found": 19,
+   "ok": 55,
+   "precision": 0.7143,
+   "precision_ci": [
+    0.5,
+    0.88
+   ],
+   "precision_mean": 0.6283,
+   "question": "callees",
+   "quiet_when_nothing": [
+    29,
+    32
+   ],
+   "recall": 0.5357,
+   "recall_all_asked": 0.5357,
+   "recall_ci": [
+    0.35,
+    0.7174
+   ],
+   "recall_mean": 0.5446,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 30,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 87,
+   "empty_answers": 39,
+   "error": 0,
+   "expected": 86,
+   "key": "static",
+   "not_found": 14,
+   "ok": 79,
+   "precision": 0.908,
+   "precision_ci": [
+    0.8444,
+    0.9647
+   ],
+   "precision_mean": 0.922,
+   "question": "callees",
+   "quiet_when_nothing": [
+    39,
+    40
+   ],
+   "recall": 0.9186,
+   "recall_all_asked": 0.9186,
+   "recall_ci": [
+    0.8421,
+    0.9891
+   ],
+   "recall_mean": 0.9509,
+   "repo": "h3",
+   "repos": 1,
+   "right": 79,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 86,
+   "empty_answers": 33,
+   "error": 0,
+   "expected": 106,
+   "key": "static",
+   "not_found": 12,
+   "ok": 84,
+   "precision": 0.8837,
+   "precision_ci": [
+    0.8072,
+    0.9474
+   ],
+   "precision_mean": 0.8948,
+   "question": "callees",
+   "quiet_when_nothing": [
+    27,
+    30
+   ],
+   "recall": 0.717,
+   "recall_all_asked": 0.7103,
+   "recall_ci": [
+    0.5773,
+    0.8515
+   ],
+   "recall_mean": 0.8013,
+   "repo": "hono",
+   "repos": 1,
+   "right": 76,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 215,
+   "empty_answers": 107,
+   "error": 0,
+   "expected": 248,
+   "key": "static",
+   "not_found": 45,
+   "ok": 218,
+   "precision": 0.8605,
+   "precision_ci": [
+    0.8066,
+    0.9083
+   ],
+   "precision_mean": 0.8566,
+   "question": "callees",
+   "quiet_when_nothing": [
+    95,
+    102
+   ],
+   "recall": 0.746,
+   "recall_all_asked": 0.743,
+   "recall_ci": [
+    0.6667,
+    0.8293
+   ],
+   "recall_mean": 0.8007,
+   "repo": "all",
+   "repos": 3,
+   "right": 185,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 92,
+   "empty_answers": 20,
+   "error": 0,
+   "expected": 104,
+   "key": "static",
+   "not_found": 19,
+   "ok": 55,
+   "precision": 0.6304,
+   "precision_ci": [
+    0.4206,
+    0.9245
+   ],
+   "precision_mean": 0.8524,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    15,
+    17
+   ],
+   "recall": 0.5577,
+   "recall_all_asked": 0.4028,
+   "recall_ci": [
+    0.4414,
+    0.6854
+   ],
+   "recall_mean": 0.6279,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 58,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 220,
+   "empty_answers": 35,
+   "error": 0,
+   "expected": 213,
+   "key": "static",
+   "not_found": 15,
+   "ok": 87,
+   "precision": 0.8909,
+   "precision_ci": [
+    0.7548,
+    0.9735
+   ],
+   "precision_mean": 0.9578,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    33,
+    33
+   ],
+   "recall": 0.9202,
+   "recall_all_asked": 0.7313,
+   "recall_ci": [
+    0.863,
+    0.9573
+   ],
+   "recall_mean": 0.8968,
+   "repo": "h3",
+   "repos": 1,
+   "right": 196,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 189,
+   "empty_answers": 40,
+   "error": 0,
+   "expected": 200,
+   "key": "static",
+   "not_found": 12,
+   "ok": 95,
+   "precision": 0.7725,
+   "precision_ci": [
+    0.6356,
+    0.9048
+   ],
+   "precision_mean": 0.8247,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    32,
+    38
+   ],
+   "recall": 0.73,
+   "recall_all_asked": 0.7019,
+   "recall_ci": [
+    0.6043,
+    0.8599
+   ],
+   "recall_mean": 0.7576,
+   "repo": "hono",
+   "repos": 1,
+   "right": 146,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 501,
+   "empty_answers": 95,
+   "error": 0,
+   "expected": 517,
+   "key": "static",
+   "not_found": 46,
+   "ok": 237,
+   "precision": 0.7984,
+   "precision_ci": [
+    0.7012,
+    0.8927
+   ],
+   "precision_mean": 0.8803,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    80,
+    88
+   ],
+   "recall": 0.7737,
+   "recall_all_asked": 0.6452,
+   "recall_ci": [
+    0.6965,
+    0.8412
+   ],
+   "recall_mean": 0.775,
+   "repo": "all",
+   "repos": 3,
+   "right": 400,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 57,
+   "empty_answers": 35,
+   "error": 0,
+   "expected": 149,
+   "key": "static",
+   "not_found": 19,
+   "ok": 55,
+   "precision": 0.5789,
+   "precision_ci": [
+    0.3077,
+    0.825
+   ],
+   "precision_mean": 0.55,
+   "question": "tests",
+   "quiet_when_nothing": [
+    9,
+    14
+   ],
+   "recall": 0.2215,
+   "recall_all_asked": 0.1557,
+   "recall_ci": [
+    0.0986,
+    0.3671
+   ],
+   "recall_mean": 0.2448,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 33,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 298,
+   "empty_answers": 35,
+   "error": 0,
+   "expected": 316,
+   "key": "static",
+   "not_found": 14,
+   "ok": 79,
+   "precision": 0.5369,
+   "precision_ci": [
+    0.3521,
+    0.8028
+   ],
+   "precision_mean": 0.8569,
+   "question": "tests",
+   "quiet_when_nothing": [
+    17,
+    17
+   ],
+   "recall": 0.5063,
+   "recall_all_asked": 0.3931,
+   "recall_ci": [
+    0.3466,
+    0.6883
+   ],
+   "recall_mean": 0.593,
+   "repo": "h3",
+   "repos": 1,
+   "right": 160,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 163,
+   "empty_answers": 35,
+   "error": 0,
+   "expected": 478,
+   "key": "static",
+   "not_found": 12,
+   "ok": 84,
+   "precision": 0.7669,
+   "precision_ci": [
+    0.6136,
+    0.8915
+   ],
+   "precision_mean": 0.8063,
+   "question": "tests",
+   "quiet_when_nothing": [
+    17,
+    19
+   ],
+   "recall": 0.2615,
+   "recall_all_asked": 0.2541,
+   "recall_ci": [
+    0.1555,
+    0.4677
+   ],
+   "recall_mean": 0.6006,
+   "repo": "hono",
+   "repos": 1,
+   "right": 125,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 518,
+   "empty_answers": 105,
+   "error": 0,
+   "expected": 943,
+   "key": "static",
+   "not_found": 45,
+   "ok": 218,
+   "precision": 0.6139,
+   "precision_ci": [
+    0.4784,
+    0.788
+   ],
+   "precision_mean": 0.7807,
+   "question": "tests",
+   "quiet_when_nothing": [
+    43,
+    50
+   ],
+   "recall": 0.3372,
+   "recall_all_asked": 0.2862,
+   "recall_ci": [
+    0.238,
+    0.4527
+   ],
+   "recall_mean": 0.511,
+   "repo": "all",
+   "repos": 3,
+   "right": 318,
+   "tool": "codebase-memory-mcp",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 57,
+   "empty_answers": 29,
+   "error": 0,
+   "expected": 71,
+   "key": "static",
+   "not_found": 0,
+   "ok": 74,
+   "precision": 0.7544,
+   "precision_ci": [
+    0.5926,
+    0.8966
+   ],
+   "precision_mean": 0.8,
+   "question": "callers",
+   "quiet_when_nothing": [
+    17,
+    23
+   ],
+   "recall": 0.6056,
+   "recall_all_asked": 0.6056,
+   "recall_ci": [
+    0.4382,
+    0.7692
+   ],
+   "recall_mean": 0.6993,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 43,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 98,
+   "empty_answers": 48,
+   "error": 0,
+   "expected": 146,
+   "key": "static",
+   "not_found": 2,
+   "ok": 100,
+   "precision": 0.9388,
+   "precision_ci": [
+    0.8824,
+    0.9896
+   ],
+   "precision_mean": 0.9674,
+   "question": "callers",
+   "quiet_when_nothing": [
+    33,
+    33
+   ],
+   "recall": 0.6301,
+   "recall_all_asked": 0.6301,
+   "recall_ci": [
+    0.505,
+    0.7857
+   ],
+   "recall_mean": 0.7266,
+   "repo": "h3",
+   "repos": 1,
+   "right": 92,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 92,
+   "empty_answers": 50,
+   "error": 0,
+   "expected": 121,
+   "key": "static",
+   "not_found": 2,
+   "ok": 105,
+   "precision": 0.8696,
+   "precision_ci": [
+    0.7872,
+    0.9362
+   ],
+   "precision_mean": 0.8545,
+   "question": "callers",
+   "quiet_when_nothing": [
+    41,
+    45
+   ],
+   "recall": 0.6612,
+   "recall_all_asked": 0.6612,
+   "recall_ci": [
+    0.4969,
+    0.8462
+   ],
+   "recall_mean": 0.7856,
+   "repo": "hono",
+   "repos": 1,
+   "right": 80,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 247,
+   "empty_answers": 127,
+   "error": 0,
+   "expected": 338,
+   "key": "static",
+   "not_found": 4,
+   "ok": 279,
+   "precision": 0.8704,
+   "precision_ci": [
+    0.8089,
+    0.9184
+   ],
+   "precision_mean": 0.877,
+   "question": "callers",
+   "quiet_when_nothing": [
+    91,
+    101
+   ],
+   "recall": 0.6361,
+   "recall_all_asked": 0.6361,
+   "recall_ci": [
+    0.5447,
+    0.7267
+   ],
+   "recall_mean": 0.7387,
+   "repo": "all",
+   "repos": 3,
+   "right": 215,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 41,
+   "empty_answers": 57,
+   "error": 0,
+   "expected": 56,
+   "key": "static",
+   "not_found": 0,
+   "ok": 74,
+   "precision": 0.7805,
+   "precision_ci": [
+    0.52,
+    0.9143
+   ],
+   "precision_mean": 0.6902,
+   "question": "callees",
+   "quiet_when_nothing": [
+    50,
+    51
+   ],
+   "recall": 0.5714,
+   "recall_all_asked": 0.5714,
+   "recall_ci": [
+    0.3529,
+    0.7333
+   ],
+   "recall_mean": 0.4902,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 32,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 86,
+   "empty_answers": 51,
+   "error": 0,
+   "expected": 86,
+   "key": "static",
+   "not_found": 2,
+   "ok": 91,
+   "precision": 0.9419,
+   "precision_ci": [
+    0.8846,
+    0.9865
+   ],
+   "precision_mean": 0.9347,
+   "question": "callees",
+   "quiet_when_nothing": [
+    51,
+    52
+   ],
+   "recall": 0.9419,
+   "recall_all_asked": 0.9419,
+   "recall_ci": [
+    0.8636,
+    1.0
+   ],
+   "recall_mean": 0.9573,
+   "repo": "h3",
+   "repos": 1,
+   "right": 81,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 95,
+   "empty_answers": 49,
+   "error": 0,
+   "expected": 106,
+   "key": "static",
+   "not_found": 2,
+   "ok": 94,
+   "precision": 0.7579,
+   "precision_ci": [
+    0.6591,
+    0.8447
+   ],
+   "precision_mean": 0.7988,
+   "question": "callees",
+   "quiet_when_nothing": [
+    39,
+    40
+   ],
+   "recall": 0.6792,
+   "recall_all_asked": 0.6729,
+   "recall_ci": [
+    0.5644,
+    0.7818
+   ],
+   "recall_mean": 0.6907,
+   "repo": "hono",
+   "repos": 1,
+   "right": 72,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 222,
+   "empty_answers": 157,
+   "error": 0,
+   "expected": 248,
+   "key": "static",
+   "not_found": 4,
+   "ok": 259,
+   "precision": 0.8333,
+   "precision_ci": [
+    0.7778,
+    0.8884
+   ],
+   "precision_mean": 0.834,
+   "question": "callees",
+   "quiet_when_nothing": [
+    140,
+    143
+   ],
+   "recall": 0.746,
+   "recall_all_asked": 0.743,
+   "recall_ci": [
+    0.6764,
+    0.8205
+   ],
+   "recall_mean": 0.7406,
+   "repo": "all",
+   "repos": 3,
+   "right": 185,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 80,
+   "empty_answers": 32,
+   "error": 0,
+   "expected": 144,
+   "key": "static",
+   "not_found": 0,
+   "ok": 74,
+   "precision": 0.7625,
+   "precision_ci": [
+    0.5769,
+    0.9275
+   ],
+   "precision_mean": 0.8571,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    17,
+    23
+   ],
+   "recall": 0.4236,
+   "recall_all_asked": 0.4236,
+   "recall_ci": [
+    0.3148,
+    0.5344
+   ],
+   "recall_mean": 0.4947,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 61,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 218,
+   "empty_answers": 48,
+   "error": 0,
+   "expected": 268,
+   "key": "static",
+   "not_found": 2,
+   "ok": 100,
+   "precision": 0.9312,
+   "precision_ci": [
+    0.8958,
+    0.9773
+   ],
+   "precision_mean": 0.9612,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    33,
+    33
+   ],
+   "recall": 0.7575,
+   "recall_all_asked": 0.7575,
+   "recall_ci": [
+    0.6122,
+    0.856
+   ],
+   "recall_mean": 0.7091,
+   "repo": "h3",
+   "repos": 1,
+   "right": 203,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 191,
+   "empty_answers": 53,
+   "error": 0,
+   "expected": 208,
+   "key": "static",
+   "not_found": 2,
+   "ok": 105,
+   "precision": 0.7173,
+   "precision_ci": [
+    0.5038,
+    0.9349
+   ],
+   "precision_mean": 0.8916,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    44,
+    45
+   ],
+   "recall": 0.6587,
+   "recall_all_asked": 0.6587,
+   "recall_ci": [
+    0.5207,
+    0.799
+   ],
+   "recall_mean": 0.7646,
+   "repo": "hono",
+   "repos": 1,
+   "right": 137,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 489,
+   "empty_answers": 133,
+   "error": 0,
+   "expected": 620,
+   "key": "static",
+   "not_found": 4,
+   "ok": 279,
+   "precision": 0.82,
+   "precision_ci": [
+    0.6961,
+    0.9183
+   ],
+   "precision_mean": 0.9065,
+   "question": "impact2",
+   "quiet_when_nothing": [
+    94,
+    101
+   ],
+   "recall": 0.6468,
+   "recall_all_asked": 0.6468,
+   "recall_ci": [
+    0.5568,
+    0.7314
+   ],
+   "recall_mean": 0.6664,
+   "repo": "all",
+   "repos": 3,
+   "right": 401,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 40,
+   "empty_answers": 62,
+   "error": 0,
+   "expected": 212,
+   "key": "static",
+   "not_found": 0,
+   "ok": 74,
+   "precision": 0.375,
+   "precision_ci": [
+    0.1429,
+    0.9375
+   ],
+   "precision_mean": 0.6667,
+   "question": "tests",
+   "quiet_when_nothing": [
+    16,
+    20
+   ],
+   "recall": 0.0708,
+   "recall_all_asked": 0.0708,
+   "recall_ci": [
+    0.0249,
+    0.1282
+   ],
+   "recall_mean": 0.1389,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 15,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 192,
+   "empty_answers": 40,
+   "error": 0,
+   "expected": 407,
+   "key": "static",
+   "not_found": 2,
+   "ok": 91,
+   "precision": 0.9271,
+   "precision_ci": [
+    0.8407,
+    0.9949
+   ],
+   "precision_mean": 0.9779,
+   "question": "tests",
+   "quiet_when_nothing": [
+    17,
+    17
+   ],
+   "recall": 0.4373,
+   "recall_all_asked": 0.4373,
+   "recall_ci": [
+    0.3002,
+    0.6059
+   ],
+   "recall_mean": 0.5963,
+   "repo": "h3",
+   "repos": 1,
+   "right": 178,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 485,
+   "empty_answers": 40,
+   "error": 0,
+   "expected": 490,
+   "key": "static",
+   "not_found": 2,
+   "ok": 94,
+   "precision": 0.301,
+   "precision_ci": [
+    0.1983,
+    0.5538
+   ],
+   "precision_mean": 0.8587,
+   "question": "tests",
+   "quiet_when_nothing": [
+    21,
+    24
+   ],
+   "recall": 0.298,
+   "recall_all_asked": 0.2967,
+   "recall_ci": [
+    0.1733,
+    0.5407
+   ],
+   "recall_mean": 0.6593,
+   "repo": "hono",
+   "repos": 1,
+   "right": 146,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 717,
+   "empty_answers": 142,
+   "error": 0,
+   "expected": 1109,
+   "key": "static",
+   "not_found": 4,
+   "ok": 259,
+   "precision": 0.4728,
+   "precision_ci": [
+    0.3323,
+    0.7151
+   ],
+   "precision_mean": 0.891,
+   "question": "tests",
+   "quiet_when_nothing": [
+    54,
+    61
+   ],
+   "recall": 0.3057,
+   "recall_all_asked": 0.3051,
+   "recall_ci": [
+    0.2212,
+    0.4123
+   ],
+   "recall_mean": 0.4938,
+   "repo": "all",
+   "repos": 3,
+   "right": 339,
+   "tool": "gitnexus",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 35,
+   "empty_answers": 14,
+   "error": 0,
+   "expected": 47,
+   "key": "static",
+   "not_found": 32,
+   "ok": 42,
+   "precision": 0.9143,
+   "precision_ci": [
+    0.8,
+    1.0
+   ],
+   "precision_mean": 0.8929,
+   "question": "callers",
+   "quiet_when_nothing": [
+    10,
+    10
+   ],
+   "recall": 0.6809,
+   "recall_all_asked": 0.4507,
+   "recall_ci": [
+    0.4615,
+    0.8936
+   ],
+   "recall_mean": 0.7812,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 32,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 121,
+   "empty_answers": 35,
+   "error": 0,
+   "expected": 126,
+   "key": "static",
+   "not_found": 18,
+   "ok": 84,
+   "precision": 0.843,
+   "precision_ci": [
+    0.6552,
+    0.9682
+   ],
+   "precision_mean": 0.9306,
+   "question": "callers",
+   "quiet_when_nothing": [
+    30,
+    30
+   ],
+   "recall": 0.8095,
+   "recall_all_asked": 0.6986,
+   "recall_ci": [
+    0.6043,
+    0.9524
+   ],
+   "recall_mean": 0.8846,
+   "repo": "h3",
+   "repos": 1,
+   "right": 102,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 91,
+   "empty_answers": 37,
+   "error": 0,
+   "expected": 112,
+   "key": "static",
+   "not_found": 19,
+   "ok": 88,
+   "precision": 0.8462,
+   "precision_ci": [
+    0.7054,
+    0.9677
+   ],
+   "precision_mean": 0.9008,
+   "question": "callers",
+   "quiet_when_nothing": [
+    32,
+    35
+   ],
+   "recall": 0.6875,
+   "recall_all_asked": 0.6364,
+   "recall_ci": [
+    0.5247,
+    0.8796
+   ],
+   "recall_mean": 0.8315,
+   "repo": "hono",
+   "repos": 1,
+   "right": 77,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 247,
+   "empty_answers": 86,
+   "error": 0,
+   "expected": 285,
+   "key": "static",
+   "not_found": 69,
+   "ok": 214,
+   "precision": 0.8543,
+   "precision_ci": [
+    0.7596,
+    0.9404
+   ],
+   "precision_mean": 0.9105,
+   "question": "callers",
+   "quiet_when_nothing": [
+    72,
+    75
+   ],
+   "recall": 0.7404,
+   "recall_all_asked": 0.6243,
+   "recall_ci": [
+    0.6211,
+    0.8551
+   ],
+   "recall_mean": 0.8405,
+   "repo": "all",
+   "repos": 3,
+   "right": 211,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 34,
+   "empty_answers": 29,
+   "error": 0,
+   "expected": 46,
+   "key": "static",
+   "not_found": 32,
+   "ok": 42,
+   "precision": 0.8235,
+   "precision_ci": [
+    0.6667,
+    0.9545
+   ],
+   "precision_mean": 0.7515,
+   "question": "callees",
+   "quiet_when_nothing": [
+    22,
+    23
+   ],
+   "recall": 0.6087,
+   "recall_all_asked": 0.5,
+   "recall_ci": [
+    0.375,
+    0.75
+   ],
+   "recall_mean": 0.4694,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 28,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 86,
+   "empty_answers": 36,
+   "error": 0,
+   "expected": 85,
+   "key": "static",
+   "not_found": 18,
+   "ok": 75,
+   "precision": 0.9651,
+   "precision_ci": [
+    0.9208,
+    1.0
+   ],
+   "precision_mean": 0.9583,
+   "question": "callees",
+   "quiet_when_nothing": [
+    36,
+    37
+   ],
+   "recall": 0.9765,
+   "recall_all_asked": 0.9651,
+   "recall_ci": [
+    0.9483,
+    1.0
+   ],
+   "recall_mean": 0.9901,
+   "repo": "h3",
+   "repos": 1,
+   "right": 83,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 75,
+   "empty_answers": 36,
+   "error": 0,
+   "expected": 100,
+   "key": "static",
+   "not_found": 19,
+   "ok": 77,
+   "precision": 0.96,
+   "precision_ci": [
+    0.9111,
+    1.0
+   ],
+   "precision_mean": 0.9675,
+   "question": "callees",
+   "quiet_when_nothing": [
+    28,
+    28
+   ],
+   "recall": 0.72,
+   "recall_all_asked": 0.6729,
+   "recall_ci": [
+    0.6222,
+    0.8133
+   ],
+   "recall_mean": 0.7438,
+   "repo": "hono",
+   "repos": 1,
+   "right": 72,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 195,
+   "empty_answers": 101,
+   "error": 0,
+   "expected": 231,
+   "key": "static",
+   "not_found": 69,
+   "ok": 194,
+   "precision": 0.9385,
+   "precision_ci": [
+    0.899,
+    0.9724
+   ],
+   "precision_mean": 0.9335,
+   "question": "callees",
+   "quiet_when_nothing": [
+    86,
+    88
+   ],
+   "recall": 0.7922,
+   "recall_all_asked": 0.7349,
+   "recall_ci": [
+    0.7222,
+    0.852
+   ],
+   "recall_mean": 0.7829,
+   "repo": "all",
+   "repos": 3,
+   "right": 183,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 32,
+   "empty_answers": 34,
+   "error": 0,
+   "expected": 125,
+   "key": "static",
+   "not_found": 32,
+   "ok": 42,
+   "precision": 0.5,
+   "precision_ci": [
+    0.3333,
+    0.9091
+   ],
+   "precision_mean": 0.6696,
+   "question": "tests",
+   "quiet_when_nothing": [
+    7,
+    7
+   ],
+   "recall": 0.128,
+   "recall_all_asked": 0.0755,
+   "recall_ci": [
+    0.05,
+    0.2411
+   ],
+   "recall_mean": 0.1905,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 16,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 141,
+   "empty_answers": 33,
+   "error": 0,
+   "expected": 286,
+   "key": "static",
+   "not_found": 18,
+   "ok": 75,
+   "precision": 0.3688,
+   "precision_ci": [
+    0.2444,
+    0.5833
+   ],
+   "precision_mean": 0.6796,
+   "question": "tests",
+   "quiet_when_nothing": [
+    10,
+    14
+   ],
+   "recall": 0.1818,
+   "recall_all_asked": 0.1278,
+   "recall_ci": [
+    0.1171,
+    0.279
+   ],
+   "recall_mean": 0.344,
+   "repo": "h3",
+   "repos": 1,
+   "right": 52,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 135,
+   "empty_answers": 34,
+   "error": 0,
+   "expected": 409,
+   "key": "static",
+   "not_found": 19,
+   "ok": 77,
+   "precision": 0.4148,
+   "precision_ci": [
+    0.2953,
+    0.6
+   ],
+   "precision_mean": 0.6265,
+   "question": "tests",
+   "quiet_when_nothing": [
+    14,
+    16
+   ],
+   "recall": 0.1369,
+   "recall_all_asked": 0.1138,
+   "recall_ci": [
+    0.076,
+    0.2567
+   ],
+   "recall_mean": 0.4257,
+   "repo": "hono",
+   "repos": 1,
+   "right": 56,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 308,
+   "empty_answers": 101,
+   "error": 0,
+   "expected": 820,
+   "key": "static",
+   "not_found": 69,
+   "ok": 194,
+   "precision": 0.4026,
+   "precision_ci": [
+    0.3083,
+    0.5188
+   ],
+   "precision_mean": 0.6542,
+   "question": "tests",
+   "quiet_when_nothing": [
+    31,
+    37
+   ],
+   "recall": 0.1512,
+   "recall_all_asked": 0.1116,
+   "recall_ci": [
+    0.1091,
+    0.2131
+   ],
+   "recall_mean": 0.3415,
+   "repo": "all",
+   "repos": 3,
+   "right": 124,
+   "tool": "code-review-graph",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 53,
+   "empty_answers": 12,
+   "error": 0,
+   "expected": 47,
+   "key": "static",
+   "not_found": 32,
+   "ok": 42,
+   "precision": 0.5472,
+   "precision_ci": [
+    0.3614,
+    0.8438
+   ],
+   "precision_mean": 0.7626,
+   "question": "callers",
+   "quiet_when_nothing": [
+    10,
+    10
+   ],
+   "recall": 0.617,
+   "recall_all_asked": 0.4085,
+   "recall_ci": [
+    0.4516,
+    0.8077
+   ],
+   "recall_mean": 0.7578,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 29,
+   "tool": "repowise",
+   "unsupported": 0
+  },
+  {
+   "asked": 102,
+   "emitted": 113,
+   "empty_answers": 32,
+   "error": 0,
+   "expected": 124,
+   "key": "static",
+   "not_found": 20,
+   "ok": 82,
+   "precision": 0.8496,
+   "precision_ci": [
+    0.7778,
+    0.9135
+   ],
+   "precision_mean": 0.8906,
+   "question": "callers",
+   "quiet_when_nothing": [
+    30,
+    30
+   ],
+   "recall": 0.7742,
+   "recall_all_asked": 0.6575,
+   "recall_ci": [
+    0.6821,
+    0.8586
+   ],
+   "recall_mean": 0.8643,
+   "repo": "h3",
+   "repos": 1,
+   "right": 96,
+   "tool": "repowise",
+   "unsupported": 0
+  },
+  {
+   "asked": 107,
+   "emitted": 80,
+   "empty_answers": 44,
+   "error": 0,
+   "expected": 118,
+   "key": "static",
+   "not_found": 14,
+   "ok": 93,
+   "precision": 0.7875,
+   "precision_ci": [
+    0.6747,
+    0.8923
+   ],
+   "precision_mean": 0.799,
+   "question": "callers",
+   "quiet_when_nothing": [
+    32,
+    36
+   ],
+   "recall": 0.5339,
+   "recall_all_asked": 0.5207,
+   "recall_ci": [
+    0.392,
+    0.7021
+   ],
+   "recall_mean": 0.6746,
+   "repo": "hono",
+   "repos": 1,
+   "right": 63,
+   "tool": "repowise",
+   "unsupported": 0
+  },
+  {
+   "asked": 283,
+   "emitted": 246,
+   "empty_answers": 88,
+   "error": 0,
+   "expected": 289,
+   "key": "static",
+   "not_found": 66,
+   "ok": 217,
+   "precision": 0.7642,
+   "precision_ci": [
+    0.6718,
+    0.8454
+   ],
+   "precision_mean": 0.826,
+   "question": "callers",
+   "quiet_when_nothing": [
+    72,
+    76
+   ],
+   "recall": 0.6505,
+   "recall_all_asked": 0.5562,
+   "recall_ci": [
+    0.5536,
+    0.7391
+   ],
+   "recall_mean": 0.7634,
+   "repo": "all",
+   "repos": 3,
+   "right": 188,
+   "tool": "repowise",
+   "unsupported": 0
+  },
+  {
+   "asked": 74,
+   "emitted": 33,
+   "empty_answers": 26,
+   "error": 0,
+   "expected": 46,
+   "key": "static",
+   "not_found": 32,
+   "ok": 42,
+   "precision": 0.8485,
+   "precision_ci": [
+    0.6538,
+    0.9706
+   ],
+   "precision_mean": 0.8333,
+   "question": "callees",
+   "quiet_when_nothing": [
+    22,
+    23
+   ],
+   "recall": 0.6087,
+   "recall_all_asked": 0.5,
+   "recall_ci": [
+    0.4146,
+    0.8108
+   ],
+   "recall_mean": 0.6877,
+   "repo": "zustand",
+   "repos": 1,
+   "right": 28,
+   "tool": "repowise",
+   "unsupported": 0
+  },
+  {
+   "asked": 93,
+   "emitted": 76,
+   "empty_answers": 37,
+   "error": 0,
+   "expected": 76,
+   "key": "static",
+   "not_found": 20,
+   "ok": 73,
+   "precision": 0.9737,
+   "precision_ci": [
+    0.908,
+    1.0
+   ],
+   "precision_mean": 0.9722,
+   "question": "callees",
+   "quiet_when_nothing": [
+    37,
+    37
+   ],
+   "recall": 0.9737,
+   "recall_all_asked": 0.8605,
+   "recall_ci": [
+    0.9315,
+    1.0
+   ],
+   "recall_mean": 0.9653,
+   "repo": "h3",
+   "repos": 1,
+   "right": 74,
+   "tool": "repowise",
+   "unsupported": 0
+  },
+  {
+   "asked": 96,
+   "emitted": 83,
+   "empty_answers": 36,
+   "error": 0,
+   "expected": 104,
+   "key": "static",
+   "not_found": 14,
+   "ok": 82,
+   "precision": 0.8675,
+   "precision_ci": [
+    0.7463,
+    0.9608
+   ],
+   "precision_mean": 0.9138,
+   "question": "callees",
+   "quiet_when_nothing": [
+    29,
+    30
+   ],
+   "recall": 0.6923,
+   "recall_all_asked": 0.6729,
+   "recall_ci": [
+    0.5615,
+    0.8208
+   ],
+   "recall_mean": 0.7709,
+   "repo": "hono",
+   "repos": 1,
+   "right": 72,
+   "tool": "repowise",
+   "unsupported": 0
+  },
+  {
+   "asked": 263,
+   "emitted": 192,
+   "empty_answers": 99,
+   "error": 0,
+   "expected": 226,
+   "key": "static",
+   "not_found": 66,
+   "ok": 197,
+   "precision": 0.9062,
+   "precision_ci": [
+    0.84,
+    0.9589
+   ],
+   "precision_mean": 0.9221,
+   "question": "callees",
+   "quiet_when_nothing": [
+    88,
+    90
+   ],
+   "recall": 0.7699,
+   "recall_all_asked": 0.6988,
+   "recall_ci": [
+    0.6829,
+    0.8502
+   ],
+   "recall_mean": 0.8215,
+   "repo": "all",
+   "repos": 3,
+   "right": 174,
+   "tool": "repowise",
+   "unsupported": 0
+  }
+ ]
+}
