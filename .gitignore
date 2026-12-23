@@ -1,0 +1,25 @@
+# Local machine config for Track B batches: holds D:\cgb-data paths and starts every tool server
+.mcp.json
+
+# Working notes kept on this machine only (plans, agent rules, internal reports, study notes)
+CLAUDE.md
+AGENTS.md
+code-graph-bench-plan.md
+docs/plans/
+docs/learning-log.md
+docs/phase-*-done.md
+docs/pre-push-checklist.md
+docs/commit-plan-*.md
+scripts/pre_push_check.py
+
+# Python and tool caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+
+# Secrets never belong here
+.env
+.env.*
