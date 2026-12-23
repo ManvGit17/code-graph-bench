@@ -1,0 +1,1 @@
+The tools you may use are Read, Grep and Glob, and the code-graph tool `{tool}` (its tools may be named with `{tool}` in them). Use it if it helps; you do not have to.

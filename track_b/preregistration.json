@@ -1,0 +1,34 @@
+{
+ "written": "2026-12-21",
+ "before_any_call": true,
+ "seed": 20261221,
+ "files": {
+  "prompt.md": "df9ead9a6b3da37b48670d0c5c89a2d675826c4f92764cf13540f46ec725f7d8",
+  "tools_rule_baseline.txt": "314e03e16c37c4423f87df590d4b222230e5c246976c3eab67cfca4204232fb3",
+  "tools_rule_tool.txt": "d20132ef1478fddd1eefd3ecb171a5bc43f71bad3463aa137feb0822b205bf51",
+  "tasks.jsonl": "393452a46761dbd0d6ddf30e4dea76dce3ffd0110be322f197d09dd702b071af",
+  "run_order.json": "6d2c3ddaf0c4281701b0466937ced9a84b67d643276c0c9d8596425bc630ec81",
+  "make_tasks.py": "bd09dbc80bf8505daccec55909dca16c9e948b76f1c16dfa3fcbaa17819d99e3",
+  "grade.py": "81bc0ab98a3afeac4751e9fe53b5b817133ed69ed5936ed5055a2686ec5c6386",
+  "render.py": "749d19f41187765f5c52be00a7518f12c374116885d89e6e55ddae7343a967ef"
+ },
+ "amendments": [
+  {
+   "number": 1,
+   "date": "2026-12-21",
+   "reason": "After the first pilot task: Python replies are graded against both the static and the runtime key and both are reported (the static key misses calls made through a local variable in tests, so complete answers failed on it). Thresholds unchanged. make_tasks.py changed only to write this amendment.",
+   "hashes_before_the_change": {
+    "make_tasks.py": "33a1e1751fd2bef8d5133a79a3f495f43382fef584a7b36ecae7817e0f9548af",
+    "grade.py": "e1af9386b69a6e309db6ecaa6578efac0e326a15e9d5c98629b151b095d238ff"
+   }
+  },
+  {
+   "number": 2,
+   "date": "2026-12-21",
+   "reason": "After the callees-09 task: any tool outside an arm's allowed set (Read, Grep, Glob, its own tool, ToolSearch in tool arms) is recorded as forbidden_tool; a codegraph-arm agent reported a terminal tool it used by mistake. Outcomes are still graded.",
+   "hashes_before_the_change": {
+    "grade.py": "7d394c0401670b278430d9ac931dcf10dcf0be4a6af2884bbb27c28734a6c7fe"
+   }
+  }
+ ]
+}
