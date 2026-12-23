@@ -1,0 +1,21 @@
+side,from,to,cause
+only ours,src/requests/models.py::Response.text,src/requests/models.py::Response.apparent_encoding,"property read: pyright's key counts it as a call, SCIP's does not"
+only ours,src/requests/adapters.py::SOCKSProxyManager,src/requests/exceptions.py::InvalidSchema,"same raise, different caller: ours the fallback function around it, theirs the module"
+only ours,src/requests/models.py::Response.json,src/requests/models.py::Response.content,"property read: pyright's key counts it as a call, SCIP's does not"
+only ours,src/requests/auth.py::HTTPDigestAuth.KD,src/requests/auth.py::HTTPDigestAuth.md5_utf8,call through a local variable (`hash_utf8(...)`): pyright gives each function assigned to it
+only ours,src/requests/auth.py::HTTPDigestAuth.build_digest_header,src/requests/auth.py::HTTPDigestAuth.sha512_utf8,call through a local variable (`hash_utf8(...)`): pyright gives each function assigned to it
+only ours,src/requests/auth.py::HTTPDigestAuth.handle_redirect,src/requests/models.py::Response.is_redirect,"property read: pyright's key counts it as a call, SCIP's does not"
+only theirs,src/requests/adapters.py,src/requests/exceptions.py::InvalidSchema,"same raise, different caller: ours the fallback function around it, theirs the module"
+only ours,src/requests/utils.py::proxy_bypass,src/requests/utils.py::proxy_bypass_registry,Windows-only definition: pyright ran on Windows; their key has no such branch
+only ours,src/requests/auth.py::HTTPDigestAuth.build_digest_header,src/requests/auth.py::HTTPDigestAuth.md5_utf8,call through a local variable (`hash_utf8(...)`): pyright gives each function assigned to it
+only ours,src/requests/models.py::Response.json,src/requests/models.py::Response.text,"property read: pyright's key counts it as a call, SCIP's does not"
+only ours,src/requests/auth.py::HTTPDigestAuth.handle_401,src/requests/models.py::Response.content,"property read: pyright's key counts it as a call, SCIP's does not"
+only ours,src/requests/adapters.py::HTTPAdapter.proxy_manager_for,src/requests/adapters.py::SOCKSProxyManager,"fallback definition used when an optional import fails: ours points at it, SCIP does not"
+only ours,src/requests/auth.py::HTTPDigestAuth.KD,src/requests/auth.py::HTTPDigestAuth.sha512_utf8,call through a local variable (`hash_utf8(...)`): pyright gives each function assigned to it
+only ours,src/requests/models.py::Response.text,src/requests/models.py::Response.content,"property read: pyright's key counts it as a call, SCIP's does not"
+only ours,src/requests/sessions.py::SessionRedirectMixin.get_redirect_target,src/requests/models.py::Response.is_redirect,"property read: pyright's key counts it as a call, SCIP's does not"
+only ours,src/requests/utils.py::should_bypass_proxies,src/requests/utils.py::proxy_bypass,Windows-only definition: pyright ran on Windows; their key has no such branch
+only theirs,src/requests/auth.py,src/requests/auth.py::HTTPBasicAuth.__init__,"their key has a module-level call to __init__; no such call found in the source (@overload stubs suspected, not confirmed)"
+only theirs,src/requests/auth.py,src/requests/auth.py::HTTPDigestAuth.__init__,"their key has a module-level call to __init__; no such call found in the source (@overload stubs suspected, not confirmed)"
+only ours,src/requests/sessions.py::Session.send,src/requests/models.py::Response.content,"property read: pyright's key counts it as a call, SCIP's does not"
+only ours,src/requests/auth.py::HTTPDigestAuth.build_digest_header,src/requests/auth.py::HTTPDigestAuth.sha256_utf8,call through a local variable (`hash_utf8(...)`): pyright gives each function assigned to it
