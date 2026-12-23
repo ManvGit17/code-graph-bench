@@ -1,0 +1,28 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "label": "src/checkout.ts::checkout()"
+    },
+    "reply": "Node: checkout()\n  ID: src_checkout_checkout\n  Source: src/checkout.ts L10\n  Type: code\n  Community: checkout.ts\n  Degree: 7",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "depth": 10,
+     "relations": [
+      "calls",
+      "indirect_call"
+     ],
+     "target": "src_checkout_checkout"
+    },
+    "reply": "Affected nodes for checkout()\nRelations: calls, indirect_call\nDepth: 6\n- testCheckoutHalfOff() [calls] test/checkout.test.ts:L8\n- checkout.test.ts [indirect_call] test/checkout.test.ts:L15",
+    "tool": "affected"
+   }
+  ],
+  "node": "src_checkout_checkout",
+  "seconds": 0.006
+ },
+ "symbol": "src/checkout.ts::checkout"
+}

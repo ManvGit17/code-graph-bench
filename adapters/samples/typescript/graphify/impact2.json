@@ -1,0 +1,28 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "label": "src/pricing.ts::lineTotal()"
+    },
+    "reply": "Node: lineTotal()\n  ID: src_pricing_linetotal\n  Source: src/pricing.ts L3\n  Type: code\n  Community: subtotal\n  Degree: 2",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "depth": 2,
+     "relations": [
+      "calls",
+      "indirect_call"
+     ],
+     "target": "src_pricing_linetotal"
+    },
+    "reply": "Affected nodes for lineTotal()\nRelations: calls, indirect_call\nDepth: 2\n- subtotal() [calls] src/pricing.ts:L9\n- checkout() [calls] src/checkout.ts:L11\n- testSubtotal() [calls] test/checkout.test.ts:L12",
+    "tool": "affected"
+   }
+  ],
+  "node": "src_pricing_linetotal",
+  "seconds": 0.007
+ },
+ "symbol": "src/pricing.ts::lineTotal"
+}

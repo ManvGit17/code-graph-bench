@@ -1,0 +1,18 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "depth": 2,
+     "file": "src/pricing.ts",
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "symbol": "lineTotal"
+    },
+    "reply": "**Impact: \"lineTotal\" affects 7 symbols**\n\n**src/pricing.ts:**\nlineTotal:3, subtotal:7\n\n**test/checkout.test.ts:**\ntestSubtotal:11, checkout.test.ts:1\n\n**src/checkout.ts:**\ncheckout:10, checkout.ts:1\n\n**src/index.ts:**\nindex.ts:1\n",
+    "tool": "codegraph_impact"
+   }
+  ],
+  "seconds": 0.003
+ },
+ "symbol": "src/pricing.ts::lineTotal"
+}

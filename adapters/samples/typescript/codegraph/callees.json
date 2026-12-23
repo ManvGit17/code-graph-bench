@@ -1,0 +1,18 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "file": "src/checkout.ts",
+     "limit": 1000,
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "symbol": "checkout"
+    },
+    "reply": "**Callees of checkout (6 found)**\n\n- subtotal (function) - src/pricing.ts:7\n- formatReceipt (function) - src/checkout.ts:6\n- clamp (function) - src/util.ts:1\n- apply (method) - src/discounts.ts:4\n- Discount (class) - src/discounts.ts:3 \u2014 via reference\n- Item (type_alias) - src/pricing.ts:1 \u2014 via reference",
+    "tool": "codegraph_callees"
+   }
+  ],
+  "seconds": 0.004
+ },
+ "symbol": "src/checkout.ts::checkout"
+}

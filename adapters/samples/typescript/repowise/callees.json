@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "include": [
+      "callees"
+     ],
+     "targets": [
+      "src/checkout.ts::checkout"
+     ]
+    },
+    "reply": "{\"targets\":{\"src/checkout.ts::checkout\":{\"type\":\"symbol\",\"docs\":{\"name\":\"checkout\",\"kind\":\"function\",\"file_path\":\"src/checkout.ts\",\"qualified_name\":\"src.checkout.checkout\",\"signature\":\"function checkout(items: Item[], discount: Discount) -> string\",\"file_summary\":\"`checkout.ts` defines `formatReceipt` and `checkout`. It is imported by `test/checkout.test.ts`.\",\"used_by\":[\"test/checkout.test.ts\"]},\"hotspot\":false,\"callees\":[{\"symbol_id\":\"src/checkout.ts::formatReceipt\",\"name\":\"formatReceipt\",\"kind\":\"function\",\"file\":\"src/checkout.ts\",\"line\":6,\"confidence\":0.95,\"edge_type\":\"calls\",\"via\":\"same_file\"},{\"symbol_id\":\"src/util.ts::clamp\",\"name\":\"clamp\",\"kind\":\"function\",\"file\":\"src/util.ts\",\"line\":1,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"import_scoped\"},{\"symbol_id\":\"src/discounts.ts::Discount::apply\",\"name\":\"apply\",\"kind\":\"method\",\"file\":\"src/discounts.ts\",\"line\":4,\"confidence\":0.88,\"edge_type\":\"calls\",\"via\":\"receiver_typed_import\"}]}},\"_meta\":{\"index_scope\":{\"run_mode\":\"standard\",\"content_provenance\":\"template\",\"git_tier\":\"full\",\"status\":\"degraded\",\"degraded_analyses\":[\"No git commits here, so hotspots, ownership and decisions are empty. Commit this folder to git, then run repowise update.\"]},\"semantic_search\":false}}",
+    "tool": "get_context"
+   }
+  ],
+  "seconds": 0.073,
+  "target": "src/checkout.ts::checkout"
+ },
+ "symbol": "src/checkout.ts::checkout"
+}

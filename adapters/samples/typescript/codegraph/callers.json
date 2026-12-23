@@ -1,0 +1,18 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "file": "src/util.ts",
+     "limit": 1000,
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "symbol": "clamp"
+    },
+    "reply": "**Callers of clamp (4 found)**\n\n- checkout (function) - src/checkout.ts:13\n- apply (method) - src/discounts.ts:11\n- checkout.ts (file) - src/checkout.ts:4 \u2014 via import\n- discounts.ts (file) - src/discounts.ts:1 \u2014 via import",
+    "tool": "codegraph_callers"
+   }
+  ],
+  "seconds": 0.003
+ },
+ "symbol": "src/util.ts::clamp"
+}

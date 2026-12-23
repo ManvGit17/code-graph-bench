@@ -1,0 +1,19 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "max_results": 100000,
+     "pattern": "tests_for",
+     "repo_root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+     "target": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/checkout.ts::checkout"
+    },
+    "reply": "{\"status\":\"ok\",\"pattern\":\"tests_for\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/checkout.ts::checkout\",\"description\":\"Find all tests for a given function or class\",\"summary\":\"Found 5 result(s) for tests_for('D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/checkout.ts::checkout'); 5 of them guesses (see inferred_by)\",\"result_count\":5,\"results_omitted\":0,\"results\":[{\"id\":36,\"kind\":\"File\",\"name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts\",\"line_start\":1,\"line_end\":17,\"language\":\"typescript\",\"parent_name\":null,\"is_test\":true,\"indirect\":false,\"inferred_by\":\"naming_convention\"},{\"id\":37,\"kind\":\"Function\",\"name\":\"testCheckoutHalfOff\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts::testCheckoutHalfOff\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts\",\"line_start\":7,\"line_end\":9,\"language\":\"typescript\",\"parent_name\":null,\"is_test\":true,\"indirect\":false,\"inferred_by\":\"naming_convention\"},{\"id\":38,\"kind\":\"Function\",\"name\":\"testSubtotal\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts::testSubtotal\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts\",\"line_start\":11,\"line_end\":13,\"language\":\"typescript\",\"parent_name\":null,\"is_test\":true,\"indirect\":false,\"inferred_by\":\"naming_convention\"},{\"id\":39,\"kind\":\"Test\",\"name\":\"test:checkout half off@L15\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts::test:checkout half off@L15\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts\",\"line_start\":15,\"line_end\":15,\"language\":\"typescript\",\"parent_name\":null,\"is_test\":true,\"indirect\":false,\"inferred_by\":\"naming_convention\"},{\"id\":40,\"kind\":\"Test\",\"name\":\"test:subtotal@L16\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts::test:subtotal@L16\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/test/checkout.test.ts\",\"line_start\":16,\"line_end\":16,\"language\":\"typescript\",\"parent_name\":null,\"is_test\":true,\"indirect\":false,\"inferred_by\":\"naming_convention\"}],\"edges\":[],\"_graph\":{\"updated_at\":\"2026-12-20T21:56:37\",\"age_seconds\":10}}",
+    "tool": "query_graph_tool"
+   }
+  ],
+  "root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+  "seconds": 0.008
+ },
+ "symbol": "src/checkout.ts::checkout"
+}

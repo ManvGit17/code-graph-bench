@@ -1,0 +1,8 @@
+{
+  "source": "https://github.com/repowise-dev/repowise-bench/blob/main/graph/README.md, section \"Precision against a compiler\" (G4)",
+  "read_on": "2026-12-21",
+  "licence": "none: figures read and cited, no code or data file copied",
+  "measure": "share of the call edges a tool emits that the TypeScript checker confirms, hono at 97c6fe1f, test files left out",
+  "their_tool_versions": {"codegraph": "1.5.0 (their README table of tools)"},
+  "precision": {"codegraph": 0.805, "codebase-memory-mcp": 0.949}
+}

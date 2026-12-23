@@ -1,0 +1,27 @@
+{
+  "questions": 1092,
+  "seed": 20261220,
+  "sha256": "fb2714e3b9098adf0d2c72db8fac0b084dfd8355795a472b6df786765fbe102a",
+  "symbols": {
+    "h3": 102,
+    "hono": 107,
+    "zustand": 74
+  },
+  "truth_files": {
+    "h3": {
+      "overrides.jsonl.gz": "f076d592b2f18776d1e9de608f6e5012ea18188469c2e7b614b4678bd7f5ea4f",
+      "static.jsonl.gz": "16a26e6e901e8e6c4c5f38016a50e0b05ea3557cf7e95cff674f7914533a2f03",
+      "symbols.jsonl.gz": "b25ce2a92d5b98dd82e6ce0cb8c5e980eb500c2fd16c430246846f467906e5eb"
+    },
+    "hono": {
+      "overrides.jsonl.gz": "95e8a40dc41094a3a47bf364371a041b5187816b6f37918d693f03e86c578f1a",
+      "static.jsonl.gz": "cc5c2155a9b128871ee893984584dd594e14a813815394a3db90c7617ae1a871",
+      "symbols.jsonl.gz": "27d8e7f4c5a4f0d0dcb8de649a720418ddb504d53fd3fd9f0975fb429672f0a1"
+    },
+    "zustand": {
+      "overrides.jsonl.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "static.jsonl.gz": "12dd8d52310888cb5ed14f9b568bd2417d1f3d3c53b0bd2ccbd144bae880521f",
+      "symbols.jsonl.gz": "6709f3b2c3c512d51619e598b0e835d6d2c0550e7e561eef83be82e5e872e291"
+    }
+  }
+}

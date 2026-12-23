@@ -1,0 +1,18 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "depth": 10,
+     "file": "src/checkout.ts",
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "symbol": "checkout"
+    },
+    "reply": "**Impact: \"checkout\" affects 3 symbols**\n\n**src/checkout.ts:**\ncheckout:10\n\n**test/checkout.test.ts:**\ntestCheckoutHalfOff:7, checkout.test.ts:1\n",
+    "tool": "codegraph_impact"
+   }
+  ],
+  "seconds": 0.003
+ },
+ "symbol": "src/checkout.ts::checkout"
+}

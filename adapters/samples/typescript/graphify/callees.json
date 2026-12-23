@@ -1,0 +1,99 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "label": "src/checkout.ts::checkout()"
+    },
+    "reply": "Node: checkout()\n  ID: src_checkout_checkout\n  Source: src/checkout.ts L10\n  Type: code\n  Community: checkout.ts\n  Degree: 7",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "node_id": "src_checkout_checkout",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of checkout():\n  --> subtotal() [calls] [EXTRACTED] at=src/checkout.ts:L11\n  --> formatReceipt() [calls] [EXTRACTED] at=src/checkout.ts:L13\n  --> clamp() [calls] [EXTRACTED] at=src/checkout.ts:L13\n  --> .apply() [calls] [INFERRED 0.85] at=src/checkout.ts:L12\n  <-- testCheckoutHalfOff() [calls] [EXTRACTED] at=test/checkout.test.ts:L8\n  <-- checkout.test.ts [imports] [EXTRACTED] at=test/checkout.test.ts:L3\n  <-- checkout.ts [contains] [EXTRACTED] at=src/checkout.ts:L10",
+    "tool": "get_neighbors"
+   },
+   {
+    "args": {
+     "label": "subtotal()"
+    },
+    "reply": "Node: subtotal()\n  ID: src_pricing_subtotal\n  Source: src/pricing.ts L7\n  Type: code\n  Community: subtotal\n  Degree: 7",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "formatReceipt()"
+    },
+    "reply": "Node: formatReceipt()\n  ID: src_checkout_formatreceipt\n  Source: src/checkout.ts L6\n  Type: code\n  Community: checkout.ts\n  Degree: 2",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "clamp()"
+    },
+    "reply": "Node: clamp()\n  ID: src_util_clamp\n  Source: src/util.ts L1\n  Type: code\n  Community: checkout.ts\n  Degree: 5",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": ".apply()"
+    },
+    "reply": "Ambiguous: '.apply()' matches 2 nodes in different files.\n  src/discounts.ts\n    id: src_discounts_discount_apply\n  src/report.ts\n    id: src_report_report_apply\nRetry with path::symbol using one of the paths above (e.g. <path>::.apply()) or the full node id.",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src/discounts.ts::.apply()"
+    },
+    "reply": "Ambiguous: 'src/discounts.ts::.apply()' matches 2 nodes in src/discounts.ts.\n  L4\n    id: src_discounts_discount_apply\n  L10\n    id: src_discounts_halfoff_apply\nRetry with the full node id.",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src/report.ts::.apply()"
+    },
+    "reply": "Node: .apply()\n  ID: src_report_report_apply\n  Source: src/report.ts L3\n  Type: code\n  Community: Report\n  Degree: 1",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "node_id": "src_discounts_discount_apply",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of .apply():\n  <-- Discount [method] [EXTRACTED] at=src/discounts.ts:L4\n  <-- checkout() [calls] [INFERRED 0.85] at=src/checkout.ts:L12",
+    "tool": "get_neighbors"
+   },
+   {
+    "args": {
+     "label": "src_discounts_discount_apply"
+    },
+    "reply": "Node: .apply()\n  ID: src_discounts_discount_apply\n  Source: src/discounts.ts L4\n  Type: code\n  Community: checkout.ts\n  Degree: 2",
+    "tool": "get_node"
+   }
+  ],
+  "node": "src_checkout_checkout",
+  "resolved": {
+   ".apply()@12": [
+    "src/discounts.ts",
+    4
+   ],
+   "clamp()@13": [
+    "src/util.ts",
+    1
+   ],
+   "formatReceipt()@13": [
+    "src/checkout.ts",
+    6
+   ],
+   "subtotal()@11": [
+    "src/pricing.ts",
+    7
+   ]
+  },
+  "seconds": 0.029
+ },
+ "symbol": "src/checkout.ts::checkout"
+}

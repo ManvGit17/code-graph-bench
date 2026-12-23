@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "file_path": "src/checkout.ts",
+     "name": "checkout",
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture"
+    },
+    "reply": "{\n  \"status\": \"found\",\n  \"symbol\": {\n    \"uid\": \"Function:src/checkout.ts:checkout\",\n    \"name\": \"checkout\",\n    \"kind\": \"Function\",\n    \"filePath\": \"src/checkout.ts\",\n    \"startLine\": 10,\n    \"endLine\": 14\n  },\n  \"epistemic\": \"exact\",\n  \"incoming\": {\n    \"calls\": [\n      {\n        \"uid\": \"Function:test/checkout.test.ts:testCheckoutHalfOff\",\n        \"name\": \"testCheckoutHalfOff\",\n        \"filePath\": \"test/checkout.test.ts\"\n      }\n    ]\n  },\n  \"outgoing\": {\n    \"calls\": [\n      {\n        \"uid\": \"Function:src/checkout.ts:formatReceipt\",\n        \"name\": \"formatReceipt\",\n        \"filePath\": \"src/checkout.ts\"\n      },\n      {\n        \"uid\": \"Function:src/pricing.ts:subtotal\",\n        \"name\": \"subtotal\",\n        \"filePath\": \"src/pricing.ts\"\n      },\n      {\n        \"uid\": \"Function:src/util.ts:clamp\",\n        \"name\": \"clamp\",\n        \"filePath\": \"src/util.ts\"\n      },\n      {\n        \"uid\": \"Method:src/discounts.ts:Discount.apply#1\",\n        \"name\": \"apply\",\n        \"filePath\": \"src/discounts.ts\"\n      }\n    ]\n  },\n  \"processes\": [\n    {\n      \"id\": \"proc_0_checkout\",\n      \"name\": \"Checkout \u2192 LineTotal\",\n      \"step_index\": 1,\n      \"step_count\": 3\n    }\n  ]\n}\n\n---\n**Next:** If planning changes, use impact({target: \"checkout\", direction: \"upstream\", repo: \"D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture\"}) to check blast radius. To see execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes.",
+    "tool": "context"
+   },
+   {
+    "args": {
+     "direction": "upstream",
+     "includeTests": true,
+     "limit": 10000,
+     "maxDepth": 32,
+     "relationTypes": [
+      "CALLS"
+     ],
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture",
+     "target": "checkout",
+     "target_uid": "Function:src/checkout.ts:checkout"
+    },
+    "reply": "{\n  \"target\": {\n    \"id\": \"Function:src/checkout.ts:checkout\",\n    \"name\": \"checkout\",\n    \"type\": \"Function\",\n    \"filePath\": \"src/checkout.ts\"\n  },\n  \"direction\": \"upstream\",\n  \"impactedCount\": 1,\n  \"risk\": \"LOW\",\n  \"riskSharedAxes\": \"LOW\",\n  \"riskScale\": {\n    \"comparableAcrossKinds\": true,\n    \"unusedAxes\": []\n  },\n  \"epistemic\": \"exact\",\n  \"summary\": {\n    \"direct\": 1,\n    \"processes_affected\": 0,\n    \"modules_affected\": 1\n  },\n  \"byDepthCounts\": {\n    \"1\": 1\n  },\n  \"affected_processes\": [],\n  \"affected_modules\": [\n    {\n      \"name\": \"Test\",\n      \"hits\": 1,\n      \"impact\": \"direct\"\n    }\n  ],\n  \"byDepth\": {\n    \"1\": [\n      {\n        \"depth\": 1,\n        \"id\": \"Function:test/checkout.test.ts:testCheckoutHalfOff\",\n        \"name\": \"testCheckoutHalfOff\",\n        \"filePath\": \"test/checkout.test.ts\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": []\n      }\n    ]\n  }\n}\n\n---\n**Next:** Review d=1 items first (WILL BREAK). To check affected execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes.",
+    "tool": "impact"
+   }
+  ],
+  "seconds": 0.208
+ },
+ "symbol": "src/checkout.ts::checkout"
+}

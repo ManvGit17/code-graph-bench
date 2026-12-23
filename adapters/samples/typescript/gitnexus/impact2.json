@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "file_path": "src/pricing.ts",
+     "name": "lineTotal",
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture"
+    },
+    "reply": "{\n  \"status\": \"found\",\n  \"symbol\": {\n    \"uid\": \"Function:src/pricing.ts:lineTotal\",\n    \"name\": \"lineTotal\",\n    \"kind\": \"Function\",\n    \"filePath\": \"src/pricing.ts\",\n    \"startLine\": 3,\n    \"endLine\": 5\n  },\n  \"epistemic\": \"exact\",\n  \"incoming\": {\n    \"calls\": [\n      {\n        \"uid\": \"Function:src/pricing.ts:subtotal\",\n        \"name\": \"subtotal\",\n        \"filePath\": \"src/pricing.ts\"\n      }\n    ]\n  },\n  \"outgoing\": {\n    \"accesses\": [\n      {\n        \"uid\": \"Property:src/pricing.ts:Item.price\",\n        \"name\": \"price\",\n        \"filePath\": \"src/pricing.ts\"\n      },\n      {\n        \"uid\": \"Property:src/pricing.ts:Item.quantity\",\n        \"name\": \"quantity\",\n        \"filePath\": \"src/pricing.ts\"\n      }\n    ],\n    \"uses\": [\n      {\n        \"uid\": \"TypeAlias:src/pricing.ts:Item\",\n        \"name\": \"Item\",\n        \"filePath\": \"src/pricing.ts\"\n      }\n    ]\n  },\n  \"processes\": [\n    {\n      \"id\": \"proc_0_checkout\",\n      \"name\": \"Checkout \u2192 LineTotal\",\n      \"step_index\": 3,\n      \"step_count\": 3\n    }\n  ]\n}\n\n---\n**Next:** If planning changes, use impact({target: \"lineTotal\", direction: \"upstream\", repo: \"D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture\"}) to check blast radius. To see execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes.",
+    "tool": "context"
+   },
+   {
+    "args": {
+     "direction": "upstream",
+     "includeTests": true,
+     "limit": 10000,
+     "maxDepth": 2,
+     "relationTypes": [
+      "CALLS"
+     ],
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture",
+     "target": "lineTotal",
+     "target_uid": "Function:src/pricing.ts:lineTotal"
+    },
+    "reply": "{\n  \"target\": {\n    \"id\": \"Function:src/pricing.ts:lineTotal\",\n    \"name\": \"lineTotal\",\n    \"type\": \"Function\",\n    \"filePath\": \"src/pricing.ts\"\n  },\n  \"direction\": \"upstream\",\n  \"impactedCount\": 3,\n  \"risk\": \"LOW\",\n  \"riskSharedAxes\": \"LOW\",\n  \"riskScale\": {\n    \"comparableAcrossKinds\": true,\n    \"unusedAxes\": []\n  },\n  \"epistemic\": \"exact\",\n  \"summary\": {\n    \"direct\": 1,\n    \"processes_affected\": 1,\n    \"modules_affected\": 2\n  },\n  \"byDepthCounts\": {\n    \"1\": 1,\n    \"2\": 2\n  },\n  \"affected_processes\": [\n    {\n      \"name\": \"checkout\",\n      \"type\": \"Function\",\n      \"filePath\": \"src/checkout.ts\",\n      \"affected_process_count\": 1,\n      \"total_hits\": 2,\n      \"earliest_broken_step\": 1\n    }\n  ],\n  \"affected_modules\": [\n    {\n      \"name\": \"Test\",\n      \"hits\": 2,\n      \"impact\": \"direct\"\n    },\n    {\n      \"name\": \"Cluster_1\",\n      \"hits\": 1,\n      \"impact\": \"indirect\"\n    }\n  ],\n  \"byDepth\": {\n    \"1\": [\n      {\n        \"depth\": 1,\n        \"id\": \"Function:src/pricing.ts:subtotal\",\n        \"name\": \"subtotal\",\n        \"filePath\": \"src/pricing.ts\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": [\n          {\n            \"id\": \"proc_0_checkout\",\n            \"label\": \"Checkout \u2192 LineTotal\",\n            \"processType\": \"cross_community\",\n            \"step\": 2\n          }\n        ]\n      }\n    ],\n    \"2\": [\n      {\n        \"depth\": 2,\n        \"id\": \"Function:src/checkout.ts:checkout\",\n        \"name\": \"checkout\",\n        \"filePath\": \"src/checkout.ts\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": [\n          {\n            \"id\": \"proc_0_checkout\",\n            \"label\": \"Checkout \u2192 LineTotal\",\n            \"processType\": \"cross_community\",\n            \"step\": 1\n          }\n        ]\n      },\n      {\n        \"depth\": 2,\n        \"id\": \"Function:test/checkout.test.ts:testSubtotal\",\n        \"name\": \"testSubtotal\",\n        \"filePath\": \"test/checkout.test.ts\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": []\n      }\n    ]\n  }\n}\n\n---\n**Next:** Review d=1 items first (WILL BREAK). To check affected execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes.",
+    "tool": "impact"
+   }
+  ],
+  "seconds": 0.212
+ },
+ "symbol": "src/pricing.ts::lineTotal"
+}

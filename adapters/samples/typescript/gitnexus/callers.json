@@ -1,0 +1,17 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "file_path": "src/util.ts",
+     "name": "clamp",
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture"
+    },
+    "reply": "{\n  \"status\": \"found\",\n  \"symbol\": {\n    \"uid\": \"Function:src/util.ts:clamp\",\n    \"name\": \"clamp\",\n    \"kind\": \"Function\",\n    \"filePath\": \"src/util.ts\",\n    \"startLine\": 1,\n    \"endLine\": 3\n  },\n  \"epistemic\": \"exact\",\n  \"incoming\": {\n    \"calls\": [\n      {\n        \"uid\": \"Function:src/checkout.ts:checkout\",\n        \"name\": \"checkout\",\n        \"filePath\": \"src/checkout.ts\"\n      },\n      {\n        \"uid\": \"Method:src/discounts.ts:HalfOff.apply#1\",\n        \"name\": \"apply\",\n        \"filePath\": \"src/discounts.ts\"\n      }\n    ]\n  },\n  \"outgoing\": {},\n  \"processes\": []\n}\n\n---\n**Next:** If planning changes, use impact({target: \"clamp\", direction: \"upstream\", repo: \"D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture\"}) to check blast radius. To see execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes.",
+    "tool": "context"
+   }
+  ],
+  "seconds": 0.108
+ },
+ "symbol": "src/util.ts::clamp"
+}

@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "include": [
+      "callers"
+     ],
+     "targets": [
+      "src/util.ts::clamp"
+     ]
+    },
+    "reply": "{\"targets\":{\"src/util.ts::clamp\":{\"type\":\"symbol\",\"docs\":{\"name\":\"clamp\",\"kind\":\"function\",\"file_path\":\"src/util.ts\",\"qualified_name\":\"src.util.clamp\",\"signature\":\"function clamp(value: number) -> number\",\"file_summary\":\"`util.ts` defines `clamp`. It is imported by `src/checkout.ts` and `src/discounts.ts`.\",\"used_by\":[\"src/discounts.ts\",\"src/checkout.ts\"]},\"hotspot\":false,\"callers\":[{\"symbol_id\":\"src/checkout.ts::checkout\",\"name\":\"checkout\",\"kind\":\"function\",\"file\":\"src/checkout.ts\",\"line\":10,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"import_scoped\",\"call_line\":13,\"text\":\"return formatReceipt(limit(total));\"},{\"symbol_id\":\"src/discounts.ts::HalfOff::apply\",\"name\":\"apply\",\"kind\":\"method\",\"file\":\"src/discounts.ts\",\"line\":10,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"import_scoped\",\"call_line\":11,\"text\":\"return clamp(total / 2);\"}]}},\"_meta\":{\"index_scope\":{\"run_mode\":\"standard\",\"content_provenance\":\"template\",\"git_tier\":\"full\",\"status\":\"degraded\",\"degraded_analyses\":[\"No git commits here, so hotspots, ownership and decisions are empty. Commit this folder to git, then run repowise update.\"]},\"semantic_search\":false}}",
+    "tool": "get_context"
+   }
+  ],
+  "seconds": 0.049,
+  "target": "src/util.ts::clamp"
+ },
+ "symbol": "src/util.ts::clamp"
+}

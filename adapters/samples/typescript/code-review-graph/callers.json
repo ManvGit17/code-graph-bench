@@ -1,0 +1,19 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "max_results": 100000,
+     "pattern": "callers_of",
+     "repo_root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+     "target": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/util.ts::clamp"
+    },
+    "reply": "{\"status\":\"ok\",\"pattern\":\"callers_of\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/util.ts::clamp\",\"description\":\"Find all functions that call a given function\",\"summary\":\"Found 2 call site(s) across 2 node(s) for callers_of('D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/util.ts::clamp')\",\"result_count\":2,\"results_omitted\":0,\"results\":[{\"id\":20,\"kind\":\"Function\",\"name\":\"checkout\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/checkout.ts::checkout\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/checkout.ts\",\"line_start\":10,\"line_end\":14,\"language\":\"typescript\",\"parent_name\":null,\"is_test\":false,\"call_site\":{\"line\":13}},{\"id\":25,\"kind\":\"Function\",\"name\":\"apply\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/discounts.ts::HalfOff.apply\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/discounts.ts\",\"line_start\":10,\"line_end\":12,\"language\":\"typescript\",\"parent_name\":\"HalfOff\",\"is_test\":false,\"call_site\":{\"line\":11}}],\"edges\":[{\"id\":28,\"kind\":\"CALLS\",\"source\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/checkout.ts::checkout\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/util.ts::clamp\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/checkout.ts\",\"line\":13,\"confidence\":1.0,\"confidence_tier\":\"EXTRACTED\"},{\"id\":35,\"kind\":\"CALLS\",\"source\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/discounts.ts::HalfOff.apply\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/util.ts::clamp\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/discounts.ts\",\"line\":11,\"confidence\":1.0,\"confidence_tier\":\"EXTRACTED\"}],\"distinct_nodes\":2,\"resolution_split\":{\"direct\":2,\"unresolved\":0},\"_graph\":{\"updated_at\":\"2026-12-20T21:56:37\",\"age_seconds\":10}}",
+    "tool": "query_graph_tool"
+   }
+  ],
+  "root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+  "seconds": 0.008
+ },
+ "symbol": "src/util.ts::clamp"
+}
