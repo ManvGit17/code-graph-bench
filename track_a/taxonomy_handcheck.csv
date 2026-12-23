@@ -1,0 +1,31 @@
+what,repo,key,caller,target,lines,by_hand,script_at_check
+wrong,requests,runtime,tests/test_requests.py::TestRequests.test_DIGEST_STREAM,src/requests/auth.py::HTTPDigestAuth.__init__,,ctor,other: dunder
+miss,httpx,static,tests/models/test_requests.py::test_aread_and_stream_data,httpx/_models.py::Request.aread,94,typed-member,typed-member
+wrong,requests,static,tests/test_requests.py::TestPreparingURLs.test_different_connection_pool_for_tls_settings_verify_bundle_unexpired_cert,src/requests/cookies.py::MockRequest.host,,other: property,other: property
+wrong,click,static,tests/test_arguments.py::test_good_defaults_for_nargs,src/click/core.py::Group.command,1139,re-export,re-export
+wrong,click,runtime,tests/test_termui.py::test_progressbar_is_iterator,src/click/termui.py::progressbar,,other,other
+miss,httpx,runtime,tests/test_main.py::test_errors,httpx/_main.py::handle_help,183,callback,callback
+wrong,click,static,tests/test_stream_lifecycle.py::test_sys_streams_restored_after_exception,src/click/core.py::Group.command,480,re-export,re-export
+miss,click,runtime,tests/test_basic.py::test_summary_line,src/click/core.py::Group.command,875,decorator,decorator
+miss,click,runtime,tests/test_formatting.py::test_formatting_usage_error_metavar_bad_arg,src/click/decorators.py::command.decorator,187,decorator,decorator
+miss,click,runtime,tests/test_stream_lifecycle.py::test_exception_does_not_corrupt_next_invoke,src/click/testing.py::CliRunner,442,ctor,ctor
+miss,requests,runtime,tests/test_requests.py::TestCaseInsensitiveDict.test_len,src/requests/structures.py::CaseInsensitiveDict.__setitem__,2353,other: dunder,other: dunder
+wrong,click,runtime,examples/completion/completion.py::<module>,examples/completion/completion.py::cli,,module-level,other
+miss,click,runtime,tests/test_basic.py::test_string_option,src/click/testing.py::Result.output,204,other: property,other: property
+wrong,attrs,static,src/attr/converters.py::optional,src/attr/converters.py::optional.optional_converter,,other,other
+wrong,click,runtime,tests/test_commands.py::test_custom_parser.OptParseCommand.get_help,src/click/core.py::Command.format_help,169,untyped-member,untyped-member
+wrong,httpx,runtime,httpx/_transports/default.py::<module>,httpx/_transports/base.py::AsyncBaseTransport,,other,other
+miss,attrs,static,tests/test_setattr.py::TestSetAttr.test_setattr_converter_piped,src/attr/_next_gen.py::field,642,re-export,re-export
+miss,httpx,static,httpx/_main.py::main,httpx/_client.py::Client.stream,480,typed-member,typed-member
+wrong,click,runtime,tests/test_termui.py::test_progressbar_is_iterator,src/click/core.py::Group.command,,other,other
+miss,click,runtime,tests/test_options.py::test_choice_usage_rendering,src/click/decorators.py::command.decorator,2328 2333,decorator,decorator
+miss,requests,runtime,tests/test_requests.py::TestRequests.test_respect_proxy_env_on_send_with_redirects,src/requests/sessions.py::Session.send,639,typed-member,common-name
+miss,httpx,runtime,httpx/_client.py::BaseClient._merge_url,httpx/_urls.py::URL,396,ctor,ctor
+miss,click,static,tests/conftest.py::runner,src/click/testing.py::CliRunner,8,ctor,ctor
+wrong,attrs,static,src/attr/validators.py::_DeepIterable,src/attr/validators.py::is_callable,,other,other
+miss,httpx,runtime,tests/models/test_responses.py::test_value_error_without_request,httpx/_models.py::Response,913,re-export,re-export
+miss,requests,runtime,src/requests/adapters.py::HTTPAdapter.send,src/requests/exceptions.py::InvalidHeader,744,ctor,ctor
+wrong,requests,runtime,tests/test_requests.py::TestRequests.test_DIGEST_AUTH_SETS_SESSION_COOKIES,src/requests/auth.py::HTTPDigestAuth.__init__,,ctor,other: dunder
+miss,attrs,static,tests/test_validators.py::TestNot_.test_composable_with_instance_of_pass,src/attr/validators.py::instance_of,1279,direct,direct
+miss,click,static,tests/test_arguments.py::test_argument_help_deprecated_without_help_lists_all,src/click/decorators.py::argument,731 732,decorator,decorator
+wrong,click,runtime,src/click/decorators.py::custom_version_option,src/click/decorators.py::custom_version_option.show_version,,other,other
