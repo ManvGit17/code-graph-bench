@@ -1,0 +1,15 @@
+# make track-a LANG=python|typescript|all: score the stored answers. No tool is run.
+PY ?= D:/cgb-data/venvs/fixture/Scripts/python.exe
+LANGS = $(if $(filter all,$(LANG)),python typescript,$(LANG))
+RUN = PYTHONUTF8=1 PYTHONDONTWRITEBYTECODE=1 $(PY)
+
+.PHONY: track-a test
+track-a:
+	set -e; for language in $(LANGS); do $(RUN) track_a/table.py $$language; done
+	$(if $(filter python,$(LANGS)),$(RUN) track_a/classify.py)
+	$(if $(filter python,$(LANGS)),$(RUN) track_a/invariance.py)
+	$(if $(filter typescript,$(LANGS)),$(RUN) track_a/calibrate_hono.py)
+	$(if $(filter all,$(LANG)),$(RUN) track_a/summary.py)
+
+test:
+	PYTHONUTF8=1 PYTHONDONTWRITEBYTECODE=1 $(PY) -m pytest truth/python truth/typescript track_a track_b adapters -q -p no:cacheprovider

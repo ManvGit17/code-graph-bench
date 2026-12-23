@@ -1,0 +1,138 @@
+"""Score stored answers against both keys. No tool is run here.
+
+Rules (also in the generated table):
+  - Headline edges are plain calls and constructor calls. An answer that the same key lists
+    under another kind (decorator, module, via_external) is left out: neither right nor wrong.
+    Those kinds get their own recall rows.
+  - A symbol is never part of its own answer.
+  - A callee given as `C.__init__` counts as the class `C` when the key lists `C` and not the
+    method.
+  - Asked about `C.__init__`, an answer that the key gives for the class `C` (the code that
+    constructs it) is neither right nor wrong: the keys record `C()` as a call of `C`.
+  - Reading a property is its own edge kind. A caller or impact answer the key reaches only
+    through one is neither right nor wrong.
+  - An unmapped entry is a wrong answer.
+  - TypeScript: an implementation of an expected method is neither right nor wrong, and so is
+    an answer the key gives for the method the asked one implements. Tests are test files.
+  - No answers: no precision. Empty key: no recall. Both are counted, not hidden.
+  - not_found and error answers are left out of precision and recall; "recall, all asked"
+    counts them as answering nothing.
+"""
+import random
+
+import truth
+
+QUESTIONS = ("callers", "callees", "impact2", "tests")
+CONSTRUCTORS = (".__init__", ".constructor")
+BOOTSTRAPS = 1000
+
+
+def judge(record, key, repo_symbols):
+    """(right, emitted, expected) for one answered question under one key."""
+    answer, expected = adjusted(record, key)
+    return len(answer & expected), len(answer) + len(record["unmapped"]), len(expected)
+
+
+def adjusted(record, key):
+    """(answer, expected) as sets, after the rules above have been applied to the answer."""
+    question, symbol = record["question"], record["symbol"]
+    expected = key.answer(question, symbol)
+    answer = set(record["answer"]) - {symbol}
+    if question == "callees":
+        for node in list(answer):
+            cls = node.rsplit(".", 1)[0]
+            if (node.endswith(CONSTRUCTORS) and node not in expected and cls in expected):
+                answer.discard(node)
+                answer.add(cls)
+        answer -= set().union(*(key.implementations.get(e, set()) for e in expected)) - expected
+    if question in ("callers", "callees"):
+        other = set().union(*(key.answer(question, symbol, k) for k in truth.KINDS_OF[key.language][1:]))
+        answer -= other - expected
+    elif question == "impact2":
+        answer = {a for a in answer if not a.endswith("::<module>")}
+        answer -= key.impact_with_property(symbol) - expected
+    elif question == "tests":
+        answer = key.as_tests(answer)
+    if question != "callees":
+        if symbol.endswith(CONSTRUCTORS):
+            answer -= key.answer(question, symbol.rsplit(".", 1)[0]) - expected
+        for declared in key.declarations.get(symbol, ()):
+            answer -= key.answer(question, declared) - expected
+    return answer, expected
+
+
+def ratio(rows, top, bottom):
+    total = sum(r[bottom] for r in rows)
+    return sum(r[top] for r in rows) / total if total else None
+
+
+def interval(rows, top, bottom, seed):
+    """95% bootstrap interval over symbols."""
+    if ratio(rows, top, bottom) is None:
+        return None
+    rng = random.Random(seed)
+    values = sorted(v for v in (ratio(rng.choices(rows, k=len(rows)), top, bottom)
+                                for _ in range(BOOTSTRAPS)) if v is not None)
+    return [round(values[int(0.025 * len(values))], 4), round(values[int(0.975 * len(values)) - 1], 4)]
+
+
+def mean(values):
+    return round(sum(values) / len(values), 4) if values else None
+
+
+def summarize(records, keys_by_repo, key_name, seed):
+    """One cell: the records of one tool, one question, one or all repositories."""
+    statuses = {s: sum(r["status"] == s for r in records)
+                for s in ("ok", "not_found", "error", "unsupported")}
+    rows, unanswered_expected = [], 0
+    for r in records:
+        key = keys_by_repo[r["repo"]][key_name]
+        if r["status"] == "ok":
+            right, emitted, expected = judge(r, key, None)
+            rows.append({"right": right, "emitted": emitted, "expected": expected})
+        elif r["status"] in ("not_found", "error"):
+            unanswered_expected += len(key.answer(r["question"], r["symbol"]))
+    quiet = [r for r in rows if not r["expected"]]
+    right = sum(r["right"] for r in rows)
+    all_expected = sum(r["expected"] for r in rows) + unanswered_expected
+    precision, recall = ratio(rows, "right", "emitted"), ratio(rows, "right", "expected")
+    return {
+        **statuses, "asked": len(records),
+        "emitted": sum(r["emitted"] for r in rows), "right": right,
+        "expected": sum(r["expected"] for r in rows),
+        "precision": None if precision is None else round(precision, 4),
+        "recall": None if recall is None else round(recall, 4),
+        "precision_ci": interval(rows, "right", "emitted", seed),
+        "recall_ci": interval(rows, "right", "expected", seed),
+        "precision_mean": mean([r["right"] / r["emitted"] for r in rows if r["emitted"]]),
+        "recall_mean": mean([r["right"] / r["expected"] for r in rows if r["expected"]]),
+        "recall_all_asked": round(right / all_expected, 4) if all_expected else None,
+        "empty_answers": sum(not r["emitted"] for r in rows),
+        "quiet_when_nothing": [sum(not r["emitted"] for r in quiet), len(quiet)],
+    }
+
+
+def other_kind_recall(records, keys_by_repo, key_name, kind, question):
+    found = expected = 0
+    for r in records:
+        if r["status"] != "ok" or r["question"] != question:
+            continue
+        want = keys_by_repo[r["repo"]][key_name].answer(question, r["symbol"], kind)
+        found += len(want & set(r["answer"]))
+        expected += len(want)
+    return [found, expected]
+
+
+def flag_reason(records, keys_by_repo):
+    """The "did it really run" check for one tool on one repository (plan, section 5)."""
+    asked = [r for r in records if r["status"] != "unsupported"
+             and any(k.answer(r["question"], r["symbol"]) for k in keys_by_repo[r["repo"]].values())]
+    if not asked:
+        return "no supported question was asked"
+    ok = [r for r in asked if r["status"] == "ok"]
+    if len(ok) * 2 < len(asked):
+        return f"only {len(ok)} of {len(asked)} questions came back ok"
+    empty = sum(not r["answer"] and not r["unmapped"] for r in ok)
+    if empty * 2 > len(ok):
+        return f"{empty} of {len(ok)} ok answers were empty although a key had an answer"
+    return ""
