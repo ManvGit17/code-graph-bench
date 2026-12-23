@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "query",
+    "arguments": {
+      "name": "lineTotal",
+      "depth": 1
+    }
+  },
+  {
+    "tool": "query",
+    "arguments": {
+      "name": "subtotal",
+      "depth": 1
+    }
+  },
+  {
+    "tool": "query",
+    "arguments": {
+      "name": "clamp",
+      "depth": 1
+    }
+  }
+]

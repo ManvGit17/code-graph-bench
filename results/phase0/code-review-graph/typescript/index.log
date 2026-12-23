@@ -1,0 +1,9 @@
+$ D:\cgb-data\tools\code-review-graph\2.4.0.1\Scripts\code-review-graph.exe build --repo D:\cgb-data\work\code-review-graph\typescript
+Full build: 9 files, 40 nodes, 62 edges (postprocess=full)
+Next: code-review-graph detect-changes --brief, or ask your assistant "Review my changes".
+INFO: Created graph database (schema v15).
+INFO: Progress: 9/9 files parsed
+INFO: FTS index rebuilt: 40 rows indexed
+INFO: Tip: pip install "code-review-graph[communities]" for finer communities (grouping by file for now).
+[exit 0, 1.3s]
+

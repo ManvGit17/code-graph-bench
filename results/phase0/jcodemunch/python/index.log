@@ -1,0 +1,61 @@
+$ D:\cgb-data\tools\jcodemunch\1.108.558\Scripts\jcodemunch-mcp.exe index D:\cgb-data\work\jcodemunch\python
+{
+  "success": true,
+  "embeddings_reclaimed": 0,
+  "repo": "local/python-4b868443",
+  "folder_path": "D:\\cgb-data\\work\\jcodemunch\\python",
+  "indexed_at": "2026-12-18T18:24:27.491339",
+  "file_count": 8,
+  "symbol_count": 16,
+  "file_summary_count": 6,
+  "languages": {
+    "python": 8
+  },
+  "files": [
+    "shop/__init__.py",
+    "shop/checkout.py",
+    "shop/discounts.py",
+    "shop/pricing.py",
+    "shop/report.py",
+    "shop/util.py",
+    "tests/__init__.py",
+    "tests/test_checkout.py"
+  ],
+  "duration_seconds": 0.16,
+  "discovery_skip_counts": {
+    "skip_dir": 0,
+    "nested_worktree": 0,
+    "msbuild_output": 0,
+    "nuget_packages": 0,
+    "virtualenv": 0,
+    "generated_migrations": 0,
+    "gitignored_dir": 0,
+    "extra_ignore_dir": 0,
+    "skip_file": 0,
+    "symlink": 0,
+    "symlink_escape": 0,
+    "path_traversal": 0,
+    "gitignore": 0,
+    "extra_ignore": 0,
+    "secret": 0,
+    "wrong_extension": 0,
+    "too_large": 0,
+    "unreadable": 0,
+    "binary": 0,
+    "file_limit": 0,
+    "cache_dir": 0
+  },
+  "no_symbols_count": 2,
+  "no_symbols_files": [
+    "shop/__init__.py",
+    "tests/__init__.py"
+  ],
+  "requested_incremental": true,
+  "performed_incremental": false
+}
+[exit 0, 2.5s]
+
+$ D:\cgb-data\tools\jcodemunch\1.108.558\Scripts\jcodemunch-mcp.exe list-repos
+python                           16 sym      8 files  not_tracked      watcher=idle  [python:8]
+[exit 0, 11.2s]
+

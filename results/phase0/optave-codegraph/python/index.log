@@ -1,0 +1,6 @@
+$ D:\cgb-data\tools\optave-codegraph\3.17.0\node_modules\.bin\codegraph.cmd build D:\cgb-data\work\optave-codegraph\python
+[codegraph] Using native engine (v3.17.0)
+[codegraph] Found 8 files to parse
+[codegraph] Native build orchestrator completed: 36 nodes, 59 edges, 8 files
+[exit 0, 0.5s]
+

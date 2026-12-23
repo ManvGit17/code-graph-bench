@@ -1,0 +1,35 @@
+[
+  {
+    "tool": "get_context",
+    "arguments": {
+      "targets": [
+        "shop/pricing.py::line_total"
+      ],
+      "include": [
+        "callers"
+      ]
+    }
+  },
+  {
+    "tool": "get_context",
+    "arguments": {
+      "targets": [
+        "shop/pricing.py::subtotal"
+      ],
+      "include": [
+        "callers"
+      ]
+    }
+  },
+  {
+    "tool": "get_context",
+    "arguments": {
+      "targets": [
+        "shop/util.py::clamp"
+      ],
+      "include": [
+        "callers"
+      ]
+    }
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "tool": "trace_path",
+    "arguments": {
+      "project": "D-cgb-data-work-codebase-memory-mcp-java",
+      "function_name": "lineTotal",
+      "direction": "inbound",
+      "include_tests": true
+    }
+  },
+  {
+    "tool": "trace_path",
+    "arguments": {
+      "project": "D-cgb-data-work-codebase-memory-mcp-java",
+      "function_name": "subtotal",
+      "direction": "inbound",
+      "include_tests": true
+    }
+  },
+  {
+    "tool": "trace_path",
+    "arguments": {
+      "project": "D-cgb-data-work-codebase-memory-mcp-java",
+      "function_name": "clamp",
+      "direction": "inbound",
+      "include_tests": true
+    }
+  }
+]

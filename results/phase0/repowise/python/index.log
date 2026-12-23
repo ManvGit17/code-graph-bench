@@ -1,0 +1,150 @@
+$ D:\cgb-data\tools\repowise\0.64.1\Scripts\repowise.exe init --yes --no-prose D:\cgb-data\work\repowise\python
+repowise init · Built from code · D:\cgb-data\work\repowise\python
+Building documentation from code (no model, no spend).
+
+───────────────────────────────────── Phase 1 of 4 · Ingestion ─────────────────────────────────────
+  Walking the tree, parsing files, building the dependency graph
+
+  • Scanning & filtering files…
+  • Indexing file history…
+  ✓ Scanning & filtering files · 8 files · 0.3s
+  Scanned 8 files, 8 included
+    Languages: python 8
+  • Parsing files…
+  ✓ Parsing files · 8 files · 2.6s
+    • Resolving imports…
+    ✓ Resolving imports · 8 files · 0.0s
+    • Resolving type references…
+    ✓ Resolving type references · 8 files · 0.0s
+    • Resolving inheritance…
+    ✓ Resolving inheritance · 2 files · 0.0s
+    • Resolving call edges…
+    ✓ Resolving call edges · 5 files · 0.0s
+    • Resolving dynamic dispatch…
+    ✓ Resolving dynamic dispatch · 0.0s
+    • Wiring dynamic hints…
+    ✓ Wiring dynamic hints · 0.0s
+    • Computing graph metrics (PageRank, betweenness)…
+    ✓ Computing graph metrics (PageRank, betweenness) · 4 algorithms · 0.1s
+    • Detecting communities…
+    ✓ Detecting communities · 2 algorithms · 0.1s
+  • Parsing external dependency manifests…
+  ✓ Parsing external dependency manifests · 0.0s
+  • Saving a resume checkpoint…
+    • Saving the graph and symbols…
+    ✓ Saving the graph and symbols · 0.1s
+    • Saving file history…
+    ✓ Saving file history · 0.0s
+  ✓ Saving a resume checkpoint · 0.1s
+  → 8 files parsed · 16 symbols extracted
+  → Graph: 34 nodes · 47 edges
+
+───────────────────────────────────── Phase 2 of 4 · Analysis ──────────────────────────────────────
+  Dead code, code health, architectural decisions
+
+  • Detecting dead code…
+  • Scoring code health…
+  • Extracting decisions…
+  • Checking documentation drift…
+  → 1 unreachable files · 1 unused exports · ~0 deletable lines
+  ✓ Detecting dead code · 4 checks · 0.1s
+  → 0 architectural decisions found
+  → Nothing found in: inline markers, ADR files
+  → Not run: pull requests (this run builds from code; repowise generate adds them), git history 
+(this run builds from code; repowise generate adds them), comments (this run builds from code; 
+repowise generate adds them), agent sessions (switched off), session discovery (broad session 
+discovery is switched off), code conventions (switched off)
+  ✓ Extracting decisions · 5 sources · 0.1s
+  ✓ Checking documentation drift · 3 checks · 0.0s
+  → 0 health findings · avg 10.0/10 · worst 10.0/10
+  ✓ Scoring code health · 16 checks · 0.9s
+  • Building the knowledge graph…
+  ✓ Building the knowledge graph · 0.0s
+    ↳ KG skeleton: 10 nodes, 11 edges, 4 layers
+  • Saving a resume checkpoint…
+    • Saving symbol complexity…
+    ✓ Saving symbol complexity · 0.0s
+    • Saving health, dead code and decisions…
+    ✓ Saving health, dead code and decisions · 0.5s
+  ✓ Saving a resume checkpoint · 0.5s
+    • Tracing execution flows…
+    ✓ Tracing execution flows · 0.0s
+
+No git commits here, so hotspots, ownership and decisions are empty. Commit this folder to git, then
+run repowise update.
+
+──────────────────────────────────── Phase 3 of 4 · Generation ─────────────────────────────────────
+  Building documentation from code (no model, no cost)
+
+  • Opening the search index…
+  ✓ Opening the search index · 0.0s
+
+  • Generating pages…
+    • Writing overview and subsystem pages…
+    • Curating onboarding docs…
+    ✓ Curating onboarding docs · 1 pages · 0.0s
+    ✓ Writing overview and subsystem pages · 3 pages · 0.2s
+  ✓ Generating pages · 8 pages · 0.2s
+
+
+──────────────────────────────────── Phase 4 of 4 · Persistence ────────────────────────────────────
+  Saving to database and building search index
+
+  • Saving to the database…
+    • Reading statement sites and routes…
+    ✓ Reading statement sites and routes · 0.0s
+  ✓ Saving to the database · 0.2s
+  • Recovering token savings from agent history…
+  ✓ Recovering token savings from agent history · 0.0s
+
+  Claude Code repowise MCP entry will be added, serving the repo it is started in
+  ✓ Claude Code MCP registered (D:\cgb-data\home\repowise\.claude.json)
+  ✓ Claude Code hooks registered
+  ✓ Claude Code tool-search enabled (defers MCP tool schemas)
+  • Writing index state…
+  ✓ Writing index state · 0.2s
+  • Refreshing agent views…
+  ✓ Refreshing agent views · 0.8s
+  • Writing editor files…
+  ✓ .claude/CLAUDE.md updated
+  ✓ VS Code MCP configured (D:\cgb-data\work\repowise\python\.vscode\mcp.json)
+  ✓ VS Code extension recommended (D:\cgb-data\work\repowise\python\.vscode\extensions.json)
+  ✓ Copilot instructions updated (D:\cgb-data\work\repowise\python\.github\copilot-instructions.md)
+  ✓ Writing editor files · 0.2s
+  • Writing the repo report…
+  ✓ Writing the repo report · 0.5s
+
+  python: no sync hooks, not a git repository.
+  ✓ Rewrite hook installed (D:\cgb-data\home\repowise\.claude\settings.json)
+  Hooks now compact what your agent sees: noisy commands run through `repowise distill`, and 
+whole-file Reads, many-file greps and unchanged re-reads come back shortened with a way to get the 
+rest. Read-only rewrites (git, searches, listings) skip the approval prompt; tests, builds and 
+installs ask unless your Claude Code allow rules cover them. Run 'repowise hook rewrite uninstall' 
+or re-run init with --no-distill-hook to turn them off.
+
+{•,•}  Index ready, documentation built from code
+  Scope                   Built from code · git full · last 5,000 commits  
+  Indexed                 8 files · 16 symbols · python 100%               
+  Documentation           8 pages built from code, not written by a model  
+  Search                  full-text only                                   
+  Elapsed                 10.5s                                            
+
+  What stood out                                                                                    
+  Health        10.0/10 Excellent  shop/__init__.py is lowest at 10.0  
+                Also in the dashboard: dead code.                                                   
+
+  Connected         Claude Code, VS Code  
+  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         
+  Also installed    Cursor, OpenCode, GitHub Copilot CLI                        
+                    repowise agents add --target=cursor,opencode,copilot --yes  
+
+  Next              Ask your agent                                                                  
+                    "Use Repowise to give me a tour of python: what it does, its main modules, and  
+                    where I should start reading."                                                  
+  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           
+  Repo report  .repowise/reports/repo-report.html  (template, free)                                 
+  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        
+  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   
+
+[exit 0, 15.8s]
+

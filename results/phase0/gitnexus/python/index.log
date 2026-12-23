@@ -1,0 +1,24 @@
+$ D:\cgb-data\tools\gitnexus\1.6.12\node_modules\.bin\gitnexus.cmd analyze --skip-git --index-only D:\cgb-data\work\gitnexus\python
+  Warning: no .git directory found — commit-tracking and incremental updates disabled.
+
+[2K
+FTS extension unavailable; skipping search-index creation. Full-text/BM25 search will be disabled until the LadybugDB FTS extension is installed once with network access (GITNEXUS_LBUG_EXTENSION_INSTALL=auto) or pre-installed for offline use. Run `gitnexus doctor` for details.
+
+  Repository indexed successfully (4.6s)
+
+  32 nodes | 58 edges | 5 clusters | 1 flows
+  D:\cgb-data\work\gitnexus\python
+
+  Warning: full-text/BM25 search is disabled — the LadybugDB FTS extension was unavailable.
+  Install it once with network access (GITNEXUS_LBUG_EXTENSION_INSTALL=auto), then run
+  `gitnexus analyze --repair-fts` to build the search indexes. Run `gitnexus doctor` for details.
+
+
+  GitNexus Analyzer (1.6.12)
+
+  GitNexus Analyzer (1.6.12)
+(node:34772) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+{"level":40,"time":1797598284222,"name":"gitnexus","msg":"GitNexus: FTS extension unavailable; continuing without FTS features. extension install for fts failed with exit code 1: Error: IO exception: HTTP Returns: 404, Failed to download extension: \"fts\" from https://extension.ladybugdb.com/v0.18.1/win_amd64/fts/libfts.lbug_extension.; LOAD fts had failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts."}
+[exit 0, 23.6s]
+

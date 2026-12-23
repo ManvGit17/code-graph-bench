@@ -1,0 +1,35 @@
+[
+  {
+    "tool": "order",
+    "arguments": {
+      "action": "get_call_hierarchy",
+      "args": {
+        "repo": "python",
+        "symbol_id": "line_total",
+        "direction": "callers"
+      }
+    }
+  },
+  {
+    "tool": "order",
+    "arguments": {
+      "action": "get_call_hierarchy",
+      "args": {
+        "repo": "python",
+        "symbol_id": "subtotal",
+        "direction": "callers"
+      }
+    }
+  },
+  {
+    "tool": "order",
+    "arguments": {
+      "action": "get_call_hierarchy",
+      "args": {
+        "repo": "python",
+        "symbol_id": "clamp",
+        "direction": "callers"
+      }
+    }
+  }
+]

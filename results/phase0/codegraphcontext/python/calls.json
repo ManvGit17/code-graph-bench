@@ -1,0 +1,26 @@
+[
+  {
+    "tool": "analyze_code_relationships",
+    "arguments": {
+      "query_type": "find_callers",
+      "target": "line_total",
+      "repo_path": "$FIXTURE"
+    }
+  },
+  {
+    "tool": "analyze_code_relationships",
+    "arguments": {
+      "query_type": "find_callers",
+      "target": "subtotal",
+      "repo_path": "$FIXTURE"
+    }
+  },
+  {
+    "tool": "analyze_code_relationships",
+    "arguments": {
+      "query_type": "find_callers",
+      "target": "clamp",
+      "repo_path": "$FIXTURE"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "tool": "initial_instructions"
+  },
+  {
+    "tool": "serena_repl",
+    "arguments": {
+      "code": "s.lsp.find_referencing_symbols('lineTotal', 'src/pricing.ts')",
+      "session": "$SESSION"
+    }
+  },
+  {
+    "tool": "serena_repl",
+    "arguments": {
+      "code": "s.lsp.find_referencing_symbols('subtotal', 'src/pricing.ts')",
+      "session": "$SESSION"
+    }
+  },
+  {
+    "tool": "serena_repl",
+    "arguments": {
+      "code": "s.lsp.find_referencing_symbols('clamp', 'src/util.ts')",
+      "session": "$SESSION"
+    }
+  }
+]

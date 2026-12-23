@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "context",
+    "arguments": {
+      "name": "lineTotal",
+      "repo": "typescript"
+    }
+  },
+  {
+    "tool": "context",
+    "arguments": {
+      "name": "subtotal",
+      "repo": "typescript"
+    }
+  },
+  {
+    "tool": "context",
+    "arguments": {
+      "name": "clamp",
+      "repo": "typescript"
+    }
+  }
+]

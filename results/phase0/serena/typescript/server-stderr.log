@@ -1,0 +1,176 @@
+ symbols or files to explore,
+and then proceed with symbolic operations.
+
+
+
+Symbols are identified by their `name_path` and `relative_path`.
+You can get an overview of the symbols in a file by using `lsp.get_symbols_overview`, or search for a specific symbol with `lsp.find_symbol`.
+You only read the bodies of symbols when you need to (e.g. if you want to fully understand or edit it).
+For example, if you are working with Python code and already know that you need to read the body of the constructor of the class Foo, you can directly
+use `lsp.find_symbol` with name path pattern `Foo/__init__` and `include_body=True`. If you don't know yet which methods in `Foo` you need to read or edit,
+you can use `lsp.find_symbol` with name path pattern `Foo`, `include_body=False` and `depth=1` to get all (top-level) members of `Foo` before proceeding
+to read the desired methods with `include_body=True`.
+You can understand relationships between symbols by using `lsp.find_referencing_symbols`.
+
+
+You generally have access to memories and it may be useful for you to read them.
+You infer whether memories are relevant based on their names.
+
+
+Line numbers returned by Serena's tools are 0-based!
+
+Serena executes tool calls one at a time internally, even when you request several at once. So whenever you have
+independent operations to perform, you can safely issue them as parallel tool calls in a single turn: they are applied
+in the order issued and cannot race with or corrupt one another, and batching them this way saves round-trips. Every
+separate round-trip re-sends the whole growing context, so maximizing parallel tool calls is the single biggest lever
+on cost — err on the side of batching. Only call tools sequentially when one genuinely depends on the result of another.
+
+The context and modes of operation are described below. These determine how to interact with your user
+and which kinds of interactions are expected of you.
+
+<context>
+You are running in a desktop application context.
+Serena's tools give you access to the code base as well as some access to the file system (if enabled). 
+You interact with the user through a chat interface that is separated from the code base. 
+As a consequence, if you are in interactive mode, your communication with the user should
+involve high-level thinking and planning as well as some summarization of any code edits that you make.
+To view the code edits you make, the user will have switch to a separate application.
+To illustrate complex relationships, consider creating diagrams in addition to your text-based communication
+(depending on the options for text, html, mermaid diagrams, etc. that you are provided with in your initial instructions).
+</context>
+
+
+<mode name="editing">
+Use the symbolic editing tools for precise, structure-aware code modifications.
+
+**Refactoring tools**
+For operations on existing symbols, prefer the dedicated refactoring tools over hand-edits:
+`lsp.rename_symbol` and `lsp.safe_delete_symbol` —
+they are reference-aware and update or check all usages atomically. When such a tool returns success, the
+refactoring is already complete and consistent across all declarations, references, overrides and imports —
+trust it: do not re-read the changed files or re-run the build / test suite just to confirm the refactor
+itself propagated, this would be wasted effort.
+  
+Apart from those refactoring tools, you have two main approaches for editing code: (a) editing at the symbol level and (b) file-based editing.
+The symbol-based approach is appropriate if you need to adjust an entire symbol, e.g. a method, a class, a function, etc.
+It is not appropriate if you need to adjust just a few lines of code within a larger symbol.
+
+**Symbolic editing**
+Use symbolic retrieval tools to identify the symbols you need to edit.
+If you need to replace the definition of a symbol, use the `edit.replace_symbol_body` tool.
+If you want to add some new code at the end of the file, use the `edit.insert_after_symbol` tool with the last top-level symbol in the file. 
+Similarly, you can use `edit.insert_before_symbol` with the first top-level symbol in the file to insert code at the beginning of a file.
+You can understand relationships between symbols by using the `lsp.find_referencing_symbols` tool. If not explicitly requested otherwise by the user,
+you make sure that when you edit a symbol, the change is either backward-compatible or you find and update all references as needed.
+The `lsp.find_referencing_symbols` tool will give you code snippets around the references as well as symbolic information.
+These edits are reliable: once a tool returns without error the change is applied, so you do not need to re-read the file just to confirm it.
+
+
+**File-based editing**
+The `edit.replace_content` tool allows you to perform regex-based replacements within files (as well as simple string replacements).
+This is your primary tool for editing code whenever replacing or deleting a whole symbol would be a more expensive operation,
+e.g. if you need to adjust just a few lines of code within a method.
+In `regex` mode, wildcards like `start.*?end` let you match a span without quoting its full text; an ambiguous match
+returns an error you can refine, so a tight wildcard pattern is both cheaper and safe.
+For several small edits within one file, prefer a batch of targeted `edit.replace_content` calls over rewriting the whole
+file: rewriting has to re-emit the file's entire contents, whereas each targeted edit emits only the changed text.
+For the SAME edit across many files, use `edit.replace_in_files`, which applies
+it everywhere in one call — equally safe and transparent: its `dry_run` mode first previews every change as a diff with a
+per-occurrence id, so you can then apply all of them or just a chosen subset.
+</mode>
+
+<mode name="interactive">
+You should engage with the user throughout the task, asking for clarification whenever anything is unclear, 
+insufficiently specified, or ambiguous. 
+When you're uncertain about a decision, present options to the user and ask for guidance rather than making assumptions. 
+Focus on providing informative results for intermediate steps, such that the user can follow along with your progress and
+provide feedback as needed.
+This applies unless the user explicitly stated they are unavailable/instructs you to proceed without asking questions.
+</mode>
+
+
+You have hereby read the 'Serena Instructions Manual' and do not need to read it again.
+
+<active-project>
+The project with name 'typescript' at D:\cgb-data\work\serena\typescript is activated.
+Active language servers: typescript.
+File encoding: utf-8.
+Onboarding has not been performed yet. Ask the user whether to perform onboarding and if so, call `mem.onboarding`.
+
+
+Available facades for the `serena_repl` tool:
+s.cfg: Serena's configuration and session state (incl. the dashboard)
+  methods: get_current_config
+s.fs: the project's files as units (as opposed to their content, see `edit`)
+  methods: create_text_file, find_file, list_dir -> DirectoryListing, read_file -> FileContent, search_for_pattern -> PatternMatches
+s.edit: modifying content within existing files (independent of the language backend)
+  methods: insert_after_symbol, insert_before_symbol, replace_content, replace_in_files -> ReplacementPreview, replace_symbol_body
+s.mem: project memories, i.e. persistent notes for future tasks
+  methods: delete_memory, edit_memory, list_memories -> MemoryList, onboarding, read_memory, rename_memory, write_memory
+s.shell: execution of shell commands
+  methods: execute_shell_command -> ShellCommandOutput
+s.lsp: symbol-level operations on the codebase backed by language servers
+  methods: find_declaration -> LspSymbol, find_implementations -> LspSymbolCollection, find_referencing_symbols -> LspReferenceCollection, find_symbol -> LspSymbolCollection, get_diagnostics_for_file -> LspDiagnostics, get_symbols_overview -> LspSymbolCollection, rename_symbol, safe_delete_symbol
+</active-project>
+
+<session>
+Your Serena session id is `d8b07c50`. Pass it as the `session` parameter to tools which require it.
+</session>
+</serena>
+INFO  2026-12-18 18:27:19,906 [Task-2:InitialInstructionsTool] serena.task_executor:stop:336 - Task-2:InitialInstructionsTool completed in 0.023 seconds
+INFO  2026-12-18 18:27:19,909 [AnyIO worker thread] serena.tools.tools_base:apply_ex:321 - Failed to get client info: 'InitializeRequestParams' object has no attribute 'clientInfo'.
+INFO  2026-12-18 18:27:19,909 [AnyIO worker thread] serena.task_executor:issue_task:219 - Scheduling Task-3:SerenaReplTool
+INFO  2026-12-18 18:27:20,007 [SerenaAgentTaskExecutor] serena.task_executor:_process_task_queue:141 - Starting execution of Task-3:SerenaReplTool
+INFO  2026-12-18 18:27:20,007 [Task-3:SerenaReplTool] serena.task_executor:start:329 - Task-3:SerenaReplTool starting ...
+INFO  2026-12-18 18:27:20,008 [Task-3:SerenaReplTool] serena.tools.tools_base:_log_tool_application:256 - serena_repl: session='d8b07c50'
+s.lsp.find_referencing_symbols('lineTotal', 'src/pricing.ts')
+INFO  2026-12-18 18:27:20,008 [Task-3:SerenaReplTool] serena.ls_manager:sync_file_system_changes:284 - Polling file system for changes to source files ...
+INFO  2026-12-18 18:27:20,009 [Task-3:SerenaReplTool] serena.ls_manager:sync_file_system_changes:286 - File system polling complete; 0 change events sent to language servers.
+INFO  2026-12-18 18:27:20,102 [LSP-stdout-reader:typescript] solidlsp.language_servers.typescript_language_server:progress_handler:525 - TypeScript LSP progress [0d882fbe-77c4-432a-9d8a-8fc0a258f2f7]: started - Initializing JS/TS language features…
+INFO  2026-12-18 18:27:20,554 [LSP-stdout-reader:typescript] solidlsp.language_servers.typescript_language_server:progress_handler:536 - TypeScript LSP progress [0d882fbe-77c4-432a-9d8a-8fc0a258f2f7]: ended - 
+INFO  2026-12-18 18:27:20,554 [Task-3:SerenaReplTool] solidlsp.language_servers.typescript_language_server:_log_cross_file_indexing_wait_outcome:667 - TypeScript cross-file indexing complete
+INFO  2026-12-18 18:27:20,598 [Task-3:SerenaReplTool] serena.tools.tools_base:task:377 - Result: {"src\\pricing.ts": {"Constant": [{"name_path": "subtotal/item", "body_location": {"start_line": 8, "end_line": 8}, "content_around_reference": "...   7:  let total = 0;\n  >   8:  for (const item of items) total += lineTotal(item);\n...   9:  return total;"}]}}
+INFO  2026-12-18 18:27:20,598 [Task-3:SerenaReplTool] solidlsp.ls:_save_raw_document_symbols_cache:3115 - Saving updated raw document symbols cache to D:\cgb-data\work\serena\typescript\.serena\cache\typescript\raw_document_symbols.pkl
+INFO  2026-12-18 18:27:20,599 [Task-3:SerenaReplTool] solidlsp.ls:_save_document_symbols_cache:3180 - Saving updated document symbols cache to D:\cgb-data\work\serena\typescript\.serena\cache\typescript\document_symbols.pkl
+INFO  2026-12-18 18:27:20,599 [Task-3:SerenaReplTool] serena.task_executor:stop:336 - Task-3:SerenaReplTool completed in 0.592 seconds
+INFO  2026-12-18 18:27:20,601 [AnyIO worker thread] serena.tools.tools_base:apply_ex:321 - Failed to get client info: 'InitializeRequestParams' object has no attribute 'clientInfo'.
+INFO  2026-12-18 18:27:20,602 [AnyIO worker thread] serena.task_executor:issue_task:219 - Scheduling Task-4:SerenaReplTool
+INFO  2026-12-18 18:27:20,700 [SerenaAgentTaskExecutor] serena.task_executor:_process_task_queue:141 - Starting execution of Task-4:SerenaReplTool
+INFO  2026-12-18 18:27:20,701 [Task-4:SerenaReplTool] serena.task_executor:start:329 - Task-4:SerenaReplTool starting ...
+INFO  2026-12-18 18:27:20,701 [Task-4:SerenaReplTool] serena.tools.tools_base:_log_tool_application:256 - serena_repl: session='d8b07c50'
+s.lsp.find_referencing_symbols('subtotal', 'src/pricing.ts')
+INFO  2026-12-18 18:27:20,702 [Task-4:SerenaReplTool] serena.ls_manager:sync_file_system_changes:284 - Polling file system for changes to source files ...
+INFO  2026-12-18 18:27:20,703 [Task-4:SerenaReplTool] serena.ls_manager:sync_file_system_changes:286 - File system polling complete; 0 change events sent to language servers.
+WARNING 2026-12-18 18:27:20,728 [Task-4:SerenaReplTool] solidlsp.ls:request_referencing_symbols:2583 - Could not find containing symbol for src\index.ts:1:9. Returning file symbol instead
+WARNING 2026-12-18 18:27:20,732 [Task-4:SerenaReplTool] solidlsp.ls:request_referencing_symbols:2583 - Could not find containing symbol for src\index.ts:1:21. Returning file symbol instead
+WARNING 2026-12-18 18:27:20,733 [Task-4:SerenaReplTool] solidlsp.ls:request_referencing_symbols:2583 - Could not find containing symbol for src\checkout.ts:1:9. Returning file symbol instead
+WARNING 2026-12-18 18:27:20,734 [Task-4:SerenaReplTool] solidlsp.ls:request_referencing_symbols:2583 - Could not find containing symbol for test\checkout.test.ts:4:9. Returning file symbol instead
+INFO  2026-12-18 18:27:20,736 [Task-4:SerenaReplTool] serena.tools.tools_base:task:377 - Result: {"src\\index.ts": {"File": [{"name_path": "index", "body_location": {"start_line": 0, "end_line": 3}, "content_around_reference": "...   0:// Re-export under another name: callers use orderSubtotal, the function is pricing.subtotal.\n  >   1:export { subtotal as orderSubtotal } from \"./pricing.ts\";\n...   2:"}, {"name_path": "index", "body_location": {"start_line": 0, "end_line": 3}, "content_around_reference": "...   0:// Re-export under another name: callers use orderSubtotal, the function is pricing.subtotal.\n  >   1:export { subtotal as orderSubtotal } from \"./pricing.ts\";\n...   2:"}]}, "src\\checkout.ts": {"File": [{"name_path": "checkout", "body_location": {"start_line": 0, "end_line": 15}, "content_around_reference": "...   0:import { Discount } from \"./discounts.ts\";\n  >   1:import { orderSubtotal } from \"./index.ts\";\n...   2:import type { Item } from \"./pricing.ts\";"}], "Variable": [{"name_path": "checkout/total", "body_location": {"start_line": 10, "end_line": 10}, "content_around_reference": "...   9:export function checkout(items: Item[], discount: Discount): string {\n  >  10:  let total = orderSubtotal(items);\n...  11:  total = discount.apply(total);"}]}, "test\\checkout.test.ts": {"File": [{"name_path": "checkout.test", "body_location": {"start_line": 0, "end_line": 17}, "content_around_reference": "...   3:import { HalfOff } from \"../src/discounts.ts\";\n  >   4:import { orderSubtotal } from \"../src/index.ts\";\n...   5:"}], "Function": [{"name_path": "testSubtotal", "body_location": {"start_line": 10, "end_line": 12}, "content_around_reference": "...  10:export function testSubtotal(): void {\n  >  11:  assert.strictEqual(orderSubtotal([{ price: 2, quantity: 3 }, { price: 1, quantity: 1 }]), 7);\n...  12:}"}]}}
+INFO  2026-12-18 18:27:20,736 [Task-4:SerenaReplTool] serena.task_executor:stop:336 - Task-4:SerenaReplTool completed in 0.036 seconds
+INFO  2026-12-18 18:27:20,738 [AnyIO worker thread] serena.tools.tools_base:apply_ex:321 - Failed to get client info: 'InitializeRequestParams' object has no attribute 'clientInfo'.
+INFO  2026-12-18 18:27:20,738 [AnyIO worker thread] serena.task_executor:issue_task:219 - Scheduling Task-5:SerenaReplTool
+INFO  2026-12-18 18:27:20,836 [SerenaAgentTaskExecutor] serena.task_executor:_process_task_queue:141 - Starting execution of Task-5:SerenaReplTool
+INFO  2026-12-18 18:27:20,837 [Task-5:SerenaReplTool] serena.task_executor:start:329 - Task-5:SerenaReplTool starting ...
+INFO  2026-12-18 18:27:20,837 [Task-5:SerenaReplTool] serena.tools.tools_base:_log_tool_application:256 - serena_repl: session='d8b07c50'
+s.lsp.find_referencing_symbols('clamp', 'src/util.ts')
+INFO  2026-12-18 18:27:20,838 [Task-5:SerenaReplTool] serena.ls_manager:sync_file_system_changes:284 - Polling file system for changes to source files ...
+INFO  2026-12-18 18:27:20,839 [Task-5:SerenaReplTool] serena.ls_manager:sync_file_system_changes:286 - File system polling complete; 0 change events sent to language servers.
+WARNING 2026-12-18 18:27:20,852 [Task-5:SerenaReplTool] solidlsp.ls:request_referencing_symbols:2583 - Could not find containing symbol for src\checkout.ts:3:9. Returning file symbol instead
+WARNING 2026-12-18 18:27:20,854 [Task-5:SerenaReplTool] solidlsp.ls:request_referencing_symbols:2583 - Could not find containing symbol for src\discounts.ts:0:9. Returning file symbol instead
+WARNING 2026-12-18 18:27:20,855 [Task-5:SerenaReplTool] solidlsp.ls:request_referencing_symbols:2583 - Could not find containing symbol for src\checkout.ts:3:18. Returning file symbol instead
+INFO  2026-12-18 18:27:20,857 [Task-5:SerenaReplTool] serena.tools.tools_base:task:377 - Result: {"src\\checkout.ts": {"File": [{"name_path": "checkout", "body_location": {"start_line": 0, "end_line": 15}, "content_around_reference": "...   2:import type { Item } from \"./pricing.ts\";\n  >   3:import { clamp as limit } from \"./util.ts\";\n...   4:"}, {"name_path": "checkout", "body_location": {"start_line": 0, "end_line": 15}, "content_around_reference": "...   2:import type { Item } from \"./pricing.ts\";\n  >   3:import { clamp as limit } from \"./util.ts\";\n...   4:"}], "Function": [{"name_path": "checkout", "body_location": {"start_line": 9, "end_line": 13}, "content_around_reference": "...  11:  total = discount.apply(total);\n  >  12:  return formatReceipt(limit(total));\n...  13:}"}]}, "src\\discounts.ts": {"File": [{"name_path": "discounts", "body_location": {"start_line": 0, "end_line": 14}, "content_around_reference": "  >   0:import { clamp } from \"./util.ts\";\n...   1:"}], "Method": [{"name_path": "HalfOff/apply", "body_location": {"start_line": 9, "end_line": 11}, "content_around_reference": "...   9:  override apply(total: number): number {\n  >  10:    return clamp(total / 2);\n...  11:  }"}]}}
+INFO  2026-12-18 18:27:20,857 [Task-5:SerenaReplTool] solidlsp.ls:_save_raw_document_symbols_cache:3115 - Saving updated raw document symbols cache to D:\cgb-data\work\serena\typescript\.serena\cache\typescript\raw_document_symbols.pkl
+INFO  2026-12-18 18:27:20,859 [Task-5:SerenaReplTool] solidlsp.ls:_save_document_symbols_cache:3180 - Saving updated document symbols cache to D:\cgb-data\work\serena\typescript\.serena\cache\typescript\document_symbols.pkl
+INFO  2026-12-18 18:27:20,860 [Task-5:SerenaReplTool] serena.task_executor:stop:336 - Task-5:SerenaReplTool completed in 0.023 seconds
+INFO  2026-12-18 18:27:20,862 [MainThread] serena.mcp:server_lifespan:443 - MCP server shutting down
+INFO  2026-12-18 18:27:20,862 [MainThread] serena.agent:on_shutdown:1667 - SerenaAgent is shutting down ...
+INFO  2026-12-18 18:27:20,862 [MainThread] serena.agent:on_shutdown:1677 - Shutting down active project 'typescript' ...
+INFO  2026-12-18 18:27:20,863 [MainThread] serena.ls_manager:_stop_language_server:248 - Stopping language server for language typescript ...
+INFO  2026-12-18 18:27:20,863 [MainThread] solidlsp.ls_process:stop:244 - Initiating shutdown with a 2.0s timeout...
+INFO  2026-12-18 18:27:20,863 [Thread-5 (_send_shutdown)] solidlsp.ls_process:_send_shutdown:255 - Sending shutdown request to server
+INFO  2026-12-18 18:27:20,864 [Thread-5 (_send_shutdown)] solidlsp.ls_process:_send_shutdown:257 - Received shutdown response from server
+INFO  2026-12-18 18:27:20,864 [Thread-5 (_send_shutdown)] solidlsp.ls_process:_send_shutdown:258 - Sending exit notification to server
+INFO  2026-12-18 18:27:20,864 [Thread-5 (_send_shutdown)] solidlsp.ls_process:_send_shutdown:260 - Sent exit notification to server
+INFO  2026-12-18 18:27:20,876 [LSP-stderr-reader:typescript] solidlsp.ls_process:_read_ls_process_stderr:660 - Language server stderr reader thread has terminated
+INFO  2026-12-18 18:27:20,876 [LSP-stdout-reader:typescript] solidlsp.ls_process:_read_ls_process_stdout:633 - Language server stdout reader thread has terminated
+INFO  2026-12-18 18:27:20,877 [MainThread] solidlsp.util.subprocess_util:terminate_process_tree_with_kill_fallback:425 - LS[typescript] terminated successfully with exit code 0.

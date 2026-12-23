@@ -1,0 +1,35 @@
+[
+  {
+    "tool": "get_context",
+    "arguments": {
+      "targets": [
+        "src/pricing.ts::lineTotal"
+      ],
+      "include": [
+        "callers"
+      ]
+    }
+  },
+  {
+    "tool": "get_context",
+    "arguments": {
+      "targets": [
+        "src/pricing.ts::subtotal"
+      ],
+      "include": [
+        "callers"
+      ]
+    }
+  },
+  {
+    "tool": "get_context",
+    "arguments": {
+      "targets": [
+        "src/util.ts::clamp"
+      ],
+      "include": [
+        "callers"
+      ]
+    }
+  }
+]

@@ -1,0 +1,46 @@
+$ D:\cgb-data\tools\codegraphcontext\0.6.15\Scripts\cgc.exe index D:\cgb-data\work\codegraphcontext\typescript
+Resolving context...
+Initializing services and database connection...
+Services initialized.
+Starting indexing for: D:\cgb-data\work\codegraphcontext\typescript
+Skipped 1 unresolved call relationship(s): ambiguous_function_target=1
+┌───────────────────────┬──────────────────────────┬──────────────────────────┐
+│ Call                  │ Reason                   │ Location                 │
+├───────────────────────┼──────────────────────────┼──────────────────────────┤
+│ discount.apply(total) │ ambiguous_function_targ… │ D:/cgb-data/work/codegra │
+│                       │                          │ phcontext/typescript/src │
+│                       │                          │ /checkout.ts:12          │
+└───────────────────────┴──────────────────────────┴──────────────────────────┘
+                    CGC Index Execution Summary                    
++-----------------------------------------------------------------+
+| Metric                | Value                                   |
+|-----------------------+-----------------------------------------|
+| Total scanned files   | 9                                       |
+| Files by extension    | .json (generic): 2, .ts (typescript): 7 |
+| Function nodes        | 10                                      |
+| Class nodes           | 3                                       |
+| CALLS edges           | 14                                      |
+| Index seconds (total) | 2.06                                    |
++-----------------------------------------------------------------+
+           Index phase timings            
++----------------------------------------+
+| Phase           | Seconds | % of total |
+|-----------------+---------+------------|
+| discover        |    0.06 |       2.9% |
+| pre_scan        |    1.45 |      70.5% |
+| parse           |    0.44 |      21.2% |
+| write_nodes     |    0.06 |       3.1% |
+| write_imports   |    0.00 |       0.1% |
+| inheritance     |    0.01 |       0.3% |
+| type_links      |    0.00 |       0.1% |
+| decorated_by    |    0.00 |       0.0% |
+| calls_resolve   |    0.01 |       0.3% |
+| calls_write     |    0.01 |       0.4% |
+| framework_links |    0.01 |       0.6% |
++----------------------------------------+
+Successfully finished indexing: D:\cgb-data\work\codegraphcontext\typescript in
+2.23 seconds
+No configuration file found. Using defaults.
+Using database: relate (source: auto-detect)
+[exit 0, 5.2s]
+

@@ -1,0 +1,10 @@
+{
+  "tool": "serena",
+  "version": "2.1.0",
+  "fixture_sha256": "aaaa603eeabe1c8c5859264a24a7799b4754cfa9dd35eb5daad5b469c4054ccf",
+  "languages": {
+    "python": "ran",
+    "typescript": "ran",
+    "java": "ran"
+  }
+}

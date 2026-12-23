@@ -1,0 +1,4 @@
+
+  GitNexus MCP (1.6.12)
+{"level":30,"time":1797598285596,"name":"gitnexus","repoCount":1,"repos":["python"],"msg":"GitNexus: MCP server starting"}
+{"level":40,"time":1797598286707,"name":"gitnexus","msg":"GitNexus: FTS extension unavailable; continuing without FTS features. load-only policy (no install attempted); LOAD fts failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts."}

@@ -1,0 +1,544 @@
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd callers lineTotal -p D:\cgb-data\work\codegraph\typescript --json
+{
+  "symbol": "lineTotal",
+  "targets": [
+    {
+      "name": "lineTotal",
+      "kind": "function",
+      "filePath": "src/pricing.ts",
+      "startLine": 3,
+      "id": "function:39624e850d29d7ea4947379b4169c363",
+      "qualifiedName": "lineTotal",
+      "language": "typescript"
+    }
+  ],
+  "ambiguous": false,
+  "aggregation": "definition",
+  "filteredOut": false,
+  "definitions": [
+    {
+      "definition": {
+        "name": "lineTotal",
+        "kind": "function",
+        "filePath": "src/pricing.ts",
+        "startLine": 3,
+        "id": "function:39624e850d29d7ea4947379b4169c363",
+        "qualifiedName": "lineTotal",
+        "language": "typescript"
+      },
+      "roots": [
+        "function:39624e850d29d7ea4947379b4169c363"
+      ],
+      "callers": [
+        {
+          "id": "function:8e06f7e1b99bc0c8c881c7729bc9eb4a",
+          "name": "subtotal",
+          "kind": "function",
+          "filePath": "src/pricing.ts",
+          "startLine": 7,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            9
+          ],
+          "recursive": false
+        }
+      ],
+      "edges": [
+        {
+          "source": "function:8e06f7e1b99bc0c8c881c7729bc9eb4a",
+          "target": "function:39624e850d29d7ea4947379b4169c363",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "exact-match",
+            "refName": "lineTotal"
+          },
+          "line": 9,
+          "column": 37,
+          "provenance": null
+        }
+      ],
+      "total": 1,
+      "limit": 20,
+      "truncated": false
+    }
+  ],
+  "callers": [
+    {
+      "name": "subtotal",
+      "kind": "function",
+      "filePath": "src/pricing.ts",
+      "startLine": 7,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        9
+      ],
+      "recursive": false
+    }
+  ],
+  "total": 1,
+  "limit": 20,
+  "truncated": false
+}
+[exit 0, 0.3s]
+
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd callers subtotal -p D:\cgb-data\work\codegraph\typescript --json
+{
+  "symbol": "subtotal",
+  "targets": [
+    {
+      "name": "subtotal",
+      "kind": "function",
+      "filePath": "src/pricing.ts",
+      "startLine": 7,
+      "id": "function:8e06f7e1b99bc0c8c881c7729bc9eb4a",
+      "qualifiedName": "subtotal",
+      "language": "typescript"
+    }
+  ],
+  "ambiguous": false,
+  "aggregation": "definition",
+  "filteredOut": false,
+  "definitions": [
+    {
+      "definition": {
+        "name": "subtotal",
+        "kind": "function",
+        "filePath": "src/pricing.ts",
+        "startLine": 7,
+        "id": "function:8e06f7e1b99bc0c8c881c7729bc9eb4a",
+        "qualifiedName": "subtotal",
+        "language": "typescript"
+      },
+      "roots": [
+        "function:8e06f7e1b99bc0c8c881c7729bc9eb4a"
+      ],
+      "callers": [
+        {
+          "id": "function:d892b8be7cbc291fec012ecee0c4624f",
+          "name": "checkout",
+          "kind": "function",
+          "filePath": "src/checkout.ts",
+          "startLine": 10,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            11
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:src/checkout.ts",
+          "name": "checkout.ts",
+          "kind": "file",
+          "filePath": "src/checkout.ts",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            2
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:src/index.ts",
+          "name": "index.ts",
+          "kind": "file",
+          "filePath": "src/index.ts",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            2
+          ],
+          "recursive": false
+        },
+        {
+          "id": "function:bccf90c2243d4eae0a1cc40dafc47836",
+          "name": "testSubtotal",
+          "kind": "function",
+          "filePath": "test/checkout.test.ts",
+          "startLine": 11,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            12
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:test/checkout.test.ts",
+          "name": "checkout.test.ts",
+          "kind": "file",
+          "filePath": "test/checkout.test.ts",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            5
+          ],
+          "recursive": false
+        }
+      ],
+      "edges": [
+        {
+          "source": "function:bccf90c2243d4eae0a1cc40dafc47836",
+          "target": "function:8e06f7e1b99bc0c8c881c7729bc9eb4a",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "orderSubtotal"
+          },
+          "line": 12,
+          "column": 21,
+          "provenance": null
+        },
+        {
+          "source": "function:d892b8be7cbc291fec012ecee0c4624f",
+          "target": "function:8e06f7e1b99bc0c8c881c7729bc9eb4a",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "orderSubtotal"
+          },
+          "line": 11,
+          "column": 14,
+          "provenance": null
+        },
+        {
+          "source": "file:src/checkout.ts",
+          "target": "function:8e06f7e1b99bc0c8c881c7729bc9eb4a",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "orderSubtotal"
+          },
+          "line": 2,
+          "column": 9,
+          "provenance": null
+        },
+        {
+          "source": "file:src/index.ts",
+          "target": "function:8e06f7e1b99bc0c8c881c7729bc9eb4a",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "subtotal"
+          },
+          "line": 2,
+          "column": 9,
+          "provenance": null
+        },
+        {
+          "source": "file:test/checkout.test.ts",
+          "target": "function:8e06f7e1b99bc0c8c881c7729bc9eb4a",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "orderSubtotal"
+          },
+          "line": 5,
+          "column": 9,
+          "provenance": null
+        }
+      ],
+      "total": 5,
+      "limit": 20,
+      "truncated": false
+    }
+  ],
+  "callers": [
+    {
+      "name": "checkout",
+      "kind": "function",
+      "filePath": "src/checkout.ts",
+      "startLine": 10,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        11
+      ],
+      "recursive": false
+    },
+    {
+      "name": "checkout.ts",
+      "kind": "file",
+      "filePath": "src/checkout.ts",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        2
+      ],
+      "recursive": false
+    },
+    {
+      "name": "index.ts",
+      "kind": "file",
+      "filePath": "src/index.ts",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        2
+      ],
+      "recursive": false
+    },
+    {
+      "name": "testSubtotal",
+      "kind": "function",
+      "filePath": "test/checkout.test.ts",
+      "startLine": 11,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        12
+      ],
+      "recursive": false
+    },
+    {
+      "name": "checkout.test.ts",
+      "kind": "file",
+      "filePath": "test/checkout.test.ts",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        5
+      ],
+      "recursive": false
+    }
+  ],
+  "total": 5,
+  "limit": 20,
+  "truncated": false
+}
+[exit 0, 0.2s]
+
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd callers clamp -p D:\cgb-data\work\codegraph\typescript --json
+{
+  "symbol": "clamp",
+  "targets": [
+    {
+      "name": "clamp",
+      "kind": "function",
+      "filePath": "src/util.ts",
+      "startLine": 1,
+      "id": "function:b0437800f3e1e4e897d6b560fef46fb5",
+      "qualifiedName": "clamp",
+      "language": "typescript"
+    }
+  ],
+  "ambiguous": false,
+  "aggregation": "definition",
+  "filteredOut": false,
+  "definitions": [
+    {
+      "definition": {
+        "name": "clamp",
+        "kind": "function",
+        "filePath": "src/util.ts",
+        "startLine": 1,
+        "id": "function:b0437800f3e1e4e897d6b560fef46fb5",
+        "qualifiedName": "clamp",
+        "language": "typescript"
+      },
+      "roots": [
+        "function:b0437800f3e1e4e897d6b560fef46fb5"
+      ],
+      "callers": [
+        {
+          "id": "function:d892b8be7cbc291fec012ecee0c4624f",
+          "name": "checkout",
+          "kind": "function",
+          "filePath": "src/checkout.ts",
+          "startLine": 10,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            13
+          ],
+          "recursive": false
+        },
+        {
+          "id": "method:b92903ae776a115e9d2064bdc8e5ffcb",
+          "name": "apply",
+          "kind": "method",
+          "filePath": "src/discounts.ts",
+          "startLine": 10,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            11
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:src/checkout.ts",
+          "name": "checkout.ts",
+          "kind": "file",
+          "filePath": "src/checkout.ts",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            4
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:src/discounts.ts",
+          "name": "discounts.ts",
+          "kind": "file",
+          "filePath": "src/discounts.ts",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            1
+          ],
+          "recursive": false
+        }
+      ],
+      "edges": [
+        {
+          "source": "function:d892b8be7cbc291fec012ecee0c4624f",
+          "target": "function:b0437800f3e1e4e897d6b560fef46fb5",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "limit"
+          },
+          "line": 13,
+          "column": 23,
+          "provenance": null
+        },
+        {
+          "source": "method:b92903ae776a115e9d2064bdc8e5ffcb",
+          "target": "function:b0437800f3e1e4e897d6b560fef46fb5",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "clamp"
+          },
+          "line": 11,
+          "column": 11,
+          "provenance": null
+        },
+        {
+          "source": "file:src/checkout.ts",
+          "target": "function:b0437800f3e1e4e897d6b560fef46fb5",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "limit"
+          },
+          "line": 4,
+          "column": 18,
+          "provenance": null
+        },
+        {
+          "source": "file:src/discounts.ts",
+          "target": "function:b0437800f3e1e4e897d6b560fef46fb5",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "clamp"
+          },
+          "line": 1,
+          "column": 9,
+          "provenance": null
+        }
+      ],
+      "total": 4,
+      "limit": 20,
+      "truncated": false
+    }
+  ],
+  "callers": [
+    {
+      "name": "checkout",
+      "kind": "function",
+      "filePath": "src/checkout.ts",
+      "startLine": 10,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        13
+      ],
+      "recursive": false
+    },
+    {
+      "name": "apply",
+      "kind": "method",
+      "filePath": "src/discounts.ts",
+      "startLine": 10,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        11
+      ],
+      "recursive": false
+    },
+    {
+      "name": "checkout.ts",
+      "kind": "file",
+      "filePath": "src/checkout.ts",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        4
+      ],
+      "recursive": false
+    },
+    {
+      "name": "discounts.ts",
+      "kind": "file",
+      "filePath": "src/discounts.ts",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        1
+      ],
+      "recursive": false
+    }
+  ],
+  "total": 4,
+  "limit": 20,
+  "truncated": false
+}
+[exit 0, 0.2s]
+

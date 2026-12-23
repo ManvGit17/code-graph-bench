@@ -1,0 +1,344 @@
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd callers lineTotal -p D:\cgb-data\work\codegraph\java --json
+{
+  "symbol": "lineTotal",
+  "targets": [
+    {
+      "name": "lineTotal",
+      "kind": "method",
+      "filePath": "src/main/java/shop/Pricing.java",
+      "startLine": 6,
+      "id": "method:e5b11fd3fecd8c6a3d16197b3faeec41",
+      "qualifiedName": "shop::Pricing::lineTotal",
+      "language": "java"
+    }
+  ],
+  "ambiguous": false,
+  "aggregation": "definition",
+  "filteredOut": false,
+  "definitions": [
+    {
+      "definition": {
+        "name": "lineTotal",
+        "kind": "method",
+        "filePath": "src/main/java/shop/Pricing.java",
+        "startLine": 6,
+        "id": "method:e5b11fd3fecd8c6a3d16197b3faeec41",
+        "qualifiedName": "shop::Pricing::lineTotal",
+        "language": "java"
+      },
+      "roots": [
+        "method:e5b11fd3fecd8c6a3d16197b3faeec41"
+      ],
+      "callers": [
+        {
+          "id": "method:f86180ec8d832ca4d21b7b98e5b6ebbb",
+          "name": "subtotal",
+          "kind": "method",
+          "filePath": "src/main/java/shop/Pricing.java",
+          "startLine": 10,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            13
+          ],
+          "recursive": false
+        }
+      ],
+      "edges": [
+        {
+          "source": "method:f86180ec8d832ca4d21b7b98e5b6ebbb",
+          "target": "method:e5b11fd3fecd8c6a3d16197b3faeec41",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "exact-match",
+            "refName": "lineTotal"
+          },
+          "line": 13,
+          "column": 21,
+          "provenance": null
+        }
+      ],
+      "total": 1,
+      "limit": 20,
+      "truncated": false
+    }
+  ],
+  "callers": [
+    {
+      "name": "subtotal",
+      "kind": "method",
+      "filePath": "src/main/java/shop/Pricing.java",
+      "startLine": 10,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        13
+      ],
+      "recursive": false
+    }
+  ],
+  "total": 1,
+  "limit": 20,
+  "truncated": false
+}
+[exit 0, 0.3s]
+
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd callers subtotal -p D:\cgb-data\work\codegraph\java --json
+{
+  "symbol": "subtotal",
+  "targets": [
+    {
+      "name": "subtotal",
+      "kind": "method",
+      "filePath": "src/main/java/shop/Pricing.java",
+      "startLine": 10,
+      "id": "method:f86180ec8d832ca4d21b7b98e5b6ebbb",
+      "qualifiedName": "shop::Pricing::subtotal",
+      "language": "java"
+    }
+  ],
+  "ambiguous": false,
+  "aggregation": "definition",
+  "filteredOut": false,
+  "definitions": [
+    {
+      "definition": {
+        "name": "subtotal",
+        "kind": "method",
+        "filePath": "src/main/java/shop/Pricing.java",
+        "startLine": 10,
+        "id": "method:f86180ec8d832ca4d21b7b98e5b6ebbb",
+        "qualifiedName": "shop::Pricing::subtotal",
+        "language": "java"
+      },
+      "roots": [
+        "method:f86180ec8d832ca4d21b7b98e5b6ebbb"
+      ],
+      "callers": [
+        {
+          "id": "method:733a77248087d5ecd89e0873ada87693",
+          "name": "checkout",
+          "kind": "method",
+          "filePath": "src/main/java/shop/Checkout.java",
+          "startLine": 11,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            12
+          ],
+          "recursive": false
+        },
+        {
+          "id": "method:74831534980ee206f576d5463e512684",
+          "name": "testSubtotal",
+          "kind": "method",
+          "filePath": "src/test/java/shop/CheckoutTest.java",
+          "startLine": 14,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            16
+          ],
+          "recursive": false
+        }
+      ],
+      "edges": [
+        {
+          "source": "method:733a77248087d5ecd89e0873ada87693",
+          "target": "method:f86180ec8d832ca4d21b7b98e5b6ebbb",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.85,
+            "resolvedBy": "qualified-name",
+            "refName": "Pricing.subtotal"
+          },
+          "line": 12,
+          "column": 23,
+          "provenance": null
+        },
+        {
+          "source": "method:74831534980ee206f576d5463e512684",
+          "target": "method:f86180ec8d832ca4d21b7b98e5b6ebbb",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.85,
+            "resolvedBy": "qualified-name",
+            "refName": "Pricing.subtotal"
+          },
+          "line": 16,
+          "column": 26,
+          "provenance": null
+        }
+      ],
+      "total": 2,
+      "limit": 20,
+      "truncated": false
+    }
+  ],
+  "callers": [
+    {
+      "name": "checkout",
+      "kind": "method",
+      "filePath": "src/main/java/shop/Checkout.java",
+      "startLine": 11,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        12
+      ],
+      "recursive": false
+    },
+    {
+      "name": "testSubtotal",
+      "kind": "method",
+      "filePath": "src/test/java/shop/CheckoutTest.java",
+      "startLine": 14,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        16
+      ],
+      "recursive": false
+    }
+  ],
+  "total": 2,
+  "limit": 20,
+  "truncated": false
+}
+[exit 0, 0.3s]
+
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd callers clamp -p D:\cgb-data\work\codegraph\java --json
+{
+  "symbol": "clamp",
+  "targets": [
+    {
+      "name": "clamp",
+      "kind": "method",
+      "filePath": "src/main/java/shop/Util.java",
+      "startLine": 4,
+      "id": "method:c147c2bd78e7dbe1760b8c21b7212088",
+      "qualifiedName": "shop::Util::clamp",
+      "language": "java"
+    }
+  ],
+  "ambiguous": false,
+  "aggregation": "definition",
+  "filteredOut": false,
+  "definitions": [
+    {
+      "definition": {
+        "name": "clamp",
+        "kind": "method",
+        "filePath": "src/main/java/shop/Util.java",
+        "startLine": 4,
+        "id": "method:c147c2bd78e7dbe1760b8c21b7212088",
+        "qualifiedName": "shop::Util::clamp",
+        "language": "java"
+      },
+      "roots": [
+        "method:c147c2bd78e7dbe1760b8c21b7212088"
+      ],
+      "callers": [
+        {
+          "id": "method:3498cf4ddf5cba6841bb97f5ae71d393",
+          "name": "apply",
+          "kind": "method",
+          "filePath": "src/main/java/shop/HalfOff.java",
+          "startLine": 6,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            8
+          ],
+          "recursive": false
+        },
+        {
+          "id": "method:733a77248087d5ecd89e0873ada87693",
+          "name": "checkout",
+          "kind": "method",
+          "filePath": "src/main/java/shop/Checkout.java",
+          "startLine": 11,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            14
+          ],
+          "recursive": false
+        }
+      ],
+      "edges": [
+        {
+          "source": "method:3498cf4ddf5cba6841bb97f5ae71d393",
+          "target": "method:c147c2bd78e7dbe1760b8c21b7212088",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "clamp"
+          },
+          "line": 8,
+          "column": 15,
+          "provenance": null
+        },
+        {
+          "source": "method:733a77248087d5ecd89e0873ada87693",
+          "target": "method:c147c2bd78e7dbe1760b8c21b7212088",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.85,
+            "resolvedBy": "qualified-name",
+            "refName": "Util.clamp"
+          },
+          "line": 14,
+          "column": 29,
+          "provenance": null
+        }
+      ],
+      "total": 2,
+      "limit": 20,
+      "truncated": false
+    }
+  ],
+  "callers": [
+    {
+      "name": "apply",
+      "kind": "method",
+      "filePath": "src/main/java/shop/HalfOff.java",
+      "startLine": 6,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        8
+      ],
+      "recursive": false
+    },
+    {
+      "name": "checkout",
+      "kind": "method",
+      "filePath": "src/main/java/shop/Checkout.java",
+      "startLine": 11,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        14
+      ],
+      "recursive": false
+    }
+  ],
+  "total": 2,
+  "limit": 20,
+  "truncated": false
+}
+[exit 0, 0.2s]
+

@@ -1,0 +1,12 @@
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe index D:\cgb-data\work\prism\typescript --no-embed --store memory
+repo: typescript
+files: 0 (0 test files)
+classes: 0
+functions: 0 (0 methods, 0 tests)
+edges: DEFINES 0, IMPORTS 0, CALLS 0, TESTS 0, INHERITS 0, OVERRIDES 0
+calls by resolution: 
+calls at or above threshold 0.5: 0 of 0
+parse errors in 0 files; 0 files skipped for size; 0.05s
+store: memory; commit working-tree; run None
+[exit 0, 1.7s]
+

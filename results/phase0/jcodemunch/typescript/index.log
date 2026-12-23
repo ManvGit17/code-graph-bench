@@ -1,0 +1,69 @@
+$ D:\cgb-data\tools\jcodemunch\1.108.558\Scripts\jcodemunch-mcp.exe index D:\cgb-data\work\jcodemunch\typescript
+{
+  "success": true,
+  "embeddings_reclaimed": 0,
+  "repo": "local/typescript-dd0c46cd",
+  "folder_path": "D:\\cgb-data\\work\\jcodemunch\\typescript",
+  "indexed_at": "2026-12-18T18:24:43.823133",
+  "file_count": 9,
+  "symbol_count": 20,
+  "file_summary_count": 8,
+  "languages": {
+    "json": 2,
+    "typescript": 7
+  },
+  "files": [
+    "package.json",
+    "src/checkout.ts",
+    "src/discounts.ts",
+    "src/index.ts",
+    "src/pricing.ts",
+    "src/report.ts",
+    "src/util.ts",
+    "test/checkout.test.ts",
+    "tsconfig.json"
+  ],
+  "duration_seconds": 0.16,
+  "discovery_skip_counts": {
+    "skip_dir": 0,
+    "nested_worktree": 0,
+    "msbuild_output": 0,
+    "nuget_packages": 0,
+    "virtualenv": 0,
+    "generated_migrations": 0,
+    "gitignored_dir": 0,
+    "extra_ignore_dir": 0,
+    "skip_file": 0,
+    "symlink": 0,
+    "symlink_escape": 0,
+    "path_traversal": 0,
+    "gitignore": 0,
+    "extra_ignore": 0,
+    "secret": 0,
+    "wrong_extension": 0,
+    "too_large": 0,
+    "unreadable": 0,
+    "binary": 0,
+    "file_limit": 0,
+    "cache_dir": 0
+  },
+  "no_symbols_count": 1,
+  "no_symbols_files": [
+    "src/index.ts"
+  ],
+  "missing_extractors": [
+    "json"
+  ],
+  "parse_warnings": [
+    "Import graph incomplete for: json. Dead code and dependency analysis may be less accurate for these languages."
+  ],
+  "requested_incremental": true,
+  "performed_incremental": false
+}
+[exit 0, 2.4s]
+
+$ D:\cgb-data\tools\jcodemunch\1.108.558\Scripts\jcodemunch-mcp.exe list-repos
+python                           16 sym      8 files  not_tracked      watcher=idle  [python:8]
+typescript                       20 sym      9 files  not_tracked      watcher=idle  [json:2, typescript:7]
+[exit 0, 9.8s]
+

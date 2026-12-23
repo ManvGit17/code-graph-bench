@@ -1,0 +1,28 @@
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd init -y D:\cgb-data\work\codegraph\typescript
+┌  Initializing CodeGraph
+│
+◆  Initialized in D:\cgb-data\work\codegraph\typescript
+│
+Scanning files...
+Parsing code...
+Resolving refs...
+Linking dynamic dispatch...
+│
+◆  Indexed 7 files
+│
+●  34 nodes, 62 edges in 646ms
+│
+└  Done
+
+[exit 0, 1.1s]
+
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd daemon --help
+Usage: codegraph daemon|daemons [options]
+
+Manage running CodeGraph background daemons — pick one and press enter to stop
+it
+
+Options:
+  -h, --help  display help for command
+[exit 0, 0.2s]
+

@@ -1,0 +1,17 @@
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe graph callers line_total --path D:\cgb-data\work\prism\python
+shop.pricing.line_total  shop/pricing.py:1
+  0.95  same_file       shop.pricing.subtotal  shop/pricing.py:7
+[exit 0, 1.7s]
+
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe graph callers subtotal --path D:\cgb-data\work\prism\python
+shop.pricing.subtotal  shop/pricing.py:6
+  0.90  import          shop.checkout.checkout  shop/checkout.py:13
+  0.90  import          tests.test_checkout.CheckoutTest.test_subtotal  tests/test_checkout.py:13
+[exit 0, 1.6s]
+
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe graph callers clamp --path D:\cgb-data\work\prism\python
+shop.util.clamp  shop/util.py:4
+  0.90  import          shop.checkout.checkout  shop/checkout.py:15
+  0.90  import          shop.discounts.HalfOff.apply  shop/discounts.py:11
+[exit 0, 1.7s]
+

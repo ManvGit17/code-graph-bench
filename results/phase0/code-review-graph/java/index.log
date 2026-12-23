@@ -1,0 +1,13 @@
+$ D:\cgb-data\tools\code-review-graph\2.4.0.1\Scripts\code-review-graph.exe build --repo D:\cgb-data\work\code-review-graph\java
+Full build: 8 files, 26 nodes, 57 edges (postprocess=full)
+Next: code-review-graph detect-changes --brief, or ask your assistant "Review my changes".
+INFO: Created graph database (schema v15).
+INFO: Progress: 8/8 files parsed
+INFO: Spring resolver: no INJECTS edges with field_name found, skipping
+INFO: AOP resolver: no @Aspect classes found, skipping
+INFO: Temporal resolver: no Workflow/ActivityInterface nodes, skipping
+INFO: Resolved 1 evidence-backed bare CALLS targets
+INFO: FTS index rebuilt: 26 rows indexed
+INFO: Tip: pip install "code-review-graph[communities]" for finer communities (grouping by file for now).
+[exit 0, 1.4s]
+

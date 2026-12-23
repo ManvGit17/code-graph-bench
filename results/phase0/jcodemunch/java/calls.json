@@ -1,0 +1,35 @@
+[
+  {
+    "tool": "order",
+    "arguments": {
+      "action": "get_call_hierarchy",
+      "args": {
+        "repo": "java",
+        "symbol_id": "lineTotal",
+        "direction": "callers"
+      }
+    }
+  },
+  {
+    "tool": "order",
+    "arguments": {
+      "action": "get_call_hierarchy",
+      "args": {
+        "repo": "java",
+        "symbol_id": "subtotal",
+        "direction": "callers"
+      }
+    }
+  },
+  {
+    "tool": "order",
+    "arguments": {
+      "action": "get_call_hierarchy",
+      "args": {
+        "repo": "java",
+        "symbol_id": "clamp",
+        "direction": "callers"
+      }
+    }
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "tool": "get_neighbors",
+    "arguments": {
+      "label": "lineTotal"
+    }
+  },
+  {
+    "tool": "get_neighbors",
+    "arguments": {
+      "label": "subtotal"
+    }
+  },
+  {
+    "tool": "get_neighbors",
+    "arguments": {
+      "label": "clamp"
+    }
+  }
+]

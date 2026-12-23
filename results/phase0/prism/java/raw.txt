@@ -1,0 +1,17 @@
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe graph callers Pricing.lineTotal --path D:\cgb-data\work\prism\java
+shop.Pricing.lineTotal(Item)  src/main/java/shop/Pricing.java:6
+  0.90  self_method     shop.Pricing.subtotal(List)  src/main/java/shop/Pricing.java:13
+[exit 0, 1.7s]
+
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe graph callers Pricing.subtotal --path D:\cgb-data\work\prism\java
+shop.Pricing.subtotal(List)  src/main/java/shop/Pricing.java:10
+  0.85  same_package    shop.Checkout.checkout(List,Discount)  src/main/java/shop/Checkout.java:12
+  0.85  same_package    shop.CheckoutTest.testSubtotal()  src/test/java/shop/CheckoutTest.java:16
+[exit 0, 1.7s]
+
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe graph callers Util.clamp --path D:\cgb-data\work\prism\java
+shop.Util.clamp(double)  src/main/java/shop/Util.java:4
+  0.90  import          shop.HalfOff.apply(double)  src/main/java/shop/HalfOff.java:8
+  0.85  same_package    shop.Checkout.checkout(List,Discount)  src/main/java/shop/Checkout.java:14
+[exit 0, 1.7s]
+

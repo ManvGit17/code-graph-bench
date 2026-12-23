@@ -1,0 +1,10 @@
+{
+  "tool": "codegraph",
+  "version": "1.6.7",
+  "fixture_sha256": "aaaa603eeabe1c8c5859264a24a7799b4754cfa9dd35eb5daad5b469c4054ccf",
+  "languages": {
+    "python": "ran",
+    "typescript": "ran",
+    "java": "ran"
+  }
+}

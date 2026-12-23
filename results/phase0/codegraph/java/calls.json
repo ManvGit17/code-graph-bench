@@ -1,0 +1,9 @@
+[
+  {
+    "tool": "codegraph_explore",
+    "arguments": {
+      "query": "subtotal",
+      "projectPath": "$FIXTURE"
+    }
+  }
+]

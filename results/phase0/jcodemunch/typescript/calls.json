@@ -1,0 +1,35 @@
+[
+  {
+    "tool": "order",
+    "arguments": {
+      "action": "get_call_hierarchy",
+      "args": {
+        "repo": "typescript",
+        "symbol_id": "lineTotal",
+        "direction": "callers"
+      }
+    }
+  },
+  {
+    "tool": "order",
+    "arguments": {
+      "action": "get_call_hierarchy",
+      "args": {
+        "repo": "typescript",
+        "symbol_id": "subtotal",
+        "direction": "callers"
+      }
+    }
+  },
+  {
+    "tool": "order",
+    "arguments": {
+      "action": "get_call_hierarchy",
+      "args": {
+        "repo": "typescript",
+        "symbol_id": "clamp",
+        "direction": "callers"
+      }
+    }
+  }
+]

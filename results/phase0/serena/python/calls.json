@@ -1,0 +1,26 @@
+[
+  {
+    "tool": "initial_instructions"
+  },
+  {
+    "tool": "serena_repl",
+    "arguments": {
+      "code": "s.lsp.find_referencing_symbols('line_total', 'shop/pricing.py')",
+      "session": "$SESSION"
+    }
+  },
+  {
+    "tool": "serena_repl",
+    "arguments": {
+      "code": "s.lsp.find_referencing_symbols('subtotal', 'shop/pricing.py')",
+      "session": "$SESSION"
+    }
+  },
+  {
+    "tool": "serena_repl",
+    "arguments": {
+      "code": "s.lsp.find_referencing_symbols('clamp', 'shop/util.py')",
+      "session": "$SESSION"
+    }
+  }
+]

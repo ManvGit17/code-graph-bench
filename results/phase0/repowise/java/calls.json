@@ -1,0 +1,35 @@
+[
+  {
+    "tool": "get_context",
+    "arguments": {
+      "targets": [
+        "src/main/java/shop/Pricing.java::Pricing.lineTotal"
+      ],
+      "include": [
+        "callers"
+      ]
+    }
+  },
+  {
+    "tool": "get_context",
+    "arguments": {
+      "targets": [
+        "src/main/java/shop/Pricing.java::Pricing.subtotal"
+      ],
+      "include": [
+        "callers"
+      ]
+    }
+  },
+  {
+    "tool": "get_context",
+    "arguments": {
+      "targets": [
+        "src/main/java/shop/Util.java::Util.clamp"
+      ],
+      "include": [
+        "callers"
+      ]
+    }
+  }
+]

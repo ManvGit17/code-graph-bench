@@ -1,0 +1,11 @@
+$ D:\cgb-data\tools\serena\2.1.0\Scripts\serena.exe project create D:\cgb-data\work\serena\python --language python --index
+Generated project with language servers {python} at D:\cgb-data\work\serena\python\.serena\project.yml.
+Indexing project...
+Indexing symbols in Project[root='D:\\cgb-data\\work\\serena\\python', name=python] …
+Indexed files per language: python=8
+
+Indexing:   0%|          | 0/8 [00:00<?, ?it/s]
+Indexing:  12%|█▎        | 1/8 [00:00<00:00,  8.80it/s]
+Indexing: 100%|██████████| 8/8 [00:00<00:00, 59.37it/s]
+[exit 0, 4.3s]
+

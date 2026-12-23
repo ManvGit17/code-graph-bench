@@ -1,0 +1,544 @@
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd callers line_total -p D:\cgb-data\work\codegraph\python --json
+{
+  "symbol": "line_total",
+  "targets": [
+    {
+      "name": "line_total",
+      "kind": "function",
+      "filePath": "shop/pricing.py",
+      "startLine": 1,
+      "id": "function:d7f1d2a941d7a73253c3fec0ba30e38f",
+      "qualifiedName": "line_total",
+      "language": "python"
+    }
+  ],
+  "ambiguous": false,
+  "aggregation": "definition",
+  "filteredOut": false,
+  "definitions": [
+    {
+      "definition": {
+        "name": "line_total",
+        "kind": "function",
+        "filePath": "shop/pricing.py",
+        "startLine": 1,
+        "id": "function:d7f1d2a941d7a73253c3fec0ba30e38f",
+        "qualifiedName": "line_total",
+        "language": "python"
+      },
+      "roots": [
+        "function:d7f1d2a941d7a73253c3fec0ba30e38f"
+      ],
+      "callers": [
+        {
+          "id": "function:8e388e30345ac9b75caa5892c0d5896d",
+          "name": "subtotal",
+          "kind": "function",
+          "filePath": "shop/pricing.py",
+          "startLine": 6,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            7
+          ],
+          "recursive": false
+        }
+      ],
+      "edges": [
+        {
+          "source": "function:8e388e30345ac9b75caa5892c0d5896d",
+          "target": "function:d7f1d2a941d7a73253c3fec0ba30e38f",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "exact-match",
+            "refName": "line_total"
+          },
+          "line": 7,
+          "column": 15,
+          "provenance": null
+        }
+      ],
+      "total": 1,
+      "limit": 20,
+      "truncated": false
+    }
+  ],
+  "callers": [
+    {
+      "name": "subtotal",
+      "kind": "function",
+      "filePath": "shop/pricing.py",
+      "startLine": 6,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        7
+      ],
+      "recursive": false
+    }
+  ],
+  "total": 1,
+  "limit": 20,
+  "truncated": false
+}
+[exit 0, 0.3s]
+
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd callers subtotal -p D:\cgb-data\work\codegraph\python --json
+{
+  "symbol": "subtotal",
+  "targets": [
+    {
+      "name": "subtotal",
+      "kind": "function",
+      "filePath": "shop/pricing.py",
+      "startLine": 6,
+      "id": "function:8e388e30345ac9b75caa5892c0d5896d",
+      "qualifiedName": "subtotal",
+      "language": "python"
+    }
+  ],
+  "ambiguous": false,
+  "aggregation": "definition",
+  "filteredOut": false,
+  "definitions": [
+    {
+      "definition": {
+        "name": "subtotal",
+        "kind": "function",
+        "filePath": "shop/pricing.py",
+        "startLine": 6,
+        "id": "function:8e388e30345ac9b75caa5892c0d5896d",
+        "qualifiedName": "subtotal",
+        "language": "python"
+      },
+      "roots": [
+        "function:8e388e30345ac9b75caa5892c0d5896d"
+      ],
+      "callers": [
+        {
+          "id": "function:f316034ac26852a467a18820fef4d8ca",
+          "name": "checkout",
+          "kind": "function",
+          "filePath": "shop/checkout.py",
+          "startLine": 12,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            13
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:shop/__init__.py",
+          "name": "__init__.py",
+          "kind": "file",
+          "filePath": "shop/__init__.py",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            2
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:shop/checkout.py",
+          "name": "checkout.py",
+          "kind": "file",
+          "filePath": "shop/checkout.py",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            1
+          ],
+          "recursive": false
+        },
+        {
+          "id": "method:f4d36d8cf83dedda5305dbbfb790ea9c",
+          "name": "test_subtotal",
+          "kind": "method",
+          "filePath": "tests/test_checkout.py",
+          "startLine": 12,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            13
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:tests/test_checkout.py",
+          "name": "test_checkout.py",
+          "kind": "file",
+          "filePath": "tests/test_checkout.py",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            3
+          ],
+          "recursive": false
+        }
+      ],
+      "edges": [
+        {
+          "source": "function:f316034ac26852a467a18820fef4d8ca",
+          "target": "function:8e388e30345ac9b75caa5892c0d5896d",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "order_subtotal"
+          },
+          "line": 13,
+          "column": 12,
+          "provenance": null
+        },
+        {
+          "source": "method:f4d36d8cf83dedda5305dbbfb790ea9c",
+          "target": "function:8e388e30345ac9b75caa5892c0d5896d",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "order_subtotal"
+          },
+          "line": 13,
+          "column": 25,
+          "provenance": null
+        },
+        {
+          "source": "file:shop/__init__.py",
+          "target": "function:8e388e30345ac9b75caa5892c0d5896d",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "order_subtotal"
+          },
+          "line": 2,
+          "column": 33,
+          "provenance": null
+        },
+        {
+          "source": "file:shop/checkout.py",
+          "target": "function:8e388e30345ac9b75caa5892c0d5896d",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "order_subtotal"
+          },
+          "line": 1,
+          "column": 14,
+          "provenance": null
+        },
+        {
+          "source": "file:tests/test_checkout.py",
+          "target": "function:8e388e30345ac9b75caa5892c0d5896d",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "order_subtotal"
+          },
+          "line": 3,
+          "column": 17,
+          "provenance": null
+        }
+      ],
+      "total": 5,
+      "limit": 20,
+      "truncated": false
+    }
+  ],
+  "callers": [
+    {
+      "name": "checkout",
+      "kind": "function",
+      "filePath": "shop/checkout.py",
+      "startLine": 12,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        13
+      ],
+      "recursive": false
+    },
+    {
+      "name": "__init__.py",
+      "kind": "file",
+      "filePath": "shop/__init__.py",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        2
+      ],
+      "recursive": false
+    },
+    {
+      "name": "checkout.py",
+      "kind": "file",
+      "filePath": "shop/checkout.py",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        1
+      ],
+      "recursive": false
+    },
+    {
+      "name": "test_subtotal",
+      "kind": "method",
+      "filePath": "tests/test_checkout.py",
+      "startLine": 12,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        13
+      ],
+      "recursive": false
+    },
+    {
+      "name": "test_checkout.py",
+      "kind": "file",
+      "filePath": "tests/test_checkout.py",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        3
+      ],
+      "recursive": false
+    }
+  ],
+  "total": 5,
+  "limit": 20,
+  "truncated": false
+}
+[exit 0, 0.2s]
+
+$ D:\cgb-data\tools\codegraph\1.6.7\node_modules\.bin\codegraph.cmd callers clamp -p D:\cgb-data\work\codegraph\python --json
+{
+  "symbol": "clamp",
+  "targets": [
+    {
+      "name": "clamp",
+      "kind": "function",
+      "filePath": "shop/util.py",
+      "startLine": 4,
+      "id": "function:6db59741e2f9c5c564785f1df3576098",
+      "qualifiedName": "clamp",
+      "language": "python"
+    }
+  ],
+  "ambiguous": false,
+  "aggregation": "definition",
+  "filteredOut": false,
+  "definitions": [
+    {
+      "definition": {
+        "name": "clamp",
+        "kind": "function",
+        "filePath": "shop/util.py",
+        "startLine": 4,
+        "id": "function:6db59741e2f9c5c564785f1df3576098",
+        "qualifiedName": "clamp",
+        "language": "python"
+      },
+      "roots": [
+        "function:6db59741e2f9c5c564785f1df3576098"
+      ],
+      "callers": [
+        {
+          "id": "function:f316034ac26852a467a18820fef4d8ca",
+          "name": "checkout",
+          "kind": "function",
+          "filePath": "shop/checkout.py",
+          "startLine": 12,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            15
+          ],
+          "recursive": false
+        },
+        {
+          "id": "method:ea90a8f6905b85cd2b4d15809d000a18",
+          "name": "apply",
+          "kind": "method",
+          "filePath": "shop/discounts.py",
+          "startLine": 10,
+          "relationships": [
+            "calls"
+          ],
+          "lines": [
+            11
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:shop/checkout.py",
+          "name": "checkout.py",
+          "kind": "file",
+          "filePath": "shop/checkout.py",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            3
+          ],
+          "recursive": false
+        },
+        {
+          "id": "file:shop/discounts.py",
+          "name": "discounts.py",
+          "kind": "file",
+          "filePath": "shop/discounts.py",
+          "startLine": 1,
+          "relationships": [
+            "imports"
+          ],
+          "lines": [
+            1
+          ],
+          "recursive": false
+        }
+      ],
+      "edges": [
+        {
+          "source": "function:f316034ac26852a467a18820fef4d8ca",
+          "target": "function:6db59741e2f9c5c564785f1df3576098",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "limit"
+          },
+          "line": 15,
+          "column": 26,
+          "provenance": null
+        },
+        {
+          "source": "method:ea90a8f6905b85cd2b4d15809d000a18",
+          "target": "function:6db59741e2f9c5c564785f1df3576098",
+          "kind": "calls",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "clamp"
+          },
+          "line": 11,
+          "column": 15,
+          "provenance": null
+        },
+        {
+          "source": "file:shop/checkout.py",
+          "target": "function:6db59741e2f9c5c564785f1df3576098",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "limit"
+          },
+          "line": 3,
+          "column": 27,
+          "provenance": null
+        },
+        {
+          "source": "file:shop/discounts.py",
+          "target": "function:6db59741e2f9c5c564785f1df3576098",
+          "kind": "imports",
+          "metadata": {
+            "confidence": 0.9,
+            "resolvedBy": "import",
+            "refName": "clamp"
+          },
+          "line": 1,
+          "column": 18,
+          "provenance": null
+        }
+      ],
+      "total": 4,
+      "limit": 20,
+      "truncated": false
+    }
+  ],
+  "callers": [
+    {
+      "name": "checkout",
+      "kind": "function",
+      "filePath": "shop/checkout.py",
+      "startLine": 12,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        15
+      ],
+      "recursive": false
+    },
+    {
+      "name": "apply",
+      "kind": "method",
+      "filePath": "shop/discounts.py",
+      "startLine": 10,
+      "relationships": [
+        "calls"
+      ],
+      "lines": [
+        11
+      ],
+      "recursive": false
+    },
+    {
+      "name": "checkout.py",
+      "kind": "file",
+      "filePath": "shop/checkout.py",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        3
+      ],
+      "recursive": false
+    },
+    {
+      "name": "discounts.py",
+      "kind": "file",
+      "filePath": "shop/discounts.py",
+      "startLine": 1,
+      "relationships": [
+        "imports"
+      ],
+      "lines": [
+        1
+      ],
+      "recursive": false
+    }
+  ],
+  "total": 4,
+  "limit": 20,
+  "truncated": false
+}
+[exit 0, 0.2s]
+

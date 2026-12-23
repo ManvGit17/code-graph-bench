@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "context",
+    "arguments": {
+      "name": "lineTotal",
+      "repo": "java"
+    }
+  },
+  {
+    "tool": "context",
+    "arguments": {
+      "name": "subtotal",
+      "repo": "java"
+    }
+  },
+  {
+    "tool": "context",
+    "arguments": {
+      "name": "clamp",
+      "repo": "java"
+    }
+  }
+]

@@ -1,0 +1,12 @@
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe graph callers lineTotal --path D:\cgb-data\work\prism\typescript
+no symbol matches 'lineTotal' in repo 'typescript'
+[exit 1, 1.6s]
+
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe graph callers subtotal --path D:\cgb-data\work\prism\typescript
+no symbol matches 'subtotal' in repo 'typescript'
+[exit 1, 1.6s]
+
+$ D:\cgb-data\tools\prism\1.0.0\Scripts\prism.exe graph callers clamp --path D:\cgb-data\work\prism\typescript
+no symbol matches 'clamp' in repo 'typescript'
+[exit 1, 1.5s]
+

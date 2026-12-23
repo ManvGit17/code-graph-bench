@@ -1,0 +1,26 @@
+[
+  {
+    "tool": "query_graph_tool",
+    "arguments": {
+      "pattern": "callers_of",
+      "target": "line_total",
+      "repo_root": "$FIXTURE"
+    }
+  },
+  {
+    "tool": "query_graph_tool",
+    "arguments": {
+      "pattern": "callers_of",
+      "target": "subtotal",
+      "repo_root": "$FIXTURE"
+    }
+  },
+  {
+    "tool": "query_graph_tool",
+    "arguments": {
+      "pattern": "callers_of",
+      "target": "clamp",
+      "repo_root": "$FIXTURE"
+    }
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "tool": "context",
+    "arguments": {
+      "name": "line_total",
+      "repo": "python"
+    }
+  },
+  {
+    "tool": "context",
+    "arguments": {
+      "name": "subtotal",
+      "repo": "python"
+    }
+  },
+  {
+    "tool": "context",
+    "arguments": {
+      "name": "clamp",
+      "repo": "python"
+    }
+  }
+]

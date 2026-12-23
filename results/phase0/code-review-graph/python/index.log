@@ -1,0 +1,10 @@
+$ D:\cgb-data\tools\code-review-graph\2.4.0.1\Scripts\code-review-graph.exe build --repo D:\cgb-data\work\code-review-graph\python
+Full build: 8 files, 24 nodes, 52 edges (postprocess=full)
+Next: code-review-graph detect-changes --brief, or ask your assistant "Review my changes".
+INFO: Created graph database (schema v15).
+INFO: Progress: 8/8 files parsed
+INFO: Python import resolution: {'files_indexed': 8, 'imports_updated': 2, 'imports_resolved': 0, 'imports_ambiguous': 0}
+INFO: FTS index rebuilt: 24 rows indexed
+INFO: Tip: pip install "code-review-graph[communities]" for finer communities (grouping by file for now).
+[exit 0, 1.4s]
+

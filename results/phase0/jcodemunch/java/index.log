@@ -1,0 +1,68 @@
+$ D:\cgb-data\tools\jcodemunch\1.108.558\Scripts\jcodemunch-mcp.exe index D:\cgb-data\work\jcodemunch\java
+{
+  "success": true,
+  "embeddings_reclaimed": 0,
+  "repo": "local/java-c1603a15",
+  "folder_path": "D:\\cgb-data\\work\\jcodemunch\\java",
+  "indexed_at": "2026-12-18T18:24:58.691768",
+  "file_count": 9,
+  "symbol_count": 19,
+  "file_summary_count": 9,
+  "languages": {
+    "xml": 1,
+    "java": 8
+  },
+  "files": [
+    "pom.xml",
+    "src/main/java/shop/Checkout.java",
+    "src/main/java/shop/Discount.java",
+    "src/main/java/shop/HalfOff.java",
+    "src/main/java/shop/Item.java",
+    "src/main/java/shop/Pricing.java",
+    "src/main/java/shop/Report.java",
+    "src/main/java/shop/Util.java",
+    "src/test/java/shop/CheckoutTest.java"
+  ],
+  "duration_seconds": 0.17,
+  "discovery_skip_counts": {
+    "skip_dir": 0,
+    "nested_worktree": 0,
+    "msbuild_output": 0,
+    "nuget_packages": 0,
+    "virtualenv": 0,
+    "generated_migrations": 0,
+    "gitignored_dir": 0,
+    "extra_ignore_dir": 0,
+    "skip_file": 0,
+    "symlink": 0,
+    "symlink_escape": 0,
+    "path_traversal": 0,
+    "gitignore": 0,
+    "extra_ignore": 0,
+    "secret": 0,
+    "wrong_extension": 0,
+    "too_large": 0,
+    "unreadable": 0,
+    "binary": 0,
+    "file_limit": 0,
+    "cache_dir": 0
+  },
+  "no_symbols_count": 0,
+  "no_symbols_files": [],
+  "missing_extractors": [
+    "xml"
+  ],
+  "parse_warnings": [
+    "Import graph incomplete for: xml. Dead code and dependency analysis may be less accurate for these languages."
+  ],
+  "requested_incremental": true,
+  "performed_incremental": false
+}
+[exit 0, 2.4s]
+
+$ D:\cgb-data\tools\jcodemunch\1.108.558\Scripts\jcodemunch-mcp.exe list-repos
+java                             19 sym      9 files  not_tracked      watcher=idle  [java:8, xml:1]
+python                           16 sym      8 files  not_tracked      watcher=idle  [python:8]
+typescript                       20 sym      9 files  not_tracked      watcher=idle  [json:2, typescript:7]
+[exit 0, 9.8s]
+
