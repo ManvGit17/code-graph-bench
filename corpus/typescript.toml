@@ -1,0 +1,33 @@
+# TypeScript corpus for Code Graph Bench (Phase 3a). Pinned 2026-12-20.
+# `package_manager` installs the lockfile's versions with install scripts off.
+# `test` is for the runtime keys (Phase 3b); nothing runs it in 3a.
+
+[[repo]]
+name = "zustand"
+url = "https://github.com/pmndrs/zustand"
+commit = "e76346b36c1e29e4de747996748fda3b22cda6d9"
+commit_date = "2026-12-02"
+licence = "MIT"
+node = "24.11.0"
+package_manager = "pnpm"
+test = "vitest --run"
+
+[[repo]]
+name = "h3"
+url = "https://github.com/h3js/h3"
+commit = "238aa8ae9ec53ed0a70d37df9f0e525daaf62b1e"
+commit_date = "2026-12-18"
+licence = "MIT"
+node = "24.11.0"
+package_manager = "pnpm"
+test = "vitest --run"
+
+[[repo]]
+name = "hono"
+url = "https://github.com/honojs/hono"
+commit = "97c6fe1f12298c715eb7b2da65b4b6e0d81682bb"   # repowise-bench's pin (calibration cell)
+commit_date = "2026-06-23"
+licence = "MIT"
+node = "24.11.0"
+package_manager = "bun"   # the repo ships only bun.lock
+test = "vitest --run"
