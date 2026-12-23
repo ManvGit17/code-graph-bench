@@ -1,0 +1,412 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "src/click/_moved_open_url.py::open_url",
+      "old": "src/click/_termui_impl.py::open_url"
+    },
+    {
+      "new": "src/click/_moved__translate_ch_to_exc.py::_translate_ch_to_exc",
+      "old": "src/click/_termui_impl.py::_translate_ch_to_exc"
+    },
+    {
+      "new": "src/click/_moved__is_compat_stream_attr.py::_is_compat_stream_attr",
+      "old": "src/click/_compat.py::_is_compat_stream_attr"
+    },
+    {
+      "new": "src/click/_moved__resolve_context.py::_resolve_context",
+      "old": "src/click/shell_completion.py::_resolve_context"
+    },
+    {
+      "new": "src/click/_moved__format_deprecated_suffix.py::_format_deprecated_suffix",
+      "old": "src/click/core.py::_format_deprecated_suffix"
+    },
+    {
+      "new": "src/click/_moved__posixify.py::_posixify",
+      "old": "src/click/utils.py::_posixify"
+    },
+    {
+      "new": "src/click/_moved__outside_click_stacklevel.py::_outside_click_stacklevel",
+      "old": "src/click/core.py::_outside_click_stacklevel"
+    },
+    {
+      "new": "src/click/_moved__tempfilepager.py::_tempfilepager",
+      "old": "src/click/_termui_impl.py::_tempfilepager"
+    },
+    {
+      "new": "src/click/_moved_make_input_stream.py::make_input_stream",
+      "old": "src/click/testing.py::make_input_stream"
+    },
+    {
+      "new": "src/click/_moved__is_binary_reader.py::_is_binary_reader",
+      "old": "src/click/_compat.py::_is_binary_reader"
+    },
+    {
+      "new": "src/click/_moved__start_of_option.py::_start_of_option",
+      "old": "src/click/shell_completion.py::_start_of_option"
+    },
+    {
+      "new": "src/click/_moved_join_options.py::join_options",
+      "old": "src/click/formatting.py::join_options"
+    },
+    {
+      "new": "src/click/_moved__detect_program_name.py::_detect_program_name",
+      "old": "src/click/utils.py::_detect_program_name"
+    },
+    {
+      "new": "src/click/_moved__resolve_pager_command.py::_resolve_pager_command",
+      "old": "src/click/_termui_impl.py::_resolve_pager_command"
+    },
+    {
+      "new": "src/click/_moved__nullpager.py::_nullpager",
+      "old": "src/click/_termui_impl.py::_nullpager"
+    },
+    {
+      "new": "src/click/_moved__is_incomplete_argument.py::_is_incomplete_argument",
+      "old": "src/click/shell_completion.py::_is_incomplete_argument"
+    },
+    {
+      "new": "src/click/_moved__echo_aborted.py::_echo_aborted",
+      "old": "src/click/core.py::_echo_aborted"
+    },
+    {
+      "new": "src/click/_moved__is_binary_writer.py::_is_binary_writer",
+      "old": "src/click/_compat.py::_is_binary_writer"
+    },
+    {
+      "new": "src/click/_moved__format_deprecated_label.py::_format_deprecated_label",
+      "old": "src/click/core.py::_format_deprecated_label"
+    },
+    {
+      "new": "src/click/_moved__less_uses_raw_mode.py::_less_uses_raw_mode",
+      "old": "src/click/_termui_impl.py::_less_uses_raw_mode"
+    }
+  ],
+  "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+  "kept": true,
+  "mutation": "move",
+  "queries": [
+    {
+      "end": 75,
+      "kind": "function",
+      "line": 8,
+      "name": "open_url",
+      "path": "src/click/_moved_open_url.py",
+      "qualname": "open_url",
+      "query_id": "click-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 8,
+      "symbol": "src/click/_moved_open_url.py::open_url"
+    },
+    {
+      "end": 13,
+      "kind": "function",
+      "line": 5,
+      "name": "_translate_ch_to_exc",
+      "path": "src/click/_moved__translate_ch_to_exc.py",
+      "qualname": "_translate_ch_to_exc",
+      "query_id": "click-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 5,
+      "symbol": "src/click/_moved__translate_ch_to_exc.py::_translate_ch_to_exc"
+    },
+    {
+      "end": 11,
+      "kind": "function",
+      "line": 5,
+      "name": "_is_compat_stream_attr",
+      "path": "src/click/_moved__is_compat_stream_attr.py",
+      "qualname": "_is_compat_stream_attr",
+      "query_id": "click-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 5,
+      "symbol": "src/click/_moved__is_compat_stream_attr.py::_is_compat_stream_attr"
+    },
+    {
+      "end": 71,
+      "kind": "function",
+      "line": 9,
+      "name": "_resolve_context",
+      "path": "src/click/_moved__resolve_context.py",
+      "qualname": "_resolve_context",
+      "query_id": "click-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 9,
+      "symbol": "src/click/_moved__resolve_context.py::_resolve_context"
+    },
+    {
+      "end": 10,
+      "kind": "function",
+      "line": 4,
+      "name": "_format_deprecated_suffix",
+      "path": "src/click/_moved__format_deprecated_suffix.py",
+      "qualname": "_format_deprecated_suffix",
+      "query_id": "click-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 4,
+      "symbol": "src/click/_moved__format_deprecated_suffix.py::_format_deprecated_suffix"
+    },
+    {
+      "end": 5,
+      "kind": "function",
+      "line": 4,
+      "name": "_posixify",
+      "path": "src/click/_moved__posixify.py",
+      "qualname": "_posixify",
+      "query_id": "click-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 4,
+      "symbol": "src/click/_moved__posixify.py::_posixify"
+    },
+    {
+      "end": 28,
+      "kind": "function",
+      "line": 7,
+      "name": "_outside_click_stacklevel",
+      "path": "src/click/_moved__outside_click_stacklevel.py",
+      "qualname": "_outside_click_stacklevel",
+      "query_id": "click-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 7,
+      "symbol": "src/click/_moved__outside_click_stacklevel.py::_outside_click_stacklevel"
+    },
+    {
+      "end": 42,
+      "kind": "function",
+      "line": 11,
+      "name": "_tempfilepager",
+      "path": "src/click/_moved__tempfilepager.py",
+      "qualname": "_tempfilepager",
+      "query_id": "click-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 10,
+      "symbol": "src/click/_moved__tempfilepager.py::_tempfilepager"
+    },
+    {
+      "end": 24,
+      "kind": "function",
+      "line": 7,
+      "name": "make_input_stream",
+      "path": "src/click/_moved_make_input_stream.py",
+      "qualname": "make_input_stream",
+      "query_id": "click-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 7,
+      "symbol": "src/click/_moved_make_input_stream.py::make_input_stream"
+    },
+    {
+      "end": 9,
+      "kind": "function",
+      "line": 5,
+      "name": "_is_binary_reader",
+      "path": "src/click/_moved__is_binary_reader.py",
+      "qualname": "_is_binary_reader",
+      "query_id": "click-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 5,
+      "symbol": "src/click/_moved__is_binary_reader.py::_is_binary_reader"
+    },
+    {
+      "end": 11,
+      "kind": "function",
+      "line": 5,
+      "name": "_start_of_option",
+      "path": "src/click/_moved__start_of_option.py",
+      "qualname": "_start_of_option",
+      "query_id": "click-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 5,
+      "symbol": "src/click/_moved__start_of_option.py::_start_of_option"
+    },
+    {
+      "end": 24,
+      "kind": "function",
+      "line": 6,
+      "name": "join_options",
+      "path": "src/click/_moved_join_options.py",
+      "qualname": "join_options",
+      "query_id": "click-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 6,
+      "symbol": "src/click/_moved_join_options.py::join_options"
+    },
+    {
+      "end": 60,
+      "kind": "function",
+      "line": 8,
+      "name": "_detect_program_name",
+      "path": "src/click/_moved__detect_program_name.py",
+      "qualname": "_detect_program_name",
+      "query_id": "click-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 8,
+      "symbol": "src/click/_moved__detect_program_name.py::_detect_program_name"
+    },
+    {
+      "end": 28,
+      "kind": "function",
+      "line": 5,
+      "name": "_resolve_pager_command",
+      "path": "src/click/_moved__resolve_pager_command.py",
+      "qualname": "_resolve_pager_command",
+      "query_id": "click-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 5,
+      "symbol": "src/click/_moved__resolve_pager_command.py::_resolve_pager_command"
+    },
+    {
+      "end": 16,
+      "kind": "function",
+      "line": 7,
+      "name": "_nullpager",
+      "path": "src/click/_moved__nullpager.py",
+      "qualname": "_nullpager",
+      "query_id": "click-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 6,
+      "symbol": "src/click/_moved__nullpager.py::_nullpager"
+    },
+    {
+      "end": 28,
+      "kind": "function",
+      "line": 8,
+      "name": "_is_incomplete_argument",
+      "path": "src/click/_moved__is_incomplete_argument.py",
+      "qualname": "_is_incomplete_argument",
+      "query_id": "click-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 8,
+      "symbol": "src/click/_moved__is_incomplete_argument.py::_is_incomplete_argument"
+    },
+    {
+      "end": 9,
+      "kind": "function",
+      "line": 7,
+      "name": "_echo_aborted",
+      "path": "src/click/_moved__echo_aborted.py",
+      "qualname": "_echo_aborted",
+      "query_id": "click-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 7,
+      "symbol": "src/click/_moved__echo_aborted.py::_echo_aborted"
+    },
+    {
+      "end": 15,
+      "kind": "function",
+      "line": 5,
+      "name": "_is_binary_writer",
+      "path": "src/click/_moved__is_binary_writer.py",
+      "qualname": "_is_binary_writer",
+      "query_id": "click-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 5,
+      "symbol": "src/click/_moved__is_binary_writer.py::_is_binary_writer"
+    },
+    {
+      "end": 10,
+      "kind": "function",
+      "line": 5,
+      "name": "_format_deprecated_label",
+      "path": "src/click/_moved__format_deprecated_label.py",
+      "qualname": "_format_deprecated_label",
+      "query_id": "click-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 5,
+      "symbol": "src/click/_moved__format_deprecated_label.py::_format_deprecated_label"
+    },
+    {
+      "end": 30,
+      "kind": "function",
+      "line": 5,
+      "name": "_less_uses_raw_mode",
+      "path": "src/click/_moved__less_uses_raw_mode.py",
+      "qualname": "_less_uses_raw_mode",
+      "query_id": "click-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 5,
+      "symbol": "src/click/_moved__less_uses_raw_mode.py::_less_uses_raw_mode"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 3,
+    "defined more than once": 4,
+    "its class has a base outside the repository": 4,
+    "its name is defined": 23,
+    "nested in, or around, a chosen function": 1,
+    "not a module-level function": 15,
+    "test, docs or example code": 2,
+    "uses other names of its module": 20
+  },
+  "repo": "click",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 2597,
+    "skipped": 110
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 2597,
+    "skipped": 110
+  }
+}

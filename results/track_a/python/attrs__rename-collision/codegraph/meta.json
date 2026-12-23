@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "attrs__rename-collision",
+    "--tool",
+    "codegraph"
+  ],
+  "finished": "2026-12-20T03:58:30+00:00",
+  "index": {
+    "output": "\u250c  Initializing CodeGraph\n\u2502\n\u25c6  Initialized in D:\\cgb-data\\work\\track_a\\codegraph\\attrs__rename-collision\\attrs__rename-collision\n\u2502\nScanning files...\nParsing code...\nResolving refs...\nLinking dynamic dispatch...\n\u2502\n\u25c6  Indexed 76 files\n\u2502\n\u25cf  2,300 nodes, 5,761 edges in 2.1s\n\u2502\n\u2514  Done\n\n"
+  },
+  "index_seconds": 3.1,
+  "peak_memory_mb": 466,
+  "queries_sha256": "f086798ae0653f85cc076cc454b7158e24f653c1a9d806f62594411e29d4e1e5",
+  "raw_published": true,
+  "raw_sha256": "f5937381596cfb2bcb348654ef50e87aabce031e86e4937a26b789d0ba37953a",
+  "repo": "attrs__rename-collision",
+  "started": "2026-12-20T03:58:25+00:00",
+  "tool": "codegraph",
+  "wall_seconds": 5.3
+}

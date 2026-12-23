@@ -1,0 +1,334 @@
+{
+ "queries_sha256": "3c7777aec0dbff4bf9c02edd5b3f9d636665d55d5db9f10d092aef1293c44d15",
+ "files": {
+  "b1-reports.tar.gz": "360c8d295a7dcc33996a676e95f844fd7604c1fd9767f7a7deb6ce0264b0a63f",
+  "report-cbm.json": "e18bc21218687965caf8148dd6764a23335941ca2f7c9cf95b2aa0dba3b15f48",
+  "report-graphify.json": "ecdbda2ccb6de3ae0017af5bce996e48f498ed96226790377030c96da0d712f1",
+  "SHA256SUMS": "63c346e2e0a0536b07df008c8bb8a0026969d9a5bce91865c1fa712fd9cc9948",
+  "truth.tar.gz": "c3b0edb90c619dab8150f69c065dee858912cd8df05f9de991d51921e7019cc5"
+ },
+ "their_calls": 258,
+ "our_calls": 282,
+ "both": 255,
+ "only_theirs": [
+  [
+   "src/requests/adapters.py",
+   "src/requests/exceptions.py::InvalidSchema"
+  ],
+  [
+   "src/requests/auth.py",
+   "src/requests/auth.py::HTTPBasicAuth.__init__"
+  ],
+  [
+   "src/requests/auth.py",
+   "src/requests/auth.py::HTTPDigestAuth.__init__"
+  ]
+ ],
+ "only_ours": [
+  [
+   "src/requests/adapters.py::HTTPAdapter.proxy_manager_for",
+   "src/requests/adapters.py::SOCKSProxyManager",
+   "call"
+  ],
+  [
+   "src/requests/adapters.py::HTTPAdapter.request_url",
+   "src/requests/models.py::RequestEncodingMixin.path_url",
+   "property"
+  ],
+  [
+   "src/requests/adapters.py::SOCKSProxyManager",
+   "src/requests/exceptions.py::InvalidSchema",
+   "ctor"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.KD",
+   "src/requests/auth.py::HTTPDigestAuth.md5_utf8",
+   "call"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.KD",
+   "src/requests/auth.py::HTTPDigestAuth.sha256_utf8",
+   "call"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.KD",
+   "src/requests/auth.py::HTTPDigestAuth.sha512_utf8",
+   "call"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.KD",
+   "src/requests/auth.py::HTTPDigestAuth.sha_utf8",
+   "call"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.build_digest_header",
+   "src/requests/auth.py::HTTPDigestAuth.md5_utf8",
+   "call"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.build_digest_header",
+   "src/requests/auth.py::HTTPDigestAuth.sha256_utf8",
+   "call"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.build_digest_header",
+   "src/requests/auth.py::HTTPDigestAuth.sha512_utf8",
+   "call"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.build_digest_header",
+   "src/requests/auth.py::HTTPDigestAuth.sha_utf8",
+   "call"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.handle_401",
+   "src/requests/models.py::Response.content",
+   "property"
+  ],
+  [
+   "src/requests/auth.py::HTTPDigestAuth.handle_redirect",
+   "src/requests/models.py::Response.is_redirect",
+   "property"
+  ],
+  [
+   "src/requests/models.py::Response.__bool__",
+   "src/requests/models.py::Response.ok",
+   "property"
+  ],
+  [
+   "src/requests/models.py::Response.__getstate__",
+   "src/requests/models.py::Response.content",
+   "property"
+  ],
+  [
+   "src/requests/models.py::Response.__nonzero__",
+   "src/requests/models.py::Response.ok",
+   "property"
+  ],
+  [
+   "src/requests/models.py::Response.apparent_encoding",
+   "src/requests/models.py::Response.content",
+   "property"
+  ],
+  [
+   "src/requests/models.py::Response.json",
+   "src/requests/models.py::Response.content",
+   "property"
+  ],
+  [
+   "src/requests/models.py::Response.json",
+   "src/requests/models.py::Response.text",
+   "property"
+  ],
+  [
+   "src/requests/models.py::Response.text",
+   "src/requests/models.py::Response.apparent_encoding",
+   "property"
+  ],
+  [
+   "src/requests/models.py::Response.text",
+   "src/requests/models.py::Response.content",
+   "property"
+  ],
+  [
+   "src/requests/sessions.py::Session.send",
+   "src/requests/models.py::Response.content",
+   "property"
+  ],
+  [
+   "src/requests/sessions.py::SessionRedirectMixin.get_redirect_target",
+   "src/requests/models.py::Response.is_redirect",
+   "property"
+  ],
+  [
+   "src/requests/sessions.py::SessionRedirectMixin.resolve_redirects",
+   "src/requests/models.py::Response.content",
+   "property"
+  ],
+  [
+   "src/requests/utils.py::get_unicode_from_response",
+   "src/requests/models.py::Response.content",
+   "property"
+  ],
+  [
+   "src/requests/utils.py::proxy_bypass",
+   "src/requests/utils.py::proxy_bypass_registry",
+   "call"
+  ],
+  [
+   "src/requests/utils.py::should_bypass_proxies",
+   "src/requests/utils.py::proxy_bypass",
+   "call"
+  ]
+ ],
+ "tools": {
+  "graphify": {
+   "their_version": "0.9.92",
+   "published": {
+    "f1": 0.8893442622950819,
+    "fn": 41,
+    "fp": 13,
+    "precision": 0.9434782608695652,
+    "recall": 0.8410852713178295,
+    "tp": 217
+   },
+   "recomputed": {
+    "tp": 217,
+    "fp": 13,
+    "fn": 41,
+    "precision": 0.9434782608695652,
+    "recall": 0.8410852713178295
+   },
+   "reproduced": true,
+   "asked_their_export": {
+    "tp": 275,
+    "fp": 15,
+    "fn": 50,
+    "precision": 0.9482758620689655,
+    "recall": 0.8461538461538461
+   },
+   "asked_our_answers": {
+    "tp": 290,
+    "fp": 25,
+    "fn": 35,
+    "precision": 0.9206349206349206,
+    "recall": 0.8923076923076924
+   }
+  },
+  "codebase-memory-mcp": {
+   "their_version": "0.12.0",
+   "published": {
+    "f1": 0.9052224371373307,
+    "fn": 24,
+    "fp": 25,
+    "precision": 0.9034749034749034,
+    "recall": 0.9069767441860465,
+    "tp": 234
+   },
+   "recomputed": {
+    "tp": 234,
+    "fp": 25,
+    "fn": 24,
+    "precision": 0.9034749034749034,
+    "recall": 0.9069767441860465
+   },
+   "reproduced": true,
+   "asked_their_export": {
+    "tp": 294,
+    "fp": 18,
+    "fn": 31,
+    "precision": 0.9423076923076923,
+    "recall": 0.9046153846153846
+   },
+   "asked_our_answers": {
+    "tp": 294,
+    "fp": 31,
+    "fn": 31,
+    "precision": 0.9046153846153846,
+    "recall": 0.9046153846153846
+   }
+  }
+ },
+ "sample": [
+  [
+   "only ours",
+   "src/requests/models.py::Response.text",
+   "src/requests/models.py::Response.apparent_encoding"
+  ],
+  [
+   "only ours",
+   "src/requests/adapters.py::SOCKSProxyManager",
+   "src/requests/exceptions.py::InvalidSchema"
+  ],
+  [
+   "only ours",
+   "src/requests/models.py::Response.json",
+   "src/requests/models.py::Response.content"
+  ],
+  [
+   "only ours",
+   "src/requests/auth.py::HTTPDigestAuth.KD",
+   "src/requests/auth.py::HTTPDigestAuth.md5_utf8"
+  ],
+  [
+   "only ours",
+   "src/requests/auth.py::HTTPDigestAuth.build_digest_header",
+   "src/requests/auth.py::HTTPDigestAuth.sha512_utf8"
+  ],
+  [
+   "only ours",
+   "src/requests/auth.py::HTTPDigestAuth.handle_redirect",
+   "src/requests/models.py::Response.is_redirect"
+  ],
+  [
+   "only theirs",
+   "src/requests/adapters.py",
+   "src/requests/exceptions.py::InvalidSchema"
+  ],
+  [
+   "only ours",
+   "src/requests/utils.py::proxy_bypass",
+   "src/requests/utils.py::proxy_bypass_registry"
+  ],
+  [
+   "only ours",
+   "src/requests/auth.py::HTTPDigestAuth.build_digest_header",
+   "src/requests/auth.py::HTTPDigestAuth.md5_utf8"
+  ],
+  [
+   "only ours",
+   "src/requests/models.py::Response.json",
+   "src/requests/models.py::Response.text"
+  ],
+  [
+   "only ours",
+   "src/requests/auth.py::HTTPDigestAuth.handle_401",
+   "src/requests/models.py::Response.content"
+  ],
+  [
+   "only ours",
+   "src/requests/adapters.py::HTTPAdapter.proxy_manager_for",
+   "src/requests/adapters.py::SOCKSProxyManager"
+  ],
+  [
+   "only ours",
+   "src/requests/auth.py::HTTPDigestAuth.KD",
+   "src/requests/auth.py::HTTPDigestAuth.sha512_utf8"
+  ],
+  [
+   "only ours",
+   "src/requests/models.py::Response.text",
+   "src/requests/models.py::Response.content"
+  ],
+  [
+   "only ours",
+   "src/requests/sessions.py::SessionRedirectMixin.get_redirect_target",
+   "src/requests/models.py::Response.is_redirect"
+  ],
+  [
+   "only ours",
+   "src/requests/utils.py::should_bypass_proxies",
+   "src/requests/utils.py::proxy_bypass"
+  ],
+  [
+   "only theirs",
+   "src/requests/auth.py",
+   "src/requests/auth.py::HTTPBasicAuth.__init__"
+  ],
+  [
+   "only theirs",
+   "src/requests/auth.py",
+   "src/requests/auth.py::HTTPDigestAuth.__init__"
+  ],
+  [
+   "only ours",
+   "src/requests/sessions.py::Session.send",
+   "src/requests/models.py::Response.content"
+  ],
+  [
+   "only ours",
+   "src/requests/auth.py::HTTPDigestAuth.build_digest_header",
+   "src/requests/auth.py::HTTPDigestAuth.sha256_utf8"
+  ]
+ ]
+}

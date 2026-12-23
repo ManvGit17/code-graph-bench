@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "attrs__rename-collision",
+    "--tool",
+    "gitnexus"
+  ],
+  "finished": "2026-12-20T03:59:29+00:00",
+  "index": {
+    "output": "\u001b[2K\n  Skipped 1 large files (>512KB, likely generated/vendored)\n\u001b[2K\n  - docs/_static/social card.afdesign\n\u001b[2K\n  Set GITNEXUS_MAX_FILE_SIZE=<KB> to include files above the default cap.\n\u001b[2K\nFTS extension unavailable; skipping search-index creation. Full-text/BM25 search will be disabled until the LadybugDB FTS extension is installed once with network access (GITNEXUS_LBUG_EXTENSION_INSTALL=auto) or pre-installed for offline use. Run `gitnexus doctor` for details.\n\n  Repository indexed successfully (9.9s)\n\n  2,283 nodes | 4,261 edges | 397 clusters | 59 flows\n  D:\\cgb-data\\work\\track_a\\gitnexus\\attrs__rename-collision\\attrs__rename-collision\n\n  Warning: full-text/BM25 search is disabled \u2014 the LadybugDB FTS extension was unavailable.\n  Install it once with network access (GITNEXUS_LBUG_EXTENSION_INSTALL=auto), then run\n  `gitnexus analyze --repair-fts` to build the search indexes. Run `gitnexus doctor` for details.\n\n\n  GitNexus Analyzer (1.6.12)\n\n  GitNexus Analyzer (1.6.12)\n(node:27008) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n{\"level\":40,\"time\":1797739165421,\"name\":\"gitnexus\",\"msg\":\"GitNexus: FTS extension unavailable; continuing without FTS features. extension install for fts failed with exit code 1: Error: IO exception: HTTP Returns: 404, Failed to download extension: \\\"fts\\\" from https://extension.ladybugdb.com/v0.18.1/win_amd64/fts/libfts.lbug_extension.; LOAD fts had failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts.\"}\n"
+  },
+  "index_seconds": 40.2,
+  "peak_memory_mb": 1443,
+  "queries_sha256": "f086798ae0653f85cc076cc454b7158e24f653c1a9d806f62594411e29d4e1e5",
+  "raw_published": true,
+  "raw_sha256": "39b7fd80d2819321be61d289c89444a4ff5f0dad8039d348aba180e4631fa627",
+  "repo": "attrs__rename-collision",
+  "started": "2026-12-20T03:58:46+00:00",
+  "tool": "gitnexus",
+  "wall_seconds": 43.3
+}

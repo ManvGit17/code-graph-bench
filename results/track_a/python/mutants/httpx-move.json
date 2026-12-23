@@ -1,0 +1,410 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "httpx/_transports/_moved__load_httpcore_exceptions.py::_load_httpcore_exceptions",
+      "old": "httpx/_transports/default.py::_load_httpcore_exceptions"
+    },
+    {
+      "new": "httpx/_transports/_moved_is_running_trio.py::is_running_trio",
+      "old": "httpx/_transports/asgi.py::is_running_trio"
+    },
+    {
+      "new": "httpx/_moved__parse_header_links.py::_parse_header_links",
+      "old": "httpx/_models.py::_parse_header_links"
+    },
+    {
+      "new": "httpx/_moved_unquote.py::unquote",
+      "old": "httpx/_utils.py::unquote"
+    },
+    {
+      "new": "httpx/_moved_format_request_headers.py::format_request_headers",
+      "old": "httpx/_main.py::format_request_headers"
+    },
+    {
+      "new": "httpx/_moved_print_help.py::print_help",
+      "old": "httpx/_main.py::print_help"
+    },
+    {
+      "new": "httpx/_moved_get_lexer_for_response.py::get_lexer_for_response",
+      "old": "httpx/_main.py::get_lexer_for_response"
+    },
+    {
+      "new": "httpx/_moved__parse_content_type_charset.py::_parse_content_type_charset",
+      "old": "httpx/_models.py::_parse_content_type_charset"
+    },
+    {
+      "new": "httpx/_moved__normalize_header_value.py::_normalize_header_value",
+      "old": "httpx/_models.py::_normalize_header_value"
+    },
+    {
+      "new": "httpx/_moved__port_or_default.py::_port_or_default",
+      "old": "httpx/_client.py::_port_or_default"
+    },
+    {
+      "new": "httpx/_moved__guess_content_type.py::_guess_content_type",
+      "old": "httpx/_multipart.py::_guess_content_type"
+    },
+    {
+      "new": "httpx/_moved_is_ipv6_hostname.py::is_ipv6_hostname",
+      "old": "httpx/_utils.py::is_ipv6_hostname"
+    },
+    {
+      "new": "httpx/_moved_validate_path.py::validate_path",
+      "old": "httpx/_urlparse.py::validate_path"
+    },
+    {
+      "new": "httpx/_moved_to_bytes_or_str.py::to_bytes_or_str",
+      "old": "httpx/_utils.py::to_bytes_or_str"
+    },
+    {
+      "new": "httpx/_moved_create_ssl_context.py::create_ssl_context",
+      "old": "httpx/_config.py::create_ssl_context"
+    },
+    {
+      "new": "httpx/_moved_to_bytes.py::to_bytes",
+      "old": "httpx/_utils.py::to_bytes"
+    },
+    {
+      "new": "httpx/_moved_format_response_headers.py::format_response_headers",
+      "old": "httpx/_main.py::format_response_headers"
+    },
+    {
+      "new": "httpx/_moved_get_multipart_boundary_from_content_type.py::get_multipart_boundary_from_content_type",
+      "old": "httpx/_multipart.py::get_multipart_boundary_from_content_type"
+    },
+    {
+      "new": "httpx/_moved_PERCENT.py::PERCENT",
+      "old": "httpx/_urlparse.py::PERCENT"
+    },
+    {
+      "new": "httpx/_moved_to_str.py::to_str",
+      "old": "httpx/_utils.py::to_str"
+    }
+  ],
+  "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "kept": true,
+  "mutation": "move",
+  "queries": [
+    {
+      "end": 43,
+      "kind": "function",
+      "line": 25,
+      "name": "_load_httpcore_exceptions",
+      "path": "httpx/_transports/_moved__load_httpcore_exceptions.py",
+      "qualname": "_load_httpcore_exceptions",
+      "query_id": "httpx-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 25,
+      "symbol": "httpx/_transports/_moved__load_httpcore_exceptions.py::_load_httpcore_exceptions"
+    },
+    {
+      "end": 16,
+      "kind": "function",
+      "line": 4,
+      "name": "is_running_trio",
+      "path": "httpx/_transports/_moved_is_running_trio.py",
+      "qualname": "is_running_trio",
+      "query_id": "httpx-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 4,
+      "symbol": "httpx/_transports/_moved_is_running_trio.py::is_running_trio"
+    },
+    {
+      "end": 39,
+      "kind": "function",
+      "line": 5,
+      "name": "_parse_header_links",
+      "path": "httpx/_moved__parse_header_links.py",
+      "qualname": "_parse_header_links",
+      "query_id": "httpx-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 5,
+      "symbol": "httpx/_moved__parse_header_links.py::_parse_header_links"
+    },
+    {
+      "end": 5,
+      "kind": "function",
+      "line": 4,
+      "name": "unquote",
+      "path": "httpx/_moved_unquote.py",
+      "qualname": "unquote",
+      "query_id": "httpx-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 4,
+      "symbol": "httpx/_moved_unquote.py::unquote"
+    },
+    {
+      "end": 17,
+      "kind": "function",
+      "line": 7,
+      "name": "format_request_headers",
+      "path": "httpx/_moved_format_request_headers.py",
+      "qualname": "format_request_headers",
+      "query_id": "httpx-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 7,
+      "symbol": "httpx/_moved_format_request_headers.py::format_request_headers"
+    },
+    {
+      "end": 83,
+      "kind": "function",
+      "line": 9,
+      "name": "print_help",
+      "path": "httpx/_moved_print_help.py",
+      "qualname": "print_help",
+      "query_id": "httpx-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 9,
+      "symbol": "httpx/_moved_print_help.py::print_help"
+    },
+    {
+      "end": 18,
+      "kind": "function",
+      "line": 8,
+      "name": "get_lexer_for_response",
+      "path": "httpx/_moved_get_lexer_for_response.py",
+      "qualname": "get_lexer_for_response",
+      "query_id": "httpx-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 8,
+      "symbol": "httpx/_moved_get_lexer_for_response.py::get_lexer_for_response"
+    },
+    {
+      "end": 10,
+      "kind": "function",
+      "line": 5,
+      "name": "_parse_content_type_charset",
+      "path": "httpx/_moved__parse_content_type_charset.py",
+      "qualname": "_parse_content_type_charset",
+      "query_id": "httpx-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 5,
+      "symbol": "httpx/_moved__parse_content_type_charset.py::_parse_content_type_charset"
+    },
+    {
+      "end": 12,
+      "kind": "function",
+      "line": 4,
+      "name": "_normalize_header_value",
+      "path": "httpx/_moved__normalize_header_value.py",
+      "qualname": "_normalize_header_value",
+      "query_id": "httpx-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 4,
+      "symbol": "httpx/_moved__normalize_header_value.py::_normalize_header_value"
+    },
+    {
+      "end": 8,
+      "kind": "function",
+      "line": 5,
+      "name": "_port_or_default",
+      "path": "httpx/_moved__port_or_default.py",
+      "qualname": "_port_or_default",
+      "query_id": "httpx-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 5,
+      "symbol": "httpx/_moved__port_or_default.py::_port_or_default"
+    },
+    {
+      "end": 13,
+      "kind": "function",
+      "line": 5,
+      "name": "_guess_content_type",
+      "path": "httpx/_moved__guess_content_type.py",
+      "qualname": "_guess_content_type",
+      "query_id": "httpx-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 5,
+      "symbol": "httpx/_moved__guess_content_type.py::_guess_content_type"
+    },
+    {
+      "end": 10,
+      "kind": "function",
+      "line": 5,
+      "name": "is_ipv6_hostname",
+      "path": "httpx/_moved_is_ipv6_hostname.py",
+      "qualname": "is_ipv6_hostname",
+      "query_id": "httpx-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 5,
+      "symbol": "httpx/_moved_is_ipv6_hostname.py::is_ipv6_hostname"
+    },
+    {
+      "end": 27,
+      "kind": "function",
+      "line": 5,
+      "name": "validate_path",
+      "path": "httpx/_moved_validate_path.py",
+      "qualname": "validate_path",
+      "query_id": "httpx-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 5,
+      "symbol": "httpx/_moved_validate_path.py::validate_path"
+    },
+    {
+      "end": 6,
+      "kind": "function",
+      "line": 5,
+      "name": "to_bytes_or_str",
+      "path": "httpx/_moved_to_bytes_or_str.py",
+      "qualname": "to_bytes_or_str",
+      "query_id": "httpx-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 5,
+      "symbol": "httpx/_moved_to_bytes_or_str.py::to_bytes_or_str"
+    },
+    {
+      "end": 52,
+      "kind": "function",
+      "line": 6,
+      "name": "create_ssl_context",
+      "path": "httpx/_moved_create_ssl_context.py",
+      "qualname": "create_ssl_context",
+      "query_id": "httpx-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 6,
+      "symbol": "httpx/_moved_create_ssl_context.py::create_ssl_context"
+    },
+    {
+      "end": 5,
+      "kind": "function",
+      "line": 4,
+      "name": "to_bytes",
+      "path": "httpx/_moved_to_bytes.py",
+      "qualname": "to_bytes",
+      "query_id": "httpx-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 4,
+      "symbol": "httpx/_moved_to_bytes.py::to_bytes"
+    },
+    {
+      "end": 20,
+      "kind": "function",
+      "line": 5,
+      "name": "format_response_headers",
+      "path": "httpx/_moved_format_response_headers.py",
+      "qualname": "format_response_headers",
+      "query_id": "httpx-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 5,
+      "symbol": "httpx/_moved_format_response_headers.py::format_response_headers"
+    },
+    {
+      "end": 15,
+      "kind": "function",
+      "line": 4,
+      "name": "get_multipart_boundary_from_content_type",
+      "path": "httpx/_moved_get_multipart_boundary_from_content_type.py",
+      "qualname": "get_multipart_boundary_from_content_type",
+      "query_id": "httpx-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 4,
+      "symbol": "httpx/_moved_get_multipart_boundary_from_content_type.py::get_multipart_boundary_from_content_type"
+    },
+    {
+      "end": 5,
+      "kind": "function",
+      "line": 4,
+      "name": "PERCENT",
+      "path": "httpx/_moved_PERCENT.py",
+      "qualname": "PERCENT",
+      "query_id": "httpx-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 4,
+      "symbol": "httpx/_moved_PERCENT.py::PERCENT"
+    },
+    {
+      "end": 5,
+      "kind": "function",
+      "line": 4,
+      "name": "to_str",
+      "path": "httpx/_moved_to_str.py",
+      "qualname": "to_str",
+      "query_id": "httpx-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 4,
+      "symbol": "httpx/_moved_to_str.py::to_str"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 1,
+    "its class has a base outside the repository": 1,
+    "its name is defined": 21,
+    "not a module-level function": 7,
+    "uses `global`": 1,
+    "uses other names of its module": 21
+  },
+  "repo": "httpx",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 2,
+    "passed": 1415,
+    "skipped": 1
+  },
+  "tests_original": {
+    "failed": 2,
+    "passed": 1415,
+    "skipped": 1
+  }
+}

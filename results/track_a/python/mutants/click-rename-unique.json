@@ -1,0 +1,410 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "src/click/_compat.py::get_binary_stdout_zq20",
+      "old": "src/click/_compat.py::get_binary_stdout"
+    },
+    {
+      "new": "src/click/core.py::Command._scan_tokens.looks_like_opt_zq21",
+      "old": "src/click/core.py::Command._scan_tokens.looks_like_opt"
+    },
+    {
+      "new": "src/click/core.py::augment_usage_errors_zq22",
+      "old": "src/click/core.py::augment_usage_errors"
+    },
+    {
+      "new": "src/click/_textwrap.py::TextWrapper.extra_indent_zq23",
+      "old": "src/click/_textwrap.py::TextWrapper.extra_indent"
+    },
+    {
+      "new": "src/click/formatting.py::wrap_text._flush_par_zq24",
+      "old": "src/click/formatting.py::wrap_text._flush_par"
+    },
+    {
+      "new": "src/click/shell_completion.py::_resolve_incomplete_zq25",
+      "old": "src/click/shell_completion.py::_resolve_incomplete"
+    },
+    {
+      "new": "src/click/globals.py::resolve_color_default_zq26",
+      "old": "src/click/globals.py::resolve_color_default"
+    },
+    {
+      "new": "src/click/core.py::batch_zq27",
+      "old": "src/click/core.py::batch"
+    },
+    {
+      "new": "src/click/_compat.py::_force_correct_text_writer_zq28",
+      "old": "src/click/_compat.py::_force_correct_text_writer"
+    },
+    {
+      "new": "src/click/termui.py::_interpret_color_zq29",
+      "old": "src/click/termui.py::_interpret_color"
+    },
+    {
+      "new": "src/click/_compat.py::_find_binary_reader_zq30",
+      "old": "src/click/_compat.py::_find_binary_reader"
+    },
+    {
+      "new": "src/click/_termui_impl.py::_pipepager_zq31",
+      "old": "src/click/_termui_impl.py::_pipepager"
+    },
+    {
+      "new": "src/click/core.py::Parameter.type_cast_value.check_iter_zq32",
+      "old": "src/click/core.py::Parameter.type_cast_value.check_iter"
+    },
+    {
+      "new": "src/click/shell_completion.py::ShellComplete.source_vars_zq33",
+      "old": "src/click/shell_completion.py::ShellComplete.source_vars"
+    },
+    {
+      "new": "src/click/_compat.py::_force_correct_text_reader_zq34",
+      "old": "src/click/_compat.py::_force_correct_text_reader"
+    },
+    {
+      "new": "src/click/types.py::convert_type_zq35",
+      "old": "src/click/types.py::convert_type"
+    },
+    {
+      "new": "src/click/_compat.py::_make_text_stream_zq36",
+      "old": "src/click/_compat.py::_make_text_stream"
+    },
+    {
+      "new": "src/click/decorators.py::make_pass_decorator_zq37",
+      "old": "src/click/decorators.py::make_pass_decorator"
+    },
+    {
+      "new": "src/click/globals.py::get_current_context_zq38",
+      "old": "src/click/globals.py::get_current_context"
+    },
+    {
+      "new": "src/click/_termui_impl.py::Editor.edit_files_zq39",
+      "old": "src/click/_termui_impl.py::Editor.edit_files"
+    }
+  ],
+  "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+  "kept": true,
+  "mutation": "rename-unique",
+  "queries": [
+    {
+      "end": 330,
+      "kind": "function",
+      "line": 326,
+      "name": "get_binary_stdout_zq20",
+      "path": "src/click/_compat.py",
+      "qualname": "get_binary_stdout_zq20",
+      "query_id": "click-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 326,
+      "symbol": "src/click/_compat.py::get_binary_stdout_zq20"
+    },
+    {
+      "end": 1573,
+      "kind": "function",
+      "line": 1572,
+      "name": "looks_like_opt_zq21",
+      "path": "src/click/core.py",
+      "qualname": "Command._scan_tokens.looks_like_opt_zq21",
+      "query_id": "click-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 1572,
+      "symbol": "src/click/core.py::Command._scan_tokens.looks_like_opt_zq21"
+    },
+    {
+      "end": 170,
+      "kind": "function",
+      "line": 155,
+      "name": "augment_usage_errors_zq22",
+      "path": "src/click/core.py",
+      "qualname": "augment_usage_errors_zq22",
+      "query_id": "click-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 154,
+      "symbol": "src/click/core.py::augment_usage_errors_zq22"
+    },
+    {
+      "end": 89,
+      "kind": "method",
+      "line": 79,
+      "name": "extra_indent_zq23",
+      "path": "src/click/_textwrap.py",
+      "qualname": "TextWrapper.extra_indent_zq23",
+      "query_id": "click-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 78,
+      "symbol": "src/click/_textwrap.py::TextWrapper.extra_indent_zq23"
+    },
+    {
+      "end": 94,
+      "kind": "function",
+      "line": 87,
+      "name": "_flush_par_zq24",
+      "path": "src/click/formatting.py",
+      "qualname": "wrap_text._flush_par_zq24",
+      "query_id": "click-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 87,
+      "symbol": "src/click/formatting.py::wrap_text._flush_par_zq24"
+    },
+    {
+      "end": 803,
+      "kind": "function",
+      "line": 759,
+      "name": "_resolve_incomplete_zq25",
+      "path": "src/click/shell_completion.py",
+      "qualname": "_resolve_incomplete_zq25",
+      "query_id": "click-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 759,
+      "symbol": "src/click/shell_completion.py::_resolve_incomplete_zq25"
+    },
+    {
+      "end": 67,
+      "kind": "function",
+      "line": 54,
+      "name": "resolve_color_default_zq26",
+      "path": "src/click/globals.py",
+      "qualname": "resolve_color_default_zq26",
+      "query_id": "click-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 54,
+      "symbol": "src/click/globals.py::resolve_color_default_zq26"
+    },
+    {
+      "end": 151,
+      "kind": "function",
+      "line": 150,
+      "name": "batch_zq27",
+      "path": "src/click/core.py",
+      "qualname": "batch_zq27",
+      "query_id": "click-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 150,
+      "symbol": "src/click/core.py::batch_zq27"
+    },
+    {
+      "end": 316,
+      "kind": "function",
+      "line": 303,
+      "name": "_force_correct_text_writer_zq28",
+      "path": "src/click/_compat.py",
+      "qualname": "_force_correct_text_writer_zq28",
+      "query_id": "click-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 303,
+      "symbol": "src/click/_compat.py::_force_correct_text_writer_zq28"
+    },
+    {
+      "end": 638,
+      "kind": "function",
+      "line": 616,
+      "name": "_interpret_color_zq29",
+      "path": "src/click/termui.py",
+      "qualname": "_interpret_color_zq29",
+      "query_id": "click-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 616,
+      "symbol": "src/click/termui.py::_interpret_color_zq29"
+    },
+    {
+      "end": 191,
+      "kind": "function",
+      "line": 176,
+      "name": "_find_binary_reader_zq30",
+      "path": "src/click/_compat.py",
+      "qualname": "_find_binary_reader_zq30",
+      "query_id": "click-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 176,
+      "symbol": "src/click/_compat.py::_find_binary_reader_zq30"
+    },
+    {
+      "end": 630,
+      "kind": "function",
+      "line": 547,
+      "name": "_pipepager_zq31",
+      "path": "src/click/_termui_impl.py",
+      "qualname": "_pipepager_zq31",
+      "query_id": "click-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 546,
+      "symbol": "src/click/_termui_impl.py::_pipepager_zq31"
+    },
+    {
+      "end": 3112,
+      "kind": "function",
+      "line": 3103,
+      "name": "check_iter_zq32",
+      "path": "src/click/core.py",
+      "qualname": "Parameter.type_cast_value.check_iter_zq32",
+      "query_id": "click-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 3103,
+      "symbol": "src/click/core.py::Parameter.type_cast_value.check_iter_zq32"
+    },
+    {
+      "end": 336,
+      "kind": "method",
+      "line": 326,
+      "name": "source_vars_zq33",
+      "path": "src/click/shell_completion.py",
+      "qualname": "ShellComplete.source_vars_zq33",
+      "query_id": "click-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 326,
+      "symbol": "src/click/shell_completion.py::ShellComplete.source_vars_zq33"
+    },
+    {
+      "end": 300,
+      "kind": "function",
+      "line": 287,
+      "name": "_force_correct_text_reader_zq34",
+      "path": "src/click/_compat.py",
+      "qualname": "_force_correct_text_reader_zq34",
+      "query_id": "click-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 287,
+      "symbol": "src/click/_compat.py::_force_correct_text_reader_zq34"
+    },
+    {
+      "end": 1368,
+      "kind": "function",
+      "line": 1318,
+      "name": "convert_type_zq35",
+      "path": "src/click/types.py",
+      "qualname": "convert_type_zq35",
+      "query_id": "click-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 1317,
+      "symbol": "src/click/types.py::convert_type_zq35"
+    },
+    {
+      "end": 40,
+      "kind": "function",
+      "line": 22,
+      "name": "_make_text_stream_zq36",
+      "path": "src/click/_compat.py",
+      "qualname": "_make_text_stream_zq36",
+      "query_id": "click-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 22,
+      "symbol": "src/click/_compat.py::_make_text_stream_zq36"
+    },
+    {
+      "end": 93,
+      "kind": "function",
+      "line": 47,
+      "name": "make_pass_decorator_zq37",
+      "path": "src/click/decorators.py",
+      "qualname": "make_pass_decorator_zq37",
+      "query_id": "click-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 47,
+      "symbol": "src/click/decorators.py::make_pass_decorator_zq37"
+    },
+    {
+      "end": 41,
+      "kind": "function",
+      "line": 13,
+      "name": "get_current_context_zq38",
+      "path": "src/click/globals.py",
+      "qualname": "get_current_context_zq38",
+      "query_id": "click-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 12,
+      "symbol": "src/click/globals.py::get_current_context_zq38"
+    },
+    {
+      "end": 739,
+      "kind": "method",
+      "line": 711,
+      "name": "edit_files_zq39",
+      "path": "src/click/_termui_impl.py",
+      "qualname": "Editor.edit_files_zq39",
+      "query_id": "click-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 711,
+      "symbol": "src/click/_termui_impl.py::Editor.edit_files_zq39"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 3,
+    "its class has a base outside the repository": 4,
+    "its name is defined": 16,
+    "nested in, or around, a chosen function": 2,
+    "pyright's rename leaves the old name": 7,
+    "test, docs or example code": 2
+  },
+  "repo": "click",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 2597,
+    "skipped": 110
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 2597,
+    "skipped": 110
+  }
+}

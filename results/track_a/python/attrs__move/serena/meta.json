@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "attrs__move",
+    "--tool",
+    "serena"
+  ],
+  "finished": "2026-12-20T03:57:08+00:00",
+  "index": {
+    "output": "Generated project with language servers {python} at D:\\cgb-data\\work\\track_a\\serena\\attrs__move\\attrs__move\\.serena\\project.yml.\nIndexing project...\nIndexing symbols in Project[root='D:\\\\cgb-data\\\\work\\\\track_a\\\\serena\\\\attrs__move\\\\attrs__move', name=attrs__move] \u2026\nIndexed files per language: python=80\n\nIndexing:   0%|          | 0/80 [00:00<?, ?it/s]\nIndexing:   1%|\u258f         | 1/80 [00:00<00:09,  8.53it/s]\nIndexing:   4%|\u258d         | 3/80 [00:00<00:05, 13.67it/s]\nIndexing:   9%|\u2589         | 7/80 [00:00<00:03, 21.87it/s]\nIndexing:  14%|\u2588\u258d        | 11/80 [00:00<00:02, 25.26it/s]\nIndexing:  19%|\u2588\u2589        | 15/80 [00:00<00:02, 27.89it/s]\nIndexing:  22%|\u2588\u2588\u258e       | 18/80 [00:00<00:02, 23.63it/s]\nIndexing:  28%|\u2588\u2588\u258a       | 22/80 [00:00<00:02, 27.07it/s]\nIndexing:  34%|\u2588\u2588\u2588\u258d      | 27/80 [00:01<00:01, 31.17it/s]\nIndexing:  39%|\u2588\u2588\u2588\u2589      | 31/80 [00:01<00:01, 32.92it/s]\nIndexing:  44%|\u2588\u2588\u2588\u2588\u258d     | 35/80 [00:01<00:01, 33.15it/s]\nIndexing:  49%|\u2588\u2588\u2588\u2588\u2589     | 39/80 [00:01<00:01, 33.71it/s]\nIndexing:  54%|\u2588\u2588\u2588\u2588\u2588\u258d    | 43/80 [00:01<00:01, 35.06it/s]\nIndexing:  60%|\u2588\u2588\u2588\u2588\u2588\u2588    | 48/80 [00:01<00:00, 37.46it/s]\nIndexing:  65%|\u2588\u2588\u2588\u2588\u2588\u2588\u258c   | 52/80 [00:01<00:00, 35.12it/s]\nIndexing:  70%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588   | 56/80 [00:01<00:00, 33.08it/s]\nIndexing:  75%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c  | 60/80 [00:02<00:00, 31.00it/s]\nIndexing:  80%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588  | 64/80 [00:02<00:00, 24.73it/s]\nIndexing:  85%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c | 68/80 [00:02<00:00, 25.68it/s]\nIndexing:  89%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589 | 71/80 [00:02<00:00, 24.04it/s]\nIndexing:  94%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d| 75/80 [00:02<00:00, 26.25it/s]\nIndexing: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 80/80 [00:02<00:00, 29.23it/s]\n"
+  },
+  "index_seconds": 11.2,
+  "peak_memory_mb": 583,
+  "queries_sha256": "2ea421a95021d1344b81b9aaabecc39f7aa273bf5d4de0e331903729d3304298",
+  "raw_published": true,
+  "raw_sha256": "0adfd6304edcd53335ba109e989af154800d8948ecfb90d5c82a89a2b9c394a1",
+  "repo": "attrs__move",
+  "started": "2026-12-20T03:56:53+00:00",
+  "tool": "serena",
+  "wall_seconds": 15.9
+}

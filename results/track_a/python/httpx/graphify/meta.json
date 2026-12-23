@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "httpx",
+    "--tool",
+    "graphify"
+  ],
+  "finished": "2026-12-19T05:15:34+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\httpx\\httpx (no LLM needed)...\n[graphify watch] 5 file(s) not classified (no supported extension or shebang), skipped: .gitignore, .netrc-nopassword, CNAME, py.typed, test\n  AST cache: 0/108 files served from cache (0%); 108 to extract\n  AST extraction: 100/108 uncached files (92%) [2 workers]\n  AST extraction: 108/108 uncached files (100%) [2 workers]\n[graphify watch] Rebuilt: 2338 nodes, 4548 edges, 181 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\httpx\\httpx\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 8 code file(s) yielded no symbols (0.01 MB) \u2014 a data file, or source this extractor models no symbols for: httpx/__version__.py, httpx/_transports/__init__.py, pyproject.toml, tests/common.py, .github/ISSUE_TEMPLATE/1-issue.md (+3 more)\n"
+  },
+  "index_seconds": 18.3,
+  "peak_memory_mb": 829,
+  "queries_sha256": "3c7777aec0dbff4bf9c02edd5b3f9d636665d55d5db9f10d092aef1293c44d15",
+  "raw_published": true,
+  "raw_sha256": "a6f66c44e3ae0da6df2a31f80070ebf6c539fca4f5ff1b31b844e149f1836c3f",
+  "repo": "httpx",
+  "started": "2026-12-19T05:15:04+00:00",
+  "tool": "graphify",
+  "wall_seconds": 29.7
+}

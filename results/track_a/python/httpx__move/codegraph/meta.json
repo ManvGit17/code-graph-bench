@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "httpx__move",
+    "--tool",
+    "codegraph"
+  ],
+  "finished": "2026-12-20T04:04:36+00:00",
+  "index": {
+    "output": "\u250c  Initializing CodeGraph\n\u2502\n\u25c6  Initialized in D:\\cgb-data\\work\\track_a\\codegraph\\httpx__move\\httpx__move\n\u2502\nScanning files...\nParsing code...\nResolving refs...\nLinking dynamic dispatch...\n\u2502\n\u25c6  Indexed 86 files\n\u2502\n\u25cf  1,782 nodes, 4,450 edges in 2.1s\n\u2502\n\u2514  Done\n\n"
+  },
+  "index_seconds": 2.9,
+  "peak_memory_mb": 491,
+  "queries_sha256": "c57943d4e99d1250c2c9977be31f1be703ab428907be51c794bfb101e0e2826e",
+  "raw_published": true,
+  "raw_sha256": "1816b80518b487ee6d42f2767119b6ad4a39f5fca96a761307ae030a47406d6a",
+  "repo": "httpx__move",
+  "started": "2026-12-20T04:04:31+00:00",
+  "tool": "codegraph",
+  "wall_seconds": 5.3
+}

@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "attrs__rename-unique",
+    "--tool",
+    "codebase-memory-mcp"
+  ],
+  "finished": "2026-12-20T04:01:37+00:00",
+  "index": {
+    "output": "{\"project\":\"D-cgb-data-work-track_a-codebase-memory-mcp-attrs__rename-unique-attrs__rename-unique\",\"excluded\":{\"dirs\":[\".git\",\".hypothesis\"],\"count\":2,\"truncated\":false},\"not_indexed_files_count\":14,\"not_indexed_files\":{\"files\":[{\"path\":\"docs/_static/attrs_logo.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/_static/attrs_logo.svg\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/_static/attrs_logo_white.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/_static/attrs_logo_white.svg\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/_static/docset-icon.png\",\"reason\":\"ignored-suffix\"}],\"count\":14,\"truncated\":true,\"note\":\"Excluded by design (gitignore/.cbmignore/skip-lists); examples only \u2014 full list in 'logfile'.\"},\"skipped_count\":0,\"unresolved_calls_count\":6,\"logfile\":\"D:/cgb-data/cbm-private/cache/logs/D-cgb-data-work-track_a-codebase-memory-mcp-attrs__rename-unique-attrs__rename-unique-1797739292.log\",\"parse_partial_count\":2,\"parse_partial\":{\"files\":[{\"path\":\"changelog.d/towncrier_template.md.jinja\",\"error_ranges\":\"18-19\"},{\"path\":\"tox.ini\",\"error_ranges\":\"7-7,8-16,29-30,31-34,48-48,71-75,82-84,91-96,112-114,121-122,129-130,137-137,144-144,153-155,157-159\"}],\"count\":2,\"truncated\":false,\"note\":\"Indexed, but constructs in these line ranges may be missing (best-effort signal); examples only \u2014 full list via index_status or 'logfile'.\"},\"parse_unusable_count\":0,\"files_indexed\":123,\"parse_partial_pct\":1.6,\"nodes\":2727,\"edges\":10503,\"expected_nodes\":2727,\"expected_edges\":10503,\"adr_present\":false,\"adr_hint\":\"Project indexed. Consider creating an Architecture Decision Record: explore the codebase with get_architecture(aspects=['all']), then use manage_adr(mode='update') to persist architectural insights across sessions.\",\"artifact_present\":false,\"status\":\"indexed\"}"
+  },
+  "index_seconds": 14.0,
+  "peak_memory_mb": 722,
+  "queries_sha256": "088b154859818becf26b6a97f284aaf588c86c249d821051d2810ffe626d1c10",
+  "raw_published": true,
+  "raw_sha256": "146827913360715f88cc5b7951a90d7f6cdc94c0f406773be957b46ecf388044",
+  "repo": "attrs__rename-unique",
+  "started": "2026-12-20T04:01:22+00:00",
+  "tool": "codebase-memory-mcp",
+  "wall_seconds": 14.9
+}

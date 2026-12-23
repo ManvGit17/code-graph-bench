@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "attrs__rename-unique",
+    "--tool",
+    "repowise"
+  ],
+  "finished": "2026-12-20T04:03:39+00:00",
+  "index": {
+    "output": "om code\n  Scope                   Built from code \u00b7 git full \u00b7 last 5,000 commits                           \n  Indexed                 122 files \u00b7 1,443 symbols \u00b7 python 56%, markdown 28%, yaml 15%, makefile  \n                          1% +1 more                                                                \n  Documentation           55 pages built from code, not written by a model                          \n  Search                  full-text only                                                            \n  Elapsed                 24.9s                                                                     \n\n  What stood out                                                                                    \n  Health        7.8/10 Good  src/attr/_make.py is lowest at 2.3  \n                Also in the dashboard: dead code.                                                   \n\n  Connected         Claude Code, VS Code  \n  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         \n  Also installed    Cursor, OpenCode, GitHub Copilot CLI                        \n                    repowise agents add --target=cursor,opencode,copilot --yes  \n\n  Next              Ask your agent                                                                  \n                    \"Use Repowise to give me a tour of attrs__rename-unique: what it does, its      \n                    main modules, and where I should start reading.\"                                \n  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           \n  Repo report  .repowise/reports/repo-report.html  (template, free)                                 \n  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        \n  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   \n\n  Health check: 3/20 lowest-health files had a bug fix in the last 6 months, 2.04x the 7% baseline.\n\n"
+  },
+  "index_seconds": 30.6,
+  "peak_memory_mb": 542,
+  "queries_sha256": "088b154859818becf26b6a97f284aaf588c86c249d821051d2810ffe626d1c10",
+  "raw_published": true,
+  "raw_sha256": "11b7d0d91f64b6181ddecf9ba13ce726b97e9d0079910dd72ab6429eddcce4ac",
+  "repo": "attrs__rename-unique",
+  "started": "2026-12-20T04:03:00+00:00",
+  "tool": "repowise",
+  "wall_seconds": 38.8
+}

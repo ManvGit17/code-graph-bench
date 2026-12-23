@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "requests__move",
+    "--tool",
+    "graphify"
+  ],
+  "finished": "2026-12-20T03:37:10+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\requests__move\\requests__move (no LLM needed)...\n[graphify watch] 33 file(s) not classified (no supported extension or shebang), skipped: .coveragerc, .git-blame-ignore-revs, .gitignore, .nojekyll, CODEOWNERS, LICENSE (+27 more)\n[graphify watch] warning: 33 of 142 files seen (23%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.\n  AST cache: 0/84 files served from cache (0%); 84 to extract\n[graphify watch] Rebuilt: 1602 nodes, 3313 edges, 123 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\requests__move\\requests__move\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 8 code file(s) yielded no symbols (0.08 MB) \u2014 a data file, or source this extractor models no symbols for: docs/conf.py, pyproject.toml, setup.py, src/requests/__version__.py, src/requests/packages.py (+3 more)\n"
+  },
+  "index_seconds": 10.9,
+  "peak_memory_mb": 812,
+  "queries_sha256": "5d330e73bbda7d559ebee9685b8d2657ee0ec9598bc99e32a8b23d24d8984af3",
+  "raw_published": true,
+  "raw_sha256": "f499c5e4ca73261fb212b699984f84caf0527e1f05c324b7d0842a9d28cf18b1",
+  "repo": "requests__move",
+  "started": "2026-12-20T03:36:54+00:00",
+  "tool": "graphify",
+  "wall_seconds": 16.2
+}

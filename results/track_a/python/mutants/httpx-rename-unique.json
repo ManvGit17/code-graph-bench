@@ -1,0 +1,407 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "httpx/_content.py::encode_urlencoded_data_zq20",
+      "old": "httpx/_content.py::encode_urlencoded_data"
+    },
+    {
+      "new": "httpx/_urlparse.py::urlparse_zq21",
+      "old": "httpx/_urlparse.py::urlparse"
+    },
+    {
+      "new": "httpx/_utils.py::is_ipv4_hostname_zq22",
+      "old": "httpx/_utils.py::is_ipv4_hostname"
+    },
+    {
+      "new": "httpx/_exceptions.py::request_context_zq23",
+      "old": "httpx/_exceptions.py::request_context"
+    },
+    {
+      "new": "httpx/_transports/default.py::map_httpcore_exceptions_zq24",
+      "old": "httpx/_transports/default.py::map_httpcore_exceptions"
+    },
+    {
+      "new": "httpx/_utils.py::get_environment_proxies_zq25",
+      "old": "httpx/_utils.py::get_environment_proxies"
+    },
+    {
+      "new": "httpx/_urlparse.py::quote_zq26",
+      "old": "httpx/_urlparse.py::quote"
+    },
+    {
+      "new": "httpx/_transports/wsgi.py::_skip_leading_empty_chunks_zq27",
+      "old": "httpx/_transports/wsgi.py::_skip_leading_empty_chunks"
+    },
+    {
+      "new": "httpx/_main.py::download_response_zq28",
+      "old": "httpx/_main.py::download_response"
+    },
+    {
+      "new": "httpx/_models.py::_is_known_encoding_zq29",
+      "old": "httpx/_models.py::_is_known_encoding"
+    },
+    {
+      "new": "httpx/_main.py::print_response_zq30",
+      "old": "httpx/_main.py::print_response"
+    },
+    {
+      "new": "httpx/_transports/asgi.py::create_event_zq31",
+      "old": "httpx/_transports/asgi.py::create_event"
+    },
+    {
+      "new": "httpx/_client.py::BaseClient.build_request_zq32",
+      "old": "httpx/_client.py::BaseClient.build_request"
+    },
+    {
+      "new": "httpx/_content.py::encode_text_zq33",
+      "old": "httpx/_content.py::encode_text"
+    },
+    {
+      "new": "httpx/_content.py::encode_request_zq34",
+      "old": "httpx/_content.py::encode_request"
+    },
+    {
+      "new": "httpx/_client.py::BaseClient._merge_url_zq35",
+      "old": "httpx/_client.py::BaseClient._merge_url"
+    },
+    {
+      "new": "httpx/_utils.py::primitive_value_to_str_zq36",
+      "old": "httpx/_utils.py::primitive_value_to_str"
+    },
+    {
+      "new": "httpx/_client.py::_is_https_redirect_zq37",
+      "old": "httpx/_client.py::_is_https_redirect"
+    },
+    {
+      "new": "httpx/_urlparse.py::encode_host_zq38",
+      "old": "httpx/_urlparse.py::encode_host"
+    },
+    {
+      "new": "httpx/_urlparse.py::percent_encoded_zq39",
+      "old": "httpx/_urlparse.py::percent_encoded"
+    }
+  ],
+  "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "kept": true,
+  "mutation": "rename-unique",
+  "queries": [
+    {
+      "end": 149,
+      "kind": "function",
+      "line": 136,
+      "name": "encode_urlencoded_data_zq20",
+      "path": "httpx/_content.py",
+      "qualname": "encode_urlencoded_data_zq20",
+      "query_id": "httpx-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 136,
+      "symbol": "httpx/_content.py::encode_urlencoded_data_zq20"
+    },
+    {
+      "end": 345,
+      "kind": "function",
+      "line": 213,
+      "name": "urlparse_zq21",
+      "path": "httpx/_urlparse.py",
+      "qualname": "urlparse_zq21",
+      "query_id": "httpx-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 213,
+      "symbol": "httpx/_urlparse.py::urlparse_zq21"
+    },
+    {
+      "end": 234,
+      "kind": "function",
+      "line": 229,
+      "name": "is_ipv4_hostname_zq22",
+      "path": "httpx/_utils.py",
+      "qualname": "is_ipv4_hostname_zq22",
+      "query_id": "httpx-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 229,
+      "symbol": "httpx/_utils.py::is_ipv4_hostname_zq22"
+    },
+    {
+      "end": 377,
+      "kind": "function",
+      "line": 365,
+      "name": "request_context_zq23",
+      "path": "httpx/_exceptions.py",
+      "qualname": "request_context_zq23",
+      "query_id": "httpx-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 364,
+      "symbol": "httpx/_exceptions.py::request_context_zq23"
+    },
+    {
+      "end": 118,
+      "kind": "function",
+      "line": 96,
+      "name": "map_httpcore_exceptions_zq24",
+      "path": "httpx/_transports/default.py",
+      "qualname": "map_httpcore_exceptions_zq24",
+      "query_id": "httpx-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 95,
+      "symbol": "httpx/_transports/default.py::map_httpcore_exceptions_zq24"
+    },
+    {
+      "end": 76,
+      "kind": "function",
+      "line": 30,
+      "name": "get_environment_proxies_zq25",
+      "path": "httpx/_utils.py",
+      "qualname": "get_environment_proxies_zq25",
+      "query_id": "httpx-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 30,
+      "symbol": "httpx/_utils.py::get_environment_proxies_zq25"
+    },
+    {
+      "end": 527,
+      "kind": "function",
+      "line": 497,
+      "name": "quote_zq26",
+      "path": "httpx/_urlparse.py",
+      "qualname": "quote_zq26",
+      "query_id": "httpx-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 497,
+      "symbol": "httpx/_urlparse.py::quote_zq26"
+    },
+    {
+      "end": 27,
+      "kind": "function",
+      "line": 22,
+      "name": "_skip_leading_empty_chunks_zq27",
+      "path": "httpx/_transports/wsgi.py",
+      "qualname": "_skip_leading_empty_chunks_zq27",
+      "query_id": "httpx-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 22,
+      "symbol": "httpx/_transports/wsgi.py::_skip_leading_empty_chunks_zq27"
+    },
+    {
+      "end": 270,
+      "kind": "function",
+      "line": 251,
+      "name": "download_response_zq28",
+      "path": "httpx/_main.py",
+      "qualname": "download_response_zq28",
+      "query_id": "httpx-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 251,
+      "symbol": "httpx/_main.py::download_response_zq28"
+    },
+    {
+      "end": 64,
+      "kind": "function",
+      "line": 56,
+      "name": "_is_known_encoding_zq29",
+      "path": "httpx/_models.py",
+      "qualname": "_is_known_encoding_zq29",
+      "query_id": "httpx-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 56,
+      "symbol": "httpx/_models.py::_is_known_encoding_zq29"
+    },
+    {
+      "end": 186,
+      "kind": "function",
+      "line": 170,
+      "name": "print_response_zq30",
+      "path": "httpx/_main.py",
+      "qualname": "print_response_zq30",
+      "query_id": "httpx-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 170,
+      "symbol": "httpx/_main.py::print_response_zq30"
+    },
+    {
+      "end": 52,
+      "kind": "function",
+      "line": 44,
+      "name": "create_event_zq31",
+      "path": "httpx/_transports/asgi.py",
+      "qualname": "create_event_zq31",
+      "query_id": "httpx-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 44,
+      "symbol": "httpx/_transports/asgi.py::create_event_zq31"
+    },
+    {
+      "end": 389,
+      "kind": "method",
+      "line": 340,
+      "name": "build_request_zq32",
+      "path": "httpx/_client.py",
+      "qualname": "BaseClient.build_request_zq32",
+      "query_id": "httpx-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 340,
+      "symbol": "httpx/_client.py::BaseClient.build_request_zq32"
+    },
+    {
+      "end": 165,
+      "kind": "function",
+      "line": 160,
+      "name": "encode_text_zq33",
+      "path": "httpx/_content.py",
+      "qualname": "encode_text_zq33",
+      "query_id": "httpx-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 160,
+      "symbol": "httpx/_content.py::encode_text_zq33"
+    },
+    {
+      "end": 218,
+      "kind": "function",
+      "line": 186,
+      "name": "encode_request_zq34",
+      "path": "httpx/_content.py",
+      "qualname": "encode_request_zq34",
+      "query_id": "httpx-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 186,
+      "symbol": "httpx/_content.py::encode_request_zq34"
+    },
+    {
+      "end": 411,
+      "kind": "method",
+      "line": 391,
+      "name": "_merge_url_zq35",
+      "path": "httpx/_client.py",
+      "qualname": "BaseClient._merge_url_zq35",
+      "query_id": "httpx-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 391,
+      "symbol": "httpx/_client.py::BaseClient._merge_url_zq35"
+    },
+    {
+      "end": 27,
+      "kind": "function",
+      "line": 15,
+      "name": "primitive_value_to_str_zq36",
+      "path": "httpx/_utils.py",
+      "qualname": "primitive_value_to_str_zq36",
+      "query_id": "httpx-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 15,
+      "symbol": "httpx/_utils.py::primitive_value_to_str_zq36"
+    },
+    {
+      "end": 74,
+      "kind": "function",
+      "line": 62,
+      "name": "_is_https_redirect_zq37",
+      "path": "httpx/_client.py",
+      "qualname": "_is_https_redirect_zq37",
+      "query_id": "httpx-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 62,
+      "symbol": "httpx/_client.py::_is_https_redirect_zq37"
+    },
+    {
+      "end": 392,
+      "kind": "function",
+      "line": 348,
+      "name": "encode_host_zq38",
+      "path": "httpx/_urlparse.py",
+      "qualname": "encode_host_zq38",
+      "query_id": "httpx-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 348,
+      "symbol": "httpx/_urlparse.py::encode_host_zq38"
+    },
+    {
+      "end": 494,
+      "kind": "function",
+      "line": 482,
+      "name": "percent_encoded_zq39",
+      "path": "httpx/_urlparse.py",
+      "qualname": "percent_encoded_zq39",
+      "query_id": "httpx-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 482,
+      "symbol": "httpx/_urlparse.py::percent_encoded_zq39"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 1,
+    "its class has a base outside the repository": 1,
+    "its name is defined": 20
+  },
+  "repo": "httpx",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 2,
+    "passed": 1415,
+    "skipped": 1
+  },
+  "tests_original": {
+    "failed": 2,
+    "passed": 1415,
+    "skipped": 1
+  }
+}

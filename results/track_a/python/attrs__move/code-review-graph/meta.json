@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "attrs__move",
+    "--tool",
+    "code-review-graph"
+  ],
+  "finished": "2026-12-20T03:56:52+00:00",
+  "index": {
+    "output": "Full build: 88 files, 2407 nodes, 10111 edges (postprocess=full)\nNext: code-review-graph detect-changes --brief, or ask your assistant \"Review my changes\".\nINFO: Created graph database (schema v15).\nINFO: Progress: 88/88 files parsed\nINFO: Python import resolution: {'files_indexed': 70, 'imports_updated': 227, 'imports_resolved': 83, 'imports_ambiguous': 0}\nINFO: Resolved 319 evidence-backed bare CALLS targets\nINFO: Resolved 251 evidence-backed bare TESTED_BY sources\nINFO: FTS index rebuilt: 2407 rows indexed\nINFO: Tip: pip install \"code-review-graph[communities]\" for finer communities (grouping by file for now).\n"
+  },
+  "index_seconds": 4.9,
+  "peak_memory_mb": 177,
+  "queries_sha256": "2ea421a95021d1344b81b9aaabecc39f7aa273bf5d4de0e331903729d3304298",
+  "raw_published": true,
+  "raw_sha256": "ccc9cd572983a592355cc40670bebeef66144f8e04ca0b0de7e8e185ae9601a6",
+  "repo": "attrs__move",
+  "started": "2026-12-20T03:56:42+00:00",
+  "tool": "code-review-graph",
+  "wall_seconds": 9.3
+}

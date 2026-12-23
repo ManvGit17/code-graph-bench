@@ -1,0 +1,410 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "src/requests/utils.py::check_compatibility",
+      "old": "src/requests/utils.py::unquote_header_value"
+    },
+    {
+      "new": "src/requests/cookies.py::MockRequest.session",
+      "old": "src/requests/cookies.py::MockRequest.get_new_headers"
+    },
+    {
+      "new": "src/requests/cookies.py::unquote_header_value",
+      "old": "src/requests/cookies.py::extract_cookies_to_jar"
+    },
+    {
+      "new": "src/requests/cookies.py::KD",
+      "old": "src/requests/cookies.py::cookiejar_from_dict"
+    },
+    {
+      "new": "src/requests/auth.py::HTTPDigestAuth.build_digest_header._init",
+      "old": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.sha_utf8"
+    },
+    {
+      "new": "src/requests/utils.py::should_bypass_proxies.morsel_to_cookie",
+      "old": "src/requests/utils.py::should_bypass_proxies.get_proxy"
+    },
+    {
+      "new": "src/requests/models.py::Response.merge_cookies",
+      "old": "src/requests/models.py::Response.iter_lines"
+    },
+    {
+      "new": "src/requests/utils.py::main",
+      "old": "src/requests/utils.py::requote_uri"
+    },
+    {
+      "new": "src/requests/utils.py::has_read",
+      "old": "src/requests/utils.py::is_valid_cidr"
+    },
+    {
+      "new": "src/requests/utils.py::_resolve_char_detection",
+      "old": "src/requests/utils.py::check_header_validity"
+    },
+    {
+      "new": "src/requests/utils.py::sha512_utf8",
+      "old": "src/requests/utils.py::guess_json_utf"
+    },
+    {
+      "new": "src/requests/adapters.py::HTTPAdapter.to_native_string",
+      "old": "src/requests/adapters.py::HTTPAdapter.cert_verify"
+    },
+    {
+      "new": "src/requests/sessions.py::SessionRedirectMixin.SOCKSProxyManager",
+      "old": "src/requests/sessions.py::SessionRedirectMixin.rebuild_proxies"
+    },
+    {
+      "new": "src/requests/sessions.py::SessionRedirectMixin._validate_header_part",
+      "old": "src/requests/sessions.py::SessionRedirectMixin.rebuild_method"
+    },
+    {
+      "new": "src/requests/sessions.py::SessionRedirectMixin.create_cookie",
+      "old": "src/requests/sessions.py::SessionRedirectMixin.rebuild_auth"
+    },
+    {
+      "new": "src/requests/sessions.py::SessionRedirectMixin.stream_decode_response_unicode",
+      "old": "src/requests/sessions.py::SessionRedirectMixin.should_strip_auth"
+    },
+    {
+      "new": "src/requests/cookies.py::get_unicode_from_response",
+      "old": "src/requests/cookies.py::morsel_to_cookie"
+    },
+    {
+      "new": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.doc",
+      "old": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.sha512_utf8"
+    },
+    {
+      "new": "src/requests/utils.py::md5_utf8",
+      "old": "src/requests/utils.py::get_environ_proxies"
+    },
+    {
+      "new": "src/requests/cookies.py::MockRequest.default_headers",
+      "old": "src/requests/cookies.py::MockRequest.get_origin_req_host"
+    }
+  ],
+  "commit": "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60",
+  "kept": true,
+  "mutation": "rename-collision",
+  "queries": [
+    {
+      "end": 497,
+      "kind": "function",
+      "line": 475,
+      "name": "check_compatibility",
+      "path": "src/requests/utils.py",
+      "qualname": "check_compatibility",
+      "query_id": "requests-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 475,
+      "symbol": "src/requests/utils.py::check_compatibility"
+    },
+    {
+      "end": 99,
+      "kind": "method",
+      "line": 98,
+      "name": "session",
+      "path": "src/requests/cookies.py",
+      "qualname": "MockRequest.session",
+      "query_id": "requests-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 98,
+      "symbol": "src/requests/cookies.py::MockRequest.session"
+    },
+    {
+      "end": 150,
+      "kind": "function",
+      "line": 135,
+      "name": "unquote_header_value",
+      "path": "src/requests/cookies.py",
+      "qualname": "unquote_header_value",
+      "query_id": "requests-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 135,
+      "symbol": "src/requests/cookies.py::unquote_header_value"
+    },
+    {
+      "end": 601,
+      "kind": "function",
+      "line": 564,
+      "name": "KD",
+      "path": "src/requests/cookies.py",
+      "qualname": "KD",
+      "query_id": "requests-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 563,
+      "symbol": "src/requests/cookies.py::KD"
+    },
+    {
+      "end": 187,
+      "kind": "function",
+      "line": 184,
+      "name": "_init",
+      "path": "src/requests/auth.py",
+      "qualname": "HTTPDigestAuth.build_digest_header._init",
+      "query_id": "requests-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 184,
+      "symbol": "src/requests/auth.py::HTTPDigestAuth.build_digest_header._init"
+    },
+    {
+      "end": 820,
+      "kind": "function",
+      "line": 819,
+      "name": "morsel_to_cookie",
+      "path": "src/requests/utils.py",
+      "qualname": "should_bypass_proxies.morsel_to_cookie",
+      "query_id": "requests-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 819,
+      "symbol": "src/requests/utils.py::should_bypass_proxies.morsel_to_cookie"
+    },
+    {
+      "end": 1032,
+      "kind": "method",
+      "line": 980,
+      "name": "merge_cookies",
+      "path": "src/requests/models.py",
+      "qualname": "Response.merge_cookies",
+      "query_id": "requests-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 979,
+      "symbol": "src/requests/models.py::Response.merge_cookies"
+    },
+    {
+      "end": 723,
+      "kind": "function",
+      "line": 704,
+      "name": "main",
+      "path": "src/requests/utils.py",
+      "qualname": "main",
+      "query_id": "requests-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 704,
+      "symbol": "src/requests/utils.py::main"
+    },
+    {
+      "end": 784,
+      "kind": "function",
+      "line": 763,
+      "name": "has_read",
+      "path": "src/requests/utils.py",
+      "qualname": "has_read",
+      "query_id": "requests-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 763,
+      "symbol": "src/requests/utils.py::has_read"
+    },
+    {
+      "end": 1095,
+      "kind": "function",
+      "line": 1087,
+      "name": "_resolve_char_detection",
+      "path": "src/requests/utils.py",
+      "qualname": "_resolve_char_detection",
+      "query_id": "requests-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 1087,
+      "symbol": "src/requests/utils.py::_resolve_char_detection"
+    },
+    {
+      "end": 1037,
+      "kind": "function",
+      "line": 1008,
+      "name": "sha512_utf8",
+      "path": "src/requests/utils.py",
+      "qualname": "sha512_utf8",
+      "query_id": "requests-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 1008,
+      "symbol": "src/requests/utils.py::sha512_utf8"
+    },
+    {
+      "end": 363,
+      "kind": "method",
+      "line": 307,
+      "name": "to_native_string",
+      "path": "src/requests/adapters.py",
+      "qualname": "HTTPAdapter.to_native_string",
+      "query_id": "requests-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 307,
+      "symbol": "src/requests/adapters.py::HTTPAdapter.to_native_string"
+    },
+    {
+      "end": 368,
+      "kind": "method",
+      "line": 334,
+      "name": "SOCKSProxyManager",
+      "path": "src/requests/sessions.py",
+      "qualname": "SessionRedirectMixin.SOCKSProxyManager",
+      "query_id": "requests-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 334,
+      "symbol": "src/requests/sessions.py::SessionRedirectMixin.SOCKSProxyManager"
+    },
+    {
+      "end": 392,
+      "kind": "method",
+      "line": 370,
+      "name": "_validate_header_part",
+      "path": "src/requests/sessions.py",
+      "qualname": "SessionRedirectMixin._validate_header_part",
+      "query_id": "requests-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 370,
+      "symbol": "src/requests/sessions.py::SessionRedirectMixin._validate_header_part"
+    },
+    {
+      "end": 332,
+      "kind": "method",
+      "line": 309,
+      "name": "create_cookie",
+      "path": "src/requests/sessions.py",
+      "qualname": "SessionRedirectMixin.create_cookie",
+      "query_id": "requests-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 309,
+      "symbol": "src/requests/sessions.py::SessionRedirectMixin.create_cookie"
+    },
+    {
+      "end": 184,
+      "kind": "method",
+      "line": 154,
+      "name": "stream_decode_response_unicode",
+      "path": "src/requests/sessions.py",
+      "qualname": "SessionRedirectMixin.stream_decode_response_unicode",
+      "query_id": "requests-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 154,
+      "symbol": "src/requests/sessions.py::SessionRedirectMixin.stream_decode_response_unicode"
+    },
+    {
+      "end": 557,
+      "kind": "function",
+      "line": 531,
+      "name": "get_unicode_from_response",
+      "path": "src/requests/cookies.py",
+      "qualname": "get_unicode_from_response",
+      "query_id": "requests-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 531,
+      "symbol": "src/requests/cookies.py::get_unicode_from_response"
+    },
+    {
+      "end": 203,
+      "kind": "function",
+      "line": 200,
+      "name": "doc",
+      "path": "src/requests/auth.py",
+      "qualname": "HTTPDigestAuth.build_digest_header.doc",
+      "query_id": "requests-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 200,
+      "symbol": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.doc"
+    },
+    {
+      "end": 882,
+      "kind": "function",
+      "line": 873,
+      "name": "md5_utf8",
+      "path": "src/requests/utils.py",
+      "qualname": "md5_utf8",
+      "query_id": "requests-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 873,
+      "symbol": "src/requests/utils.py::md5_utf8"
+    },
+    {
+      "end": 58,
+      "kind": "method",
+      "line": 57,
+      "name": "default_headers",
+      "path": "src/requests/cookies.py",
+      "qualname": "MockRequest.default_headers",
+      "query_id": "requests-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 57,
+      "symbol": "src/requests/cookies.py::MockRequest.default_headers"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 1,
+    "its class has a base outside the repository": 1,
+    "its name is defined": 15,
+    "nested in, or around, a chosen function": 3,
+    "pyright gave no edits": 2,
+    "pyright's rename leaves the old name": 3
+  },
+  "repo": "requests",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 1,
+    "passed": 630,
+    "skipped": 4
+  },
+  "tests_original": {
+    "failed": 1,
+    "passed": 630,
+    "skipped": 4
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "src/attr/_moved__make_order.py::_make_order",
+      "old": "src/attr/_make.py::_make_order"
+    },
+    {
+      "new": "src/attr/_moved__generate_unique_filename.py::_generate_unique_filename",
+      "old": "src/attr/_make.py::_generate_unique_filename"
+    },
+    {
+      "new": "src/attr/_moved_fields_dict.py::fields_dict",
+      "old": "src/attr/_make.py::fields_dict"
+    },
+    {
+      "new": "src/attr/_moved__default_init_alias_for.py::_default_init_alias_for",
+      "old": "src/attr/_make.py::_default_init_alias_for"
+    },
+    {
+      "new": "src/attr/_moved__setattr.py::_setattr",
+      "old": "src/attr/_make.py::_setattr"
+    },
+    {
+      "new": "src/attr/_moved_field.py::field",
+      "old": "src/attr/_next_gen.py::field"
+    },
+    {
+      "new": "src/attr/_moved_assoc.py::assoc",
+      "old": "src/attr/_funcs.py::assoc"
+    },
+    {
+      "new": "src/attr/_moved__determine_attrs_eq_order.py::_determine_attrs_eq_order",
+      "old": "src/attr/_make.py::_determine_attrs_eq_order"
+    },
+    {
+      "new": "src/attr/_moved_resolve_types.py::resolve_types",
+      "old": "src/attr/_funcs.py::resolve_types"
+    },
+    {
+      "new": "src/attr/_moved_fields.py::fields",
+      "old": "src/attr/_make.py::fields"
+    },
+    {
+      "new": "src/attr/_moved_has.py::has",
+      "old": "src/attr/_funcs.py::has"
+    },
+    {
+      "new": "src/attr/_moved__determine_attrib_eq_order.py::_determine_attrib_eq_order",
+      "old": "src/attr/_make.py::_determine_attrib_eq_order"
+    }
+  ],
+  "commit": "89350d09c3756e115917cf5c472cdb1313a239fd",
+  "kept": true,
+  "mutation": "move",
+  "queries": [
+    {
+      "end": 57,
+      "kind": "function",
+      "line": 4,
+      "name": "_make_order",
+      "path": "src/attr/_moved__make_order.py",
+      "qualname": "_make_order",
+      "query_id": "attrs-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 4,
+      "symbol": "src/attr/_moved__make_order.py::_make_order"
+    },
+    {
+      "end": 11,
+      "kind": "function",
+      "line": 4,
+      "name": "_generate_unique_filename",
+      "path": "src/attr/_moved__generate_unique_filename.py",
+      "qualname": "_generate_unique_filename",
+      "query_id": "attrs-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 4,
+      "symbol": "src/attr/_moved__generate_unique_filename.py::_generate_unique_filename"
+    },
+    {
+      "end": 36,
+      "kind": "function",
+      "line": 10,
+      "name": "fields_dict",
+      "path": "src/attr/_moved_fields_dict.py",
+      "qualname": "fields_dict",
+      "query_id": "attrs-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 10,
+      "symbol": "src/attr/_moved_fields_dict.py::fields_dict"
+    },
+    {
+      "end": 12,
+      "kind": "function",
+      "line": 4,
+      "name": "_default_init_alias_for",
+      "path": "src/attr/_moved__default_init_alias_for.py",
+      "qualname": "_default_init_alias_for",
+      "query_id": "attrs-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 4,
+      "symbol": "src/attr/_moved__default_init_alias_for.py::_default_init_alias_for"
+    },
+    {
+      "end": 8,
+      "kind": "function",
+      "line": 4,
+      "name": "_setattr",
+      "path": "src/attr/_moved__setattr.py",
+      "qualname": "_setattr",
+      "query_id": "attrs-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 4,
+      "symbol": "src/attr/_moved__setattr.py::_setattr"
+    },
+    {
+      "end": 200,
+      "kind": "function",
+      "line": 10,
+      "name": "field",
+      "path": "src/attr/_moved_field.py",
+      "qualname": "field",
+      "query_id": "attrs-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 10,
+      "symbol": "src/attr/_moved_field.py::field"
+    },
+    {
+      "end": 47,
+      "kind": "function",
+      "line": 5,
+      "name": "assoc",
+      "path": "src/attr/_moved_assoc.py",
+      "qualname": "assoc",
+      "query_id": "attrs-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 5,
+      "symbol": "src/attr/_moved_assoc.py::assoc"
+    },
+    {
+      "end": 29,
+      "kind": "function",
+      "line": 4,
+      "name": "_determine_attrs_eq_order",
+      "path": "src/attr/_moved__determine_attrs_eq_order.py",
+      "qualname": "_determine_attrs_eq_order",
+      "query_id": "attrs-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 4,
+      "symbol": "src/attr/_moved__determine_attrs_eq_order.py::_determine_attrs_eq_order"
+    },
+    {
+      "end": 74,
+      "kind": "function",
+      "line": 4,
+      "name": "resolve_types",
+      "path": "src/attr/_moved_resolve_types.py",
+      "qualname": "resolve_types",
+      "query_id": "attrs-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 4,
+      "symbol": "src/attr/_moved_resolve_types.py::resolve_types"
+    },
+    {
+      "end": 66,
+      "kind": "function",
+      "line": 18,
+      "name": "fields",
+      "path": "src/attr/_moved_fields.py",
+      "qualname": "fields",
+      "query_id": "attrs-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 18,
+      "symbol": "src/attr/_moved_fields.py::fields"
+    },
+    {
+      "end": 29,
+      "kind": "function",
+      "line": 4,
+      "name": "has",
+      "path": "src/attr/_moved_has.py",
+      "qualname": "has",
+      "query_id": "attrs-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 4,
+      "symbol": "src/attr/_moved_has.py::has"
+    },
+    {
+      "end": 44,
+      "kind": "function",
+      "line": 4,
+      "name": "_determine_attrib_eq_order",
+      "path": "src/attr/_moved__determine_attrib_eq_order.py",
+      "qualname": "_determine_attrib_eq_order",
+      "query_id": "attrs-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 4,
+      "symbol": "src/attr/_moved__determine_attrib_eq_order.py::_determine_attrib_eq_order"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 1,
+    "defined more than once": 1,
+    "its module has a stub": 13,
+    "its name is defined": 11,
+    "nested in, or around, a chosen function": 1,
+    "not a module-level function": 19,
+    "uses `global`": 1,
+    "uses other names of its module": 12
+  },
+  "repo": "attrs",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 1425,
+    "skipped": 7
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 1425,
+    "skipped": 7
+  }
+}

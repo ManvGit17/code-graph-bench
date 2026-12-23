@@ -1,0 +1,408 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "httpx/_models.py::encode_html",
+      "old": "httpx/_models.py::_normalize_header_key"
+    },
+    {
+      "new": "httpx/_models.py::Response.map_httpcore_exceptions",
+      "old": "httpx/_models.py::Response.aiter_bytes"
+    },
+    {
+      "new": "httpx/_auth.py::DigestAuth._parse_content_type_charset",
+      "old": "httpx/_auth.py::DigestAuth._get_header_value"
+    },
+    {
+      "new": "httpx/_content.py::is_ipv4_hostname",
+      "old": "httpx/_content.py::encode_response"
+    },
+    {
+      "new": "httpx/_client.py::BaseClient.encode_host",
+      "old": "httpx/_client.py::BaseClient._get_proxy_map"
+    },
+    {
+      "new": "httpx/_main.py::unquote",
+      "old": "httpx/_main.py::format_certificate"
+    },
+    {
+      "new": "httpx/_multipart.py::encode_text",
+      "old": "httpx/_multipart.py::_format_form_param"
+    },
+    {
+      "new": "httpx/_main.py::is_running_trio",
+      "old": "httpx/_main.py::print_response_headers"
+    },
+    {
+      "new": "httpx/_utils.py::validate_path",
+      "old": "httpx/_utils.py::peek_filelike_length"
+    },
+    {
+      "new": "httpx/_client.py::BaseClient.format_certificate",
+      "old": "httpx/_client.py::BaseClient._redirect_url"
+    },
+    {
+      "new": "httpx/_models.py::get_environment_proxies",
+      "old": "httpx/_models.py::_obfuscate_sensitive_headers"
+    },
+    {
+      "new": "httpx/_content.py::print_response",
+      "old": "httpx/_content.py::encode_html"
+    },
+    {
+      "new": "httpx/_content.py::_port_or_default",
+      "old": "httpx/_content.py::encode_multipart_data"
+    },
+    {
+      "new": "httpx/_content.py::quote",
+      "old": "httpx/_content.py::encode_json"
+    },
+    {
+      "new": "httpx/_client.py::encode_request",
+      "old": "httpx/_client.py::_same_origin"
+    },
+    {
+      "new": "httpx/_content.py::create_event",
+      "old": "httpx/_content.py::encode_content"
+    },
+    {
+      "new": "httpx/_models.py::Response.encode_urlencoded_data",
+      "old": "httpx/_models.py::Response.aiter_raw"
+    },
+    {
+      "new": "httpx/_urlparse.py::_parse_header_links",
+      "old": "httpx/_urlparse.py::normalize_path"
+    },
+    {
+      "new": "httpx/_multipart.py::MultipartStream.encode_multipart_data",
+      "old": "httpx/_multipart.py::MultipartStream.iter_chunks"
+    },
+    {
+      "new": "httpx/_urlparse.py::is_ipv6_hostname",
+      "old": "httpx/_urlparse.py::normalize_port"
+    }
+  ],
+  "commit": "e347fb5e93b91f7cf63a575f595f33db8d90fe20",
+  "kept": true,
+  "mutation": "rename-collision",
+  "queries": [
+    {
+      "end": 71,
+      "kind": "function",
+      "line": 67,
+      "name": "encode_html",
+      "path": "httpx/_models.py",
+      "qualname": "encode_html",
+      "query_id": "httpx-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 67,
+      "symbol": "httpx/_models.py::encode_html"
+    },
+    {
+      "end": 1005,
+      "kind": "method",
+      "line": 982,
+      "name": "map_httpcore_exceptions",
+      "path": "httpx/_models.py",
+      "qualname": "Response.map_httpcore_exceptions",
+      "query_id": "httpx-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 982,
+      "symbol": "httpx/_models.py::Response.map_httpcore_exceptions"
+    },
+    {
+      "end": 327,
+      "kind": "method",
+      "line": 311,
+      "name": "_parse_content_type_charset",
+      "path": "httpx/_auth.py",
+      "qualname": "DigestAuth._parse_content_type_charset",
+      "query_id": "httpx-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 311,
+      "symbol": "httpx/_auth.py::DigestAuth._parse_content_type_charset"
+    },
+    {
+      "end": 240,
+      "kind": "function",
+      "line": 221,
+      "name": "is_ipv4_hostname",
+      "path": "httpx/_content.py",
+      "qualname": "is_ipv4_hostname",
+      "query_id": "httpx-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 221,
+      "symbol": "httpx/_content.py::is_ipv4_hostname"
+    },
+    {
+      "end": 251,
+      "kind": "method",
+      "line": 239,
+      "name": "encode_host",
+      "path": "httpx/_client.py",
+      "qualname": "BaseClient.encode_host",
+      "query_id": "httpx-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 239,
+      "symbol": "httpx/_client.py::BaseClient.encode_host"
+    },
+    {
+      "end": 209,
+      "kind": "function",
+      "line": 194,
+      "name": "unquote",
+      "path": "httpx/_main.py",
+      "qualname": "unquote",
+      "query_id": "httpx-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 194,
+      "symbol": "httpx/_main.py::unquote"
+    },
+    {
+      "end": 42,
+      "kind": "function",
+      "line": 33,
+      "name": "encode_text",
+      "path": "httpx/_multipart.py",
+      "qualname": "encode_text",
+      "query_id": "httpx-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 33,
+      "symbol": "httpx/_multipart.py::encode_text"
+    },
+    {
+      "end": 167,
+      "kind": "function",
+      "line": 156,
+      "name": "is_running_trio",
+      "path": "httpx/_main.py",
+      "qualname": "is_running_trio",
+      "query_id": "httpx-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 156,
+      "symbol": "httpx/_main.py::is_running_trio"
+    },
+    {
+      "end": 117,
+      "kind": "function",
+      "line": 95,
+      "name": "validate_path",
+      "path": "httpx/_utils.py",
+      "qualname": "validate_path",
+      "query_id": "httpx-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 95,
+      "symbol": "httpx/_utils.py::validate_path"
+    },
+    {
+      "end": 544,
+      "kind": "method",
+      "line": 517,
+      "name": "format_certificate",
+      "path": "httpx/_client.py",
+      "qualname": "BaseClient.format_certificate",
+      "query_id": "httpx-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 517,
+      "symbol": "httpx/_client.py::BaseClient.format_certificate"
+    },
+    {
+      "end": 136,
+      "kind": "function",
+      "line": 130,
+      "name": "get_environment_proxies",
+      "path": "httpx/_models.py",
+      "qualname": "get_environment_proxies",
+      "query_id": "httpx-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 130,
+      "symbol": "httpx/_models.py::get_environment_proxies"
+    },
+    {
+      "end": 173,
+      "kind": "function",
+      "line": 168,
+      "name": "print_response",
+      "path": "httpx/_content.py",
+      "qualname": "print_response",
+      "query_id": "httpx-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 168,
+      "symbol": "httpx/_content.py::print_response"
+    },
+    {
+      "end": 157,
+      "kind": "function",
+      "line": 152,
+      "name": "_port_or_default",
+      "path": "httpx/_content.py",
+      "qualname": "_port_or_default",
+      "query_id": "httpx-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 152,
+      "symbol": "httpx/_content.py::_port_or_default"
+    },
+    {
+      "end": 183,
+      "kind": "function",
+      "line": 176,
+      "name": "quote",
+      "path": "httpx/_content.py",
+      "qualname": "quote",
+      "query_id": "httpx-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 176,
+      "symbol": "httpx/_content.py::quote"
+    },
+    {
+      "end": 91,
+      "kind": "function",
+      "line": 83,
+      "name": "encode_request",
+      "path": "httpx/_client.py",
+      "qualname": "encode_request",
+      "query_id": "httpx-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 83,
+      "symbol": "httpx/_client.py::encode_request"
+    },
+    {
+      "end": 133,
+      "kind": "function",
+      "line": 107,
+      "name": "create_event",
+      "path": "httpx/_content.py",
+      "qualname": "create_event",
+      "query_id": "httpx-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 107,
+      "symbol": "httpx/_content.py::create_event"
+    },
+    {
+      "end": 1063,
+      "kind": "method",
+      "line": 1037,
+      "name": "encode_urlencoded_data",
+      "path": "httpx/_models.py",
+      "qualname": "Response.encode_urlencoded_data",
+      "query_id": "httpx-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 1037,
+      "symbol": "httpx/_models.py::Response.encode_urlencoded_data"
+    },
+    {
+      "end": 475,
+      "kind": "function",
+      "line": 447,
+      "name": "_parse_header_links",
+      "path": "httpx/_urlparse.py",
+      "qualname": "_parse_header_links",
+      "query_id": "httpx-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 447,
+      "symbol": "httpx/_urlparse.py::_parse_header_links"
+    },
+    {
+      "end": 263,
+      "kind": "method",
+      "line": 258,
+      "name": "encode_multipart_data",
+      "path": "httpx/_multipart.py",
+      "qualname": "MultipartStream.encode_multipart_data",
+      "query_id": "httpx-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 258,
+      "symbol": "httpx/_multipart.py::MultipartStream.encode_multipart_data"
+    },
+    {
+      "end": 419,
+      "kind": "function",
+      "line": 395,
+      "name": "is_ipv6_hostname",
+      "path": "httpx/_urlparse.py",
+      "qualname": "is_ipv6_hostname",
+      "query_id": "httpx-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "httpx",
+      "start": 395,
+      "symbol": "httpx/_urlparse.py::is_ipv6_hostname"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 1,
+    "its class has a base outside the repository": 1,
+    "its name is defined": 28,
+    "pyright's rename leaves the old name": 1
+  },
+  "repo": "httpx",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 2,
+    "passed": 1415,
+    "skipped": 1
+  },
+  "tests_original": {
+    "failed": 2,
+    "passed": 1415,
+    "skipped": 1
+  }
+}

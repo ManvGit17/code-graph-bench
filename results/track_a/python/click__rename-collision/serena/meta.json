@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "click__rename-collision",
+    "--tool",
+    "serena"
+  ],
+  "finished": "2026-12-20T03:50:41+00:00",
+  "index": {
+    "output": "Generated project with language servers {python} at D:\\cgb-data\\work\\track_a\\serena\\click__rename-collision\\click__rename-collision\\.serena\\project.yml.\nIndexing project...\nIndexing symbols in Project[root='D:\\\\cgb-data\\\\work\\\\track_a\\\\serena\\\\click__rename-collision\\\\click__rename-collision', name=click__rename-collision] \u2026\nIndexed files per language: python=91\n\nIndexing:   0%|          | 0/91 [00:00<?, ?it/s]\nIndexing:   1%|          | 1/91 [00:00<00:09,  9.96it/s]\nIndexing:   4%|\u258d         | 4/91 [00:00<00:04, 20.28it/s]\nIndexing:   9%|\u2589         | 8/91 [00:00<00:02, 28.24it/s]\nIndexing:  13%|\u2588\u258e        | 12/91 [00:00<00:02, 31.56it/s]\nIndexing:  18%|\u2588\u258a        | 16/91 [00:00<00:02, 26.71it/s]\nIndexing:  24%|\u2588\u2588\u258d       | 22/91 [00:00<00:02, 34.22it/s]\nIndexing:  30%|\u2588\u2588\u2589       | 27/91 [00:00<00:01, 37.60it/s]\nIndexing:  38%|\u2588\u2588\u2588\u258a      | 35/91 [00:00<00:01, 47.62it/s]\nIndexing:  47%|\u2588\u2588\u2588\u2588\u258b     | 43/91 [00:01<00:00, 55.23it/s]\nIndexing:  55%|\u2588\u2588\u2588\u2588\u2588\u258d    | 50/91 [00:01<00:00, 59.03it/s]\nIndexing:  63%|\u2588\u2588\u2588\u2588\u2588\u2588\u258e   | 57/91 [00:01<00:00, 53.96it/s]\nIndexing:  96%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c| 87/91 [00:01<00:00, 117.38it/s]\nIndexing: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 91/91 [00:01<00:00, 63.84it/s] \n"
+  },
+  "index_seconds": 9.6,
+  "peak_memory_mb": 550,
+  "queries_sha256": "b7a1eb494f2e23f9fdec6636e789f7e09513a8018cdc5ff3fa75ed9f75be3028",
+  "raw_published": true,
+  "raw_sha256": "d61a3b8249dee427e53d33f0a2143546e905366dae22c7d9c6bf7966fccc20bd",
+  "repo": "click__rename-collision",
+  "started": "2026-12-20T03:50:27+00:00",
+  "tool": "serena",
+  "wall_seconds": 13.7
+}

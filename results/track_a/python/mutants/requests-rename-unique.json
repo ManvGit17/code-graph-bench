@@ -1,0 +1,407 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "src/requests/utils.py::proxy_bypass_registry_zq20",
+      "old": "src/requests/utils.py::proxy_bypass_registry"
+    },
+    {
+      "new": "src/requests/sessions.py::merge_hooks_zq21",
+      "old": "src/requests/sessions.py::merge_hooks"
+    },
+    {
+      "new": "src/requests/utils.py::iter_slices_zq22",
+      "old": "src/requests/utils.py::iter_slices"
+    },
+    {
+      "new": "src/requests/cookies.py::merge_cookies_zq23",
+      "old": "src/requests/cookies.py::merge_cookies"
+    },
+    {
+      "new": "src/requests/utils.py::resolve_proxies_zq24",
+      "old": "src/requests/utils.py::resolve_proxies"
+    },
+    {
+      "new": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.KD_zq25",
+      "old": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.KD"
+    },
+    {
+      "new": "src/requests/_types.py::has_read_zq26",
+      "old": "src/requests/_types.py::has_read"
+    },
+    {
+      "new": "src/requests/utils.py::get_encoding_from_headers_zq27",
+      "old": "src/requests/utils.py::get_encoding_from_headers"
+    },
+    {
+      "new": "src/requests/models.py::PreparedRequest.prepare_method_zq28",
+      "old": "src/requests/models.py::PreparedRequest.prepare_method"
+    },
+    {
+      "new": "src/requests/hooks.py::default_hooks_zq29",
+      "old": "src/requests/hooks.py::default_hooks"
+    },
+    {
+      "new": "src/requests/_internal_utils.py::unicode_is_ascii_zq30",
+      "old": "src/requests/_internal_utils.py::unicode_is_ascii"
+    },
+    {
+      "new": "src/requests/utils.py::to_key_val_list_zq31",
+      "old": "src/requests/utils.py::to_key_val_list"
+    },
+    {
+      "new": "src/requests/adapters.py::HTTPAdapter.proxy_manager_for_zq32",
+      "old": "src/requests/adapters.py::HTTPAdapter.proxy_manager_for"
+    },
+    {
+      "new": "src/requests/models.py::Response.iter_content.generate_zq33",
+      "old": "src/requests/models.py::Response.iter_content.generate"
+    },
+    {
+      "new": "src/requests/utils.py::default_headers_zq34",
+      "old": "src/requests/utils.py::default_headers"
+    },
+    {
+      "new": "src/requests/utils.py::prepend_scheme_if_needed_zq35",
+      "old": "src/requests/utils.py::prepend_scheme_if_needed"
+    },
+    {
+      "new": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.sha256_utf8_zq36",
+      "old": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.sha256_utf8"
+    },
+    {
+      "new": "src/requests/models.py::RequestEncodingMixin._encode_files_zq37",
+      "old": "src/requests/models.py::RequestEncodingMixin._encode_files"
+    },
+    {
+      "new": "src/requests/adapters.py::_urllib3_request_context_zq38",
+      "old": "src/requests/adapters.py::_urllib3_request_context"
+    },
+    {
+      "new": "src/requests/cookies.py::remove_cookie_by_name_zq39",
+      "old": "src/requests/cookies.py::remove_cookie_by_name"
+    }
+  ],
+  "commit": "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60",
+  "kept": true,
+  "mutation": "rename-unique",
+  "queries": [
+    {
+      "end": 135,
+      "kind": "function",
+      "line": 99,
+      "name": "proxy_bypass_registry_zq20",
+      "path": "src/requests/utils.py",
+      "qualname": "proxy_bypass_registry_zq20",
+      "query_id": "requests-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 99,
+      "symbol": "src/requests/utils.py::proxy_bypass_registry_zq20"
+    },
+    {
+      "end": 124,
+      "kind": "function",
+      "line": 108,
+      "name": "merge_hooks_zq21",
+      "path": "src/requests/sessions.py",
+      "qualname": "merge_hooks_zq21",
+      "query_id": "requests-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 108,
+      "symbol": "src/requests/sessions.py::merge_hooks_zq21"
+    },
+    {
+      "end": 630,
+      "kind": "function",
+      "line": 614,
+      "name": "iter_slices_zq22",
+      "path": "src/requests/utils.py",
+      "qualname": "iter_slices_zq22",
+      "query_id": "requests-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 613,
+      "symbol": "src/requests/utils.py::iter_slices_zq22"
+    },
+    {
+      "end": 625,
+      "kind": "function",
+      "line": 604,
+      "name": "merge_cookies_zq23",
+      "path": "src/requests/cookies.py",
+      "qualname": "merge_cookies_zq23",
+      "query_id": "requests-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 604,
+      "symbol": "src/requests/cookies.py::merge_cookies_zq23"
+    },
+    {
+      "end": 939,
+      "kind": "function",
+      "line": 911,
+      "name": "resolve_proxies_zq24",
+      "path": "src/requests/utils.py",
+      "qualname": "resolve_proxies_zq24",
+      "query_id": "requests-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 911,
+      "symbol": "src/requests/utils.py::resolve_proxies_zq24"
+    },
+    {
+      "end": 211,
+      "kind": "function",
+      "line": 210,
+      "name": "KD_zq25",
+      "path": "src/requests/auth.py",
+      "qualname": "HTTPDigestAuth.build_digest_header.KD_zq25",
+      "query_id": "requests-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 210,
+      "symbol": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.KD_zq25"
+    },
+    {
+      "end": 34,
+      "kind": "function",
+      "line": 32,
+      "name": "has_read_zq26",
+      "path": "src/requests/_types.py",
+      "qualname": "has_read_zq26",
+      "query_id": "requests-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 32,
+      "symbol": "src/requests/_types.py::has_read_zq26"
+    },
+    {
+      "end": 591,
+      "kind": "function",
+      "line": 569,
+      "name": "get_encoding_from_headers_zq27",
+      "path": "src/requests/utils.py",
+      "qualname": "get_encoding_from_headers_zq27",
+      "query_id": "requests-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 569,
+      "symbol": "src/requests/utils.py::get_encoding_from_headers_zq27"
+    },
+    {
+      "end": 471,
+      "kind": "method",
+      "line": 467,
+      "name": "prepare_method_zq28",
+      "path": "src/requests/models.py",
+      "qualname": "PreparedRequest.prepare_method_zq28",
+      "query_id": "requests-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 467,
+      "symbol": "src/requests/models.py::PreparedRequest.prepare_method_zq28"
+    },
+    {
+      "end": 26,
+      "kind": "function",
+      "line": 25,
+      "name": "default_hooks_zq29",
+      "path": "src/requests/hooks.py",
+      "qualname": "default_hooks_zq29",
+      "query_id": "requests-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 25,
+      "symbol": "src/requests/hooks.py::default_hooks_zq29"
+    },
+    {
+      "end": 51,
+      "kind": "function",
+      "line": 39,
+      "name": "unicode_is_ascii_zq30",
+      "path": "src/requests/_internal_utils.py",
+      "qualname": "unicode_is_ascii_zq30",
+      "query_id": "requests-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 39,
+      "symbol": "src/requests/_internal_utils.py::unicode_is_ascii_zq30"
+    },
+    {
+      "end": 404,
+      "kind": "function",
+      "line": 371,
+      "name": "to_key_val_list_zq31",
+      "path": "src/requests/utils.py",
+      "qualname": "to_key_val_list_zq31",
+      "query_id": "requests-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 370,
+      "symbol": "src/requests/utils.py::to_key_val_list_zq31"
+    },
+    {
+      "end": 305,
+      "kind": "method",
+      "line": 269,
+      "name": "proxy_manager_for_zq32",
+      "path": "src/requests/adapters.py",
+      "qualname": "HTTPAdapter.proxy_manager_for_zq32",
+      "query_id": "requests-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 269,
+      "symbol": "src/requests/adapters.py::HTTPAdapter.proxy_manager_for_zq32"
+    },
+    {
+      "end": 956,
+      "kind": "function",
+      "line": 935,
+      "name": "generate_zq33",
+      "path": "src/requests/models.py",
+      "qualname": "Response.iter_content.generate_zq33",
+      "query_id": "requests-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 935,
+      "symbol": "src/requests/models.py::Response.iter_content.generate_zq33"
+    },
+    {
+      "end": 962,
+      "kind": "function",
+      "line": 951,
+      "name": "default_headers_zq34",
+      "path": "src/requests/utils.py",
+      "qualname": "default_headers_zq34",
+      "query_id": "requests-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 951,
+      "symbol": "src/requests/utils.py::default_headers_zq34"
+    },
+    {
+      "end": 1067,
+      "kind": "function",
+      "line": 1040,
+      "name": "prepend_scheme_if_needed_zq35",
+      "path": "src/requests/utils.py",
+      "qualname": "prepend_scheme_if_needed_zq35",
+      "query_id": "requests-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 1040,
+      "symbol": "src/requests/utils.py::prepend_scheme_if_needed_zq35"
+    },
+    {
+      "end": 195,
+      "kind": "function",
+      "line": 192,
+      "name": "sha256_utf8_zq36",
+      "path": "src/requests/auth.py",
+      "qualname": "HTTPDigestAuth.build_digest_header.sha256_utf8_zq36",
+      "query_id": "requests-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 192,
+      "symbol": "src/requests/auth.py::HTTPDigestAuth.build_digest_header.sha256_utf8_zq36"
+    },
+    {
+      "end": 251,
+      "kind": "method",
+      "line": 183,
+      "name": "_encode_files_zq37",
+      "path": "src/requests/models.py",
+      "qualname": "RequestEncodingMixin._encode_files_zq37",
+      "query_id": "requests-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 182,
+      "symbol": "src/requests/models.py::RequestEncodingMixin._encode_files_zq37"
+    },
+    {
+      "end": 119,
+      "kind": "function",
+      "line": 85,
+      "name": "_urllib3_request_context_zq38",
+      "path": "src/requests/adapters.py",
+      "qualname": "_urllib3_request_context_zq38",
+      "query_id": "requests-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 85,
+      "symbol": "src/requests/adapters.py::_urllib3_request_context_zq38"
+    },
+    {
+      "end": 182,
+      "kind": "function",
+      "line": 164,
+      "name": "remove_cookie_by_name_zq39",
+      "path": "src/requests/cookies.py",
+      "qualname": "remove_cookie_by_name_zq39",
+      "query_id": "requests-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 164,
+      "symbol": "src/requests/cookies.py::remove_cookie_by_name_zq39"
+    }
+  ],
+  "refused": {
+    "its class has a base outside the repository": 1,
+    "its name is defined": 7,
+    "pyright gave no edits": 1
+  },
+  "repo": "requests",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 1,
+    "passed": 630,
+    "skipped": 4
+  },
+  "tests_original": {
+    "failed": 1,
+    "passed": 630,
+    "skipped": 4
+  }
+}

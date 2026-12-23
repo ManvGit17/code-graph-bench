@@ -1,0 +1,410 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "src/requests/_moved_set_environ.py::set_environ",
+      "old": "src/requests/utils.py::set_environ"
+    },
+    {
+      "new": "src/requests/_moved__copy_cookie_jar.py::_copy_cookie_jar",
+      "old": "src/requests/cookies.py::_copy_cookie_jar"
+    },
+    {
+      "new": "src/requests/_moved_create_cookie.py::create_cookie",
+      "old": "src/requests/cookies.py::create_cookie"
+    },
+    {
+      "new": "src/requests/_moved_urldefragauth.py::urldefragauth",
+      "old": "src/requests/utils.py::urldefragauth"
+    },
+    {
+      "new": "src/requests/_moved_add_dict_to_cookiejar.py::add_dict_to_cookiejar",
+      "old": "src/requests/utils.py::add_dict_to_cookiejar"
+    },
+    {
+      "new": "src/requests/_moved_get_encodings_from_content.py::get_encodings_from_content",
+      "old": "src/requests/utils.py::get_encodings_from_content"
+    },
+    {
+      "new": "src/requests/_moved_select_proxy.py::select_proxy",
+      "old": "src/requests/utils.py::select_proxy"
+    },
+    {
+      "new": "src/requests/_moved_merge_setting.py::merge_setting",
+      "old": "src/requests/sessions.py::merge_setting"
+    },
+    {
+      "new": "src/requests/_moved_default_user_agent.py::default_user_agent",
+      "old": "src/requests/utils.py::default_user_agent"
+    },
+    {
+      "new": "src/requests/_moved_dotted_netmask.py::dotted_netmask",
+      "old": "src/requests/utils.py::dotted_netmask"
+    },
+    {
+      "new": "src/requests/_moved_stream_decode_response_unicode.py::stream_decode_response_unicode",
+      "old": "src/requests/utils.py::stream_decode_response_unicode"
+    },
+    {
+      "new": "src/requests/_moved__parse_content_type_header.py::_parse_content_type_header",
+      "old": "src/requests/utils.py::_parse_content_type_header"
+    },
+    {
+      "new": "src/requests/_moved_guess_filename.py::guess_filename",
+      "old": "src/requests/utils.py::guess_filename"
+    },
+    {
+      "new": "src/requests/_moved_is_ipv4_address.py::is_ipv4_address",
+      "old": "src/requests/utils.py::is_ipv4_address"
+    },
+    {
+      "new": "src/requests/_moved_to_native_string.py::to_native_string",
+      "old": "src/requests/_internal_utils.py::to_native_string"
+    },
+    {
+      "new": "src/requests/_moved_parse_header_links.py::parse_header_links",
+      "old": "src/requests/utils.py::parse_header_links"
+    },
+    {
+      "new": "src/requests/_moved_get_auth_from_url.py::get_auth_from_url",
+      "old": "src/requests/utils.py::get_auth_from_url"
+    },
+    {
+      "new": "src/requests/_moved__validate_header_part.py::_validate_header_part",
+      "old": "src/requests/utils.py::_validate_header_part"
+    },
+    {
+      "new": "src/requests/_moved_extract_zipped_paths.py::extract_zipped_paths",
+      "old": "src/requests/utils.py::extract_zipped_paths"
+    },
+    {
+      "new": "src/requests/_moved__basic_auth_str.py::_basic_auth_str",
+      "old": "src/requests/auth.py::_basic_auth_str"
+    }
+  ],
+  "commit": "611c6162cbc4ac2020a2f91c7cfa4f3abf9bbb60",
+  "kept": true,
+  "mutation": "move",
+  "queries": [
+    {
+      "end": 27,
+      "kind": "function",
+      "line": 8,
+      "name": "set_environ",
+      "path": "src/requests/_moved_set_environ.py",
+      "qualname": "set_environ",
+      "query_id": "requests-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 7,
+      "symbol": "src/requests/_moved_set_environ.py::set_environ"
+    },
+    {
+      "end": 18,
+      "kind": "function",
+      "line": 6,
+      "name": "_copy_cookie_jar",
+      "path": "src/requests/_moved__copy_cookie_jar.py",
+      "qualname": "_copy_cookie_jar",
+      "query_id": "requests-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 6,
+      "symbol": "src/requests/_moved__copy_cookie_jar.py::_copy_cookie_jar"
+    },
+    {
+      "end": 41,
+      "kind": "function",
+      "line": 7,
+      "name": "create_cookie",
+      "path": "src/requests/_moved_create_cookie.py",
+      "qualname": "create_cookie",
+      "query_id": "requests-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 7,
+      "symbol": "src/requests/_moved_create_cookie.py::create_cookie"
+    },
+    {
+      "end": 33,
+      "kind": "function",
+      "line": 19,
+      "name": "urldefragauth",
+      "path": "src/requests/_moved_urldefragauth.py",
+      "qualname": "urldefragauth",
+      "query_id": "requests-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 19,
+      "symbol": "src/requests/_moved_urldefragauth.py::urldefragauth"
+    },
+    {
+      "end": 27,
+      "kind": "function",
+      "line": 19,
+      "name": "add_dict_to_cookiejar",
+      "path": "src/requests/_moved_add_dict_to_cookiejar.py",
+      "qualname": "add_dict_to_cookiejar",
+      "query_id": "requests-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 19,
+      "symbol": "src/requests/_moved_add_dict_to_cookiejar.py::add_dict_to_cookiejar"
+    },
+    {
+      "end": 28,
+      "kind": "function",
+      "line": 6,
+      "name": "get_encodings_from_content",
+      "path": "src/requests/_moved_get_encodings_from_content.py",
+      "qualname": "get_encodings_from_content",
+      "query_id": "requests-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 6,
+      "symbol": "src/requests/_moved_get_encodings_from_content.py::get_encodings_from_content"
+    },
+    {
+      "end": 42,
+      "kind": "function",
+      "line": 19,
+      "name": "select_proxy",
+      "path": "src/requests/_moved_select_proxy.py",
+      "qualname": "select_proxy",
+      "query_id": "requests-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 19,
+      "symbol": "src/requests/_moved_select_proxy.py::select_proxy"
+    },
+    {
+      "end": 48,
+      "kind": "function",
+      "line": 19,
+      "name": "merge_setting",
+      "path": "src/requests/_moved_merge_setting.py",
+      "qualname": "merge_setting",
+      "query_id": "requests-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 19,
+      "symbol": "src/requests/_moved_merge_setting.py::merge_setting"
+    },
+    {
+      "end": 11,
+      "kind": "function",
+      "line": 5,
+      "name": "default_user_agent",
+      "path": "src/requests/_moved_default_user_agent.py",
+      "qualname": "default_user_agent",
+      "query_id": "requests-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 5,
+      "symbol": "src/requests/_moved_default_user_agent.py::default_user_agent"
+    },
+    {
+      "end": 14,
+      "kind": "function",
+      "line": 6,
+      "name": "dotted_netmask",
+      "path": "src/requests/_moved_dotted_netmask.py",
+      "qualname": "dotted_netmask",
+      "query_id": "requests-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 6,
+      "symbol": "src/requests/_moved_dotted_netmask.py::dotted_netmask"
+    },
+    {
+      "end": 36,
+      "kind": "function",
+      "line": 20,
+      "name": "stream_decode_response_unicode",
+      "path": "src/requests/_moved_stream_decode_response_unicode.py",
+      "qualname": "stream_decode_response_unicode",
+      "query_id": "requests-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 20,
+      "symbol": "src/requests/_moved_stream_decode_response_unicode.py::stream_decode_response_unicode"
+    },
+    {
+      "end": 31,
+      "kind": "function",
+      "line": 12,
+      "name": "_parse_content_type_header",
+      "path": "src/requests/_moved__parse_content_type_header.py",
+      "qualname": "_parse_content_type_header",
+      "query_id": "requests-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 12,
+      "symbol": "src/requests/_moved__parse_content_type_header.py::_parse_content_type_header"
+    },
+    {
+      "end": 17,
+      "kind": "function",
+      "line": 13,
+      "name": "guess_filename",
+      "path": "src/requests/_moved_guess_filename.py",
+      "qualname": "guess_filename",
+      "query_id": "requests-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 13,
+      "symbol": "src/requests/_moved_guess_filename.py::guess_filename"
+    },
+    {
+      "end": 13,
+      "kind": "function",
+      "line": 5,
+      "name": "is_ipv4_address",
+      "path": "src/requests/_moved_is_ipv4_address.py",
+      "qualname": "is_ipv4_address",
+      "query_id": "requests-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 5,
+      "symbol": "src/requests/_moved_is_ipv4_address.py::is_ipv4_address"
+    },
+    {
+      "end": 14,
+      "kind": "function",
+      "line": 4,
+      "name": "to_native_string",
+      "path": "src/requests/_moved_to_native_string.py",
+      "qualname": "to_native_string",
+      "query_id": "requests-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 4,
+      "symbol": "src/requests/_moved_to_native_string.py::to_native_string"
+    },
+    {
+      "end": 39,
+      "kind": "function",
+      "line": 5,
+      "name": "parse_header_links",
+      "path": "src/requests/_moved_parse_header_links.py",
+      "qualname": "parse_header_links",
+      "query_id": "requests-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 5,
+      "symbol": "src/requests/_moved_parse_header_links.py::parse_header_links"
+    },
+    {
+      "end": 33,
+      "kind": "function",
+      "line": 19,
+      "name": "get_auth_from_url",
+      "path": "src/requests/_moved_get_auth_from_url.py",
+      "qualname": "get_auth_from_url",
+      "query_id": "requests-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 19,
+      "symbol": "src/requests/_moved_get_auth_from_url.py::get_auth_from_url"
+    },
+    {
+      "end": 37,
+      "kind": "function",
+      "line": 16,
+      "name": "_validate_header_part",
+      "path": "src/requests/_moved__validate_header_part.py",
+      "qualname": "_validate_header_part",
+      "query_id": "requests-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 16,
+      "symbol": "src/requests/_moved__validate_header_part.py::_validate_header_part"
+    },
+    {
+      "end": 42,
+      "kind": "function",
+      "line": 7,
+      "name": "extract_zipped_paths",
+      "path": "src/requests/_moved_extract_zipped_paths.py",
+      "qualname": "extract_zipped_paths",
+      "query_id": "requests-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 7,
+      "symbol": "src/requests/_moved_extract_zipped_paths.py::extract_zipped_paths"
+    },
+    {
+      "end": 49,
+      "kind": "function",
+      "line": 8,
+      "name": "_basic_auth_str",
+      "path": "src/requests/_moved__basic_auth_str.py",
+      "qualname": "_basic_auth_str",
+      "query_id": "requests-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "requests",
+      "start": 8,
+      "symbol": "src/requests/_moved__basic_auth_str.py::_basic_auth_str"
+    }
+  ],
+  "refused": {
+    "defined inside a block": 2,
+    "defined more than once": 2,
+    "its class has a base outside the repository": 1,
+    "its name is defined": 15,
+    "not a module-level function": 16,
+    "uses other names of its module": 16
+  },
+  "repo": "requests",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 1,
+    "passed": 630,
+    "skipped": 4
+  },
+  "tests_original": {
+    "failed": 1,
+    "passed": 630,
+    "skipped": 4
+  }
+}

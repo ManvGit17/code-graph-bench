@@ -1,0 +1,237 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "src/attr/_make.py::get_run_validators",
+      "old": "src/attr/_make.py::_is_class_var"
+    },
+    {
+      "new": "src/attr/_make.py::Attribute._make_getattr",
+      "old": "src/attr/_make.py::Attribute.from_counting_attr"
+    },
+    {
+      "new": "src/attr/_make.py::Attribute.optional_converter",
+      "old": "src/attr/_make.py::Attribute._setattrs"
+    },
+    {
+      "new": "src/attr/_make.py::instance_of",
+      "old": "src/attr/_make.py::_linecache_and_compile"
+    },
+    {
+      "new": "src/attr/_compat.py::_AnnotationExtractor.setup",
+      "old": "src/attr/_compat.py::_AnnotationExtractor.get_return_type"
+    },
+    {
+      "new": "src/attr/_make.py::has",
+      "old": "src/attr/_make.py::_setattr_with_converter"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder.disabled",
+      "old": "src/attr/_make.py::_ClassBuilder.build_class"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder.or_",
+      "old": "src/attr/_make.py::_ClassBuilder.make_unhashable"
+    },
+    {
+      "new": "src/attr/_make.py::_make_hash_script.set_disabled",
+      "old": "src/attr/_make.py::_make_hash_script.append_hash_computation_lines"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder.include",
+      "old": "src/attr/_make.py::_ClassBuilder.add_replace"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder._subclass_of",
+      "old": "src/attr/_make.py::_ClassBuilder.add_repr"
+    }
+  ],
+  "commit": "89350d09c3756e115917cf5c472cdb1313a239fd",
+  "kept": true,
+  "mutation": "rename-collision",
+  "queries": [
+    {
+      "end": 310,
+      "kind": "function",
+      "line": 295,
+      "name": "get_run_validators",
+      "path": "src/attr/_make.py",
+      "qualname": "get_run_validators",
+      "query_id": "attrs-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 295,
+      "symbol": "src/attr/_make.py::get_run_validators"
+    },
+    {
+      "end": 2626,
+      "kind": "method",
+      "line": 2595,
+      "name": "_make_getattr",
+      "path": "src/attr/_make.py",
+      "qualname": "Attribute._make_getattr",
+      "query_id": "attrs-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 2594,
+      "symbol": "src/attr/_make.py::Attribute._make_getattr"
+    },
+    {
+      "end": 2702,
+      "kind": "method",
+      "line": 2689,
+      "name": "optional_converter",
+      "path": "src/attr/_make.py",
+      "qualname": "Attribute.optional_converter",
+      "query_id": "attrs-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 2689,
+      "symbol": "src/attr/_make.py::Attribute.optional_converter"
+    },
+    {
+      "end": 263,
+      "kind": "function",
+      "line": 231,
+      "name": "instance_of",
+      "path": "src/attr/_make.py",
+      "qualname": "instance_of",
+      "query_id": "attrs-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 231,
+      "symbol": "src/attr/_make.py::instance_of"
+    },
+    {
+      "end": 80,
+      "kind": "method",
+      "line": 68,
+      "name": "setup",
+      "path": "src/attr/_compat.py",
+      "qualname": "_AnnotationExtractor.setup",
+      "query_id": "attrs-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 68,
+      "symbol": "src/attr/_compat.py::_AnnotationExtractor.setup"
+    },
+    {
+      "end": 2113,
+      "kind": "function",
+      "line": 2106,
+      "name": "has",
+      "path": "src/attr/_make.py",
+      "qualname": "has",
+      "query_id": "attrs-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 2106,
+      "symbol": "src/attr/_make.py::has"
+    },
+    {
+      "end": 821,
+      "kind": "method",
+      "line": 800,
+      "name": "disabled",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder.disabled",
+      "query_id": "attrs-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 800,
+      "symbol": "src/attr/_make.py::_ClassBuilder.disabled"
+    },
+    {
+      "end": 1068,
+      "kind": "method",
+      "line": 1066,
+      "name": "or_",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder.or_",
+      "query_id": "attrs-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1066,
+      "symbol": "src/attr/_make.py::_ClassBuilder.or_"
+    },
+    {
+      "end": 1695,
+      "kind": "function",
+      "line": 1671,
+      "name": "set_disabled",
+      "path": "src/attr/_make.py",
+      "qualname": "_make_hash_script.set_disabled",
+      "query_id": "attrs-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1671,
+      "symbol": "src/attr/_make.py::_make_hash_script.set_disabled"
+    },
+    {
+      "end": 1116,
+      "kind": "method",
+      "line": 1110,
+      "name": "include",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder.include",
+      "query_id": "attrs-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1110,
+      "symbol": "src/attr/_make.py::_ClassBuilder.include"
+    },
+    {
+      "end": 1012,
+      "kind": "method",
+      "line": 1004,
+      "name": "_subclass_of",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder._subclass_of",
+      "query_id": "attrs-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1004,
+      "symbol": "src/attr/_make.py::_ClassBuilder._subclass_of"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 1,
+    "its name is defined": 11,
+    "nested in, or around, a chosen function": 2,
+    "pyright's rename leaves the old name": 14
+  },
+  "repo": "attrs",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 1425,
+    "skipped": 7
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 1425,
+    "skipped": 7
+  }
+}

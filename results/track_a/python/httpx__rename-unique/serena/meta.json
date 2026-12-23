@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "httpx__rename-unique",
+    "--tool",
+    "serena"
+  ],
+  "finished": "2026-12-20T04:10:45+00:00",
+  "index": {
+    "output": "Generated project with language servers {python} at D:\\cgb-data\\work\\track_a\\serena\\httpx__rename-unique\\httpx__rename-unique\\.serena\\project.yml.\nIndexing project...\nIndexing symbols in Project[root='D:\\\\cgb-data\\\\work\\\\track_a\\\\serena\\\\httpx__rename-unique\\\\httpx__rename-unique', name=httpx__rename-unique] \u2026\nIndexed files per language: python=60\n\nIndexing:   0%|          | 0/60 [00:00<?, ?it/s]\nIndexing:   2%|\u258f         | 1/60 [00:00<00:08,  7.32it/s]\nIndexing:   5%|\u258c         | 3/60 [00:00<00:04, 13.73it/s]\nIndexing:  13%|\u2588\u258e        | 8/60 [00:00<00:01, 27.74it/s]\nIndexing:  22%|\u2588\u2588\u258f       | 13/60 [00:00<00:01, 34.99it/s]\nIndexing:  33%|\u2588\u2588\u2588\u258e      | 20/60 [00:00<00:00, 44.20it/s]\nIndexing:  53%|\u2588\u2588\u2588\u2588\u2588\u258e    | 32/60 [00:00<00:00, 67.11it/s]\nIndexing:  72%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258f  | 43/60 [00:00<00:00, 76.44it/s]\nIndexing:  85%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c | 51/60 [00:00<00:00, 72.16it/s]\nIndexing:  98%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a| 59/60 [00:01<00:00, 69.48it/s]\nIndexing: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 60/60 [00:01<00:00, 57.46it/s]\n"
+  },
+  "index_seconds": 9.5,
+  "peak_memory_mb": 498,
+  "queries_sha256": "cc555b14ed77327fccbfc5853f8a42e5d14d84ce48e52127cc3f1f82ada20527",
+  "raw_published": true,
+  "raw_sha256": "1fd8b315d54c186ed369c41e97f897e9c5c2ad49bc74f740b75481f8f0fc7b7c",
+  "repo": "httpx__rename-unique",
+  "started": "2026-12-20T04:10:30+00:00",
+  "tool": "serena",
+  "wall_seconds": 15.2
+}

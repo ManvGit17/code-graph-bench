@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "click__rename-unique",
+    "--tool",
+    "gitnexus"
+  ],
+  "finished": "2026-12-20T03:53:18+00:00",
+  "index": {
+    "output": "\"python\",\"context\":\"actual-formal:src/click/core.py:4138:13:0\",\"candidateCount\":33,\"cap\":32,\"msg\":\"callable-value-flow: candidate set exceeded the cap; no partial CALLS emitted\"}\n{\"level\":40,\"time\":1797738788856,\"name\":\"gitnexus\",\"language\":\"python\",\"context\":\"actual-formal:src/click/core.py:4193:24:0\",\"candidateCount\":33,\"cap\":32,\"msg\":\"callable-value-flow: candidate set exceeded the cap; no partial CALLS emitted\"}\n{\"level\":40,\"time\":1797738788856,\"name\":\"gitnexus\",\"language\":\"python\",\"context\":\"actual-formal:src/click/core.py:4356:15:0\",\"candidateCount\":33,\"cap\":32,\"msg\":\"callable-value-flow: candidate set exceeded the cap; no partial CALLS emitted\"}\n{\"level\":40,\"time\":1797738788856,\"name\":\"gitnexus\",\"language\":\"python\",\"context\":\"actual-formal:src/click/core.py:2587:20:0\",\"candidateCount\":33,\"cap\":32,\"msg\":\"callable-value-flow: candidate set exceeded the cap; no partial CALLS emitted\"}\n{\"level\":40,\"time\":1797738788938,\"name\":\"gitnexus\",\"truncation\":{\"truncated\":true,\"entryPointCandidatesDropped\":68,\"entryPointsUnexplored\":0,\"walksCutByBudget\":19,\"tracesDepthCapped\":0,\"calleesDropped\":171,\"processesDropped\":0},\"msg\":\"[processes] 239 flows reported, but whole flows are MISSING: 68 of 268 candidate entry point(s) never ranked in, 0 ranked entry point(s) never traced, 0 deduplicated flow(s) dropped at maxProcesses, 0 trace(s) cut at maxTraceDepth, 171 callee(s) skipped at maxBranching, 19 walk(s) cut by the per-entry trace budget. An absent flow does NOT mean the code path does not exist.\"}\n{\"level\":40,\"time\":1797738793505,\"name\":\"gitnexus\",\"msg\":\"GitNexus: FTS extension unavailable; continuing without FTS features. extension install for fts failed with exit code 1: Error: IO exception: HTTP Returns: 404, Failed to download extension: \\\"fts\\\" from https://extension.ladybugdb.com/v0.18.1/win_amd64/fts/libfts.lbug_extension.; LOAD fts had failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts.\"}\n"
+  },
+  "index_seconds": 44.2,
+  "peak_memory_mb": 1499,
+  "queries_sha256": "f3b6c4816584b6c7c66b4db4d14e7d6de1f695f0d04835c7c9c3d2ab01dbd65e",
+  "raw_published": true,
+  "raw_sha256": "ee205847f028cd9975dc5d7e376d649a0c321fe3db437fe3f4da190e2114ac08",
+  "repo": "click__rename-unique",
+  "started": "2026-12-20T03:52:30+00:00",
+  "tool": "gitnexus",
+  "wall_seconds": 48.3
+}

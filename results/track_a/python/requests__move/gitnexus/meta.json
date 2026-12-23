@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "requests__move",
+    "--tool",
+    "gitnexus"
+  ],
+  "finished": "2026-12-20T03:38:27+00:00",
+  "index": {
+    "output": "lled once with network access (GITNEXUS_LBUG_EXTENSION_INSTALL=auto) or pre-installed for offline use. Run `gitnexus doctor` for details.\n\n  Repository indexed successfully (8.0s)\n\n  1,342 nodes | 2,591 edges | 61 clusters | 112 flows\n  D:\\cgb-data\\work\\track_a\\gitnexus\\requests__move\\requests__move\n\n  Warning: full-text/BM25 search is disabled \u2014 the LadybugDB FTS extension was unavailable.\n  Install it once with network access (GITNEXUS_LBUG_EXTENSION_INSTALL=auto), then run\n  `gitnexus analyze --repair-fts` to build the search indexes. Run `gitnexus doctor` for details.\n\n\n  GitNexus Analyzer (1.6.12)\n\n  GitNexus Analyzer (1.6.12)\n(node:15800) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n{\"level\":40,\"time\":1797737898852,\"name\":\"gitnexus\",\"truncation\":{\"truncated\":true,\"entryPointCandidatesDropped\":0,\"entryPointsUnexplored\":34,\"walksCutByBudget\":8,\"tracesDepthCapped\":0,\"calleesDropped\":132,\"processesDropped\":4},\"msg\":\"[processes] 112 flows reported, but whole flows are MISSING: 0 of 104 candidate entry point(s) never ranked in, 34 ranked entry point(s) never traced, 4 deduplicated flow(s) dropped at maxProcesses, 0 trace(s) cut at maxTraceDepth, 132 callee(s) skipped at maxBranching, 8 walk(s) cut by the per-entry trace budget. An absent flow does NOT mean the code path does not exist.\"}\n{\"level\":40,\"time\":1797737902399,\"name\":\"gitnexus\",\"msg\":\"GitNexus: FTS extension unavailable; continuing without FTS features. extension install for fts failed with exit code 1: Error: IO exception: HTTP Returns: 404, Failed to download extension: \\\"fts\\\" from https://extension.ladybugdb.com/v0.18.1/win_amd64/fts/libfts.lbug_extension.; LOAD fts had failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts.\"}\n"
+  },
+  "index_seconds": 46.9,
+  "peak_memory_mb": 1316,
+  "queries_sha256": "5d330e73bbda7d559ebee9685b8d2657ee0ec9598bc99e32a8b23d24d8984af3",
+  "raw_published": true,
+  "raw_sha256": "06f3a0811518dd7a3fa0d9791f27a6cac32878f27b0938cfcac321a1f41f6eea",
+  "repo": "requests__move",
+  "started": "2026-12-20T03:37:36+00:00",
+  "tool": "gitnexus",
+  "wall_seconds": 50.8
+}

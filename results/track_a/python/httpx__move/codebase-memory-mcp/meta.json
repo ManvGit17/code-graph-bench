@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "httpx__move",
+    "--tool",
+    "codebase-memory-mcp"
+  ],
+  "finished": "2026-12-20T04:04:52+00:00",
+  "index": {
+    "output": "{\"project\":\"D-cgb-data-work-track_a-codebase-memory-mcp-httpx__move-httpx__move\",\"excluded\":{\"dirs\":[\".git\"],\"count\":1,\"truncated\":false},\"not_indexed_files_count\":10,\"not_indexed_files\":{\"files\":[{\"path\":\"docs/img/butterfly.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/img/gh-actions-fail-check.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/img/gh-actions-fail-test.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/img/gh-actions-fail.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/img/httpx-help.png\",\"reason\":\"ignored-suffix\"}],\"count\":10,\"truncated\":true,\"note\":\"Excluded by design (gitignore/.cbmignore/skip-lists); examples only \u2014 full list in 'logfile'.\"},\"skipped_count\":0,\"unresolved_calls_count\":11,\"logfile\":\"D:/cgb-data/cbm-private/cache/logs/D-cgb-data-work-track_a-codebase-memory-mcp-httpx__move-httpx__move-1797739488.log\",\"parse_partial_count\":1,\"parse_partial\":{\"files\":[{\"path\":\"docs/overrides/partials/nav.html\",\"error_ranges\":\"50-50\"}],\"count\":1,\"truncated\":false,\"note\":\"Indexed, but constructs in these line ranges may be missing (best-effort signal); examples only \u2014 full list via index_status or 'logfile'.\"},\"parse_unusable_count\":0,\"files_indexed\":134,\"parse_partial_pct\":0.7,\"nodes\":2258,\"edges\":10037,\"expected_nodes\":2258,\"expected_edges\":10037,\"adr_present\":false,\"adr_hint\":\"Project indexed. Consider creating an Architecture Decision Record: explore the codebase with get_architecture(aspects=['all']), then use manage_adr(mode='update') to persist architectural insights across sessions.\",\"artifact_present\":false,\"status\":\"indexed\"}"
+  },
+  "index_seconds": 13.9,
+  "peak_memory_mb": 737,
+  "queries_sha256": "c57943d4e99d1250c2c9977be31f1be703ab428907be51c794bfb101e0e2826e",
+  "raw_published": true,
+  "raw_sha256": "9f03bb138d3f4638a730750af574d29d010da9d80397fcb6a3ff84ce88b1cb2b",
+  "repo": "httpx__move",
+  "started": "2026-12-20T04:04:38+00:00",
+  "tool": "codebase-memory-mcp",
+  "wall_seconds": 14.9
+}

@@ -1,0 +1,408 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "src/attr/_make.py::_make_init_script_zq12",
+      "old": "src/attr/_make.py::_make_init_script"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder.add_match_args_zq13",
+      "old": "src/attr/_make.py::_ClassBuilder.add_match_args"
+    },
+    {
+      "new": "src/attr/_version_info.py::VersionInfo._ensure_tuple_zq14",
+      "old": "src/attr/_version_info.py::VersionInfo._ensure_tuple"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder.add_eq_zq15",
+      "old": "src/attr/_make.py::_ClassBuilder.add_eq"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder.add_order_zq16",
+      "old": "src/attr/_make.py::_ClassBuilder.add_order"
+    },
+    {
+      "new": "src/attr/filters.py::_split_what_zq17",
+      "old": "src/attr/filters.py::_split_what"
+    },
+    {
+      "new": "src/attr/validators.py::_subclass_of_zq18",
+      "old": "src/attr/validators.py::_subclass_of"
+    },
+    {
+      "new": "src/attr/_compat.py::_get_annotations_zq19",
+      "old": "src/attr/_compat.py::_get_annotations"
+    },
+    {
+      "new": "src/attr/_cmp.py::_make_init_zq20",
+      "old": "src/attr/_cmp.py::_make_init"
+    },
+    {
+      "new": "src/attr/_funcs.py::_asdict_anything_zq21",
+      "old": "src/attr/_funcs.py::_asdict_anything"
+    },
+    {
+      "new": "src/attr/_make.py::Converter._fmt_converter_call_zq22",
+      "old": "src/attr/_make.py::Converter._fmt_converter_call"
+    },
+    {
+      "new": "src/attr/_make.py::_collect_base_attrs_zq23",
+      "old": "src/attr/_make.py::_collect_base_attrs"
+    },
+    {
+      "new": "src/attr/_next_gen.py::define.do_it_zq24",
+      "old": "src/attr/_next_gen.py::define.do_it"
+    },
+    {
+      "new": "src/attr/_make.py::_make_repr_script_zq25",
+      "old": "src/attr/_make.py::_make_repr_script"
+    },
+    {
+      "new": "src/attr/_make.py::_has_frozen_base_class_zq26",
+      "old": "src/attr/_make.py::_has_frozen_base_class"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder.add_init_zq27",
+      "old": "src/attr/_make.py::_ClassBuilder.add_init"
+    },
+    {
+      "new": "src/attr/_make.py::_transform_attrs_zq28",
+      "old": "src/attr/_make.py::_transform_attrs"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder.add_hash_zq29",
+      "old": "src/attr/_make.py::_ClassBuilder.add_hash"
+    },
+    {
+      "new": "src/attr/_make.py::_ClassBuilder._make_getstate_setstate_zq30",
+      "old": "src/attr/_make.py::_ClassBuilder._make_getstate_setstate"
+    },
+    {
+      "new": "src/attr/_cmp.py::_make_operator_zq31",
+      "old": "src/attr/_cmp.py::_make_operator"
+    }
+  ],
+  "commit": "89350d09c3756e115917cf5c472cdb1313a239fd",
+  "kept": true,
+  "mutation": "rename-unique",
+  "queries": [
+    {
+      "end": 2096,
+      "kind": "function",
+      "line": 2030,
+      "name": "_make_init_script_zq12",
+      "path": "src/attr/_make.py",
+      "qualname": "_make_init_script_zq12",
+      "query_id": "attrs-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 2030,
+      "symbol": "src/attr/_make.py::_make_init_script_zq12"
+    },
+    {
+      "end": 1123,
+      "kind": "method",
+      "line": 1118,
+      "name": "add_match_args_zq13",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder.add_match_args_zq13",
+      "query_id": "attrs-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1118,
+      "symbol": "src/attr/_make.py::_ClassBuilder.add_match_args_zq13"
+    },
+    {
+      "end": 68,
+      "kind": "method",
+      "line": 51,
+      "name": "_ensure_tuple_zq14",
+      "path": "src/attr/_version_info.py",
+      "qualname": "VersionInfo._ensure_tuple_zq14",
+      "query_id": "attrs-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 51,
+      "symbol": "src/attr/_version_info.py::VersionInfo._ensure_tuple_zq14"
+    },
+    {
+      "end": 1162,
+      "kind": "method",
+      "line": 1150,
+      "name": "add_eq_zq15",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder.add_eq_zq15",
+      "query_id": "attrs-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1150,
+      "symbol": "src/attr/_make.py::_ClassBuilder.add_eq_zq15"
+    },
+    {
+      "end": 1172,
+      "kind": "method",
+      "line": 1164,
+      "name": "add_order_zq16",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder.add_order_zq16",
+      "query_id": "attrs-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1164,
+      "symbol": "src/attr/_make.py::_ClassBuilder.add_order_zq16"
+    },
+    {
+      "end": 18,
+      "kind": "function",
+      "line": 10,
+      "name": "_split_what_zq17",
+      "path": "src/attr/filters.py",
+      "qualname": "_split_what_zq17",
+      "query_id": "attrs-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 10,
+      "symbol": "src/attr/filters.py::_split_what_zq17"
+    },
+    {
+      "end": 647,
+      "kind": "function",
+      "line": 633,
+      "name": "_subclass_of_zq18",
+      "path": "src/attr/validators.py",
+      "qualname": "_subclass_of_zq18",
+      "query_id": "attrs-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 633,
+      "symbol": "src/attr/validators.py::_subclass_of_zq18"
+    },
+    {
+      "end": 34,
+      "kind": "function",
+      "line": 21,
+      "name": "_get_annotations_zq19",
+      "path": "src/attr/_compat.py",
+      "qualname": "_get_annotations_zq19",
+      "query_id": "attrs-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 21,
+      "symbol": "src/attr/_compat.py::_get_annotations_zq19"
+    },
+    {
+      "end": 123,
+      "kind": "function",
+      "line": 112,
+      "name": "_make_init_zq20",
+      "path": "src/attr/_cmp.py",
+      "qualname": "_make_init_zq20",
+      "query_id": "attrs-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 112,
+      "symbol": "src/attr/_cmp.py::_make_init_zq20"
+    },
+    {
+      "end": 227,
+      "kind": "function",
+      "line": 152,
+      "name": "_asdict_anything_zq21",
+      "path": "src/attr/_funcs.py",
+      "qualname": "_asdict_anything_zq21",
+      "query_id": "attrs-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 152,
+      "symbol": "src/attr/_funcs.py::_asdict_anything_zq21"
+    },
+    {
+      "end": 3220,
+      "kind": "method",
+      "line": 3205,
+      "name": "_fmt_converter_call_zq22",
+      "path": "src/attr/_make.py",
+      "qualname": "Converter._fmt_converter_call_zq22",
+      "query_id": "attrs-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 3205,
+      "symbol": "src/attr/_make.py::Converter._fmt_converter_call_zq22"
+    },
+    {
+      "end": 350,
+      "kind": "function",
+      "line": 320,
+      "name": "_collect_base_attrs_zq23",
+      "path": "src/attr/_make.py",
+      "qualname": "_collect_base_attrs_zq23",
+      "query_id": "attrs-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 320,
+      "symbol": "src/attr/_make.py::_collect_base_attrs_zq23"
+    },
+    {
+      "end": 387,
+      "kind": "function",
+      "line": 362,
+      "name": "do_it_zq24",
+      "path": "src/attr/_next_gen.py",
+      "qualname": "define.do_it_zq24",
+      "query_id": "attrs-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 362,
+      "symbol": "src/attr/_next_gen.py::define.do_it_zq24"
+    },
+    {
+      "end": 1906,
+      "kind": "function",
+      "line": 1852,
+      "name": "_make_repr_script_zq25",
+      "path": "src/attr/_make.py",
+      "qualname": "_make_repr_script_zq25",
+      "query_id": "attrs-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1852,
+      "symbol": "src/attr/_make.py::_make_repr_script_zq25"
+    },
+    {
+      "end": 1631,
+      "kind": "function",
+      "line": 1626,
+      "name": "_has_frozen_base_class_zq26",
+      "path": "src/attr/_make.py",
+      "qualname": "_has_frozen_base_class_zq26",
+      "query_id": "attrs-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1626,
+      "symbol": "src/attr/_make.py::_has_frozen_base_class_zq26"
+    },
+    {
+      "end": 1108,
+      "kind": "method",
+      "line": 1085,
+      "name": "add_init_zq27",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder.add_init_zq27",
+      "query_id": "attrs-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1085,
+      "symbol": "src/attr/_make.py::_ClassBuilder.add_init_zq27"
+    },
+    {
+      "end": 506,
+      "kind": "function",
+      "line": 381,
+      "name": "_transform_attrs_zq28",
+      "path": "src/attr/_make.py",
+      "qualname": "_transform_attrs_zq28",
+      "query_id": "attrs-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 381,
+      "symbol": "src/attr/_make.py::_transform_attrs_zq28"
+    },
+    {
+      "end": 1083,
+      "kind": "method",
+      "line": 1070,
+      "name": "add_hash_zq29",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder.add_hash_zq29",
+      "query_id": "attrs-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1070,
+      "symbol": "src/attr/_make.py::_ClassBuilder.add_hash_zq29"
+    },
+    {
+      "end": 1064,
+      "kind": "method",
+      "line": 1025,
+      "name": "_make_getstate_setstate_zq30",
+      "path": "src/attr/_make.py",
+      "qualname": "_ClassBuilder._make_getstate_setstate_zq30",
+      "query_id": "attrs-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 1025,
+      "symbol": "src/attr/_make.py::_ClassBuilder._make_getstate_setstate_zq30"
+    },
+    {
+      "end": 146,
+      "kind": "function",
+      "line": 126,
+      "name": "_make_operator_zq31",
+      "path": "src/attr/_cmp.py",
+      "qualname": "_make_operator_zq31",
+      "query_id": "attrs-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "attrs",
+      "start": 126,
+      "symbol": "src/attr/_cmp.py::_make_operator_zq31"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 1,
+    "its name is defined": 8,
+    "nested in, or around, a chosen function": 2,
+    "pyright's rename leaves the old name": 9
+  },
+  "repo": "attrs",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 1425,
+    "skipped": 7
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 1425,
+    "skipped": 7
+  }
+}

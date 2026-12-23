@@ -1,0 +1,8 @@
+{
+  "queries_sha256": "3c7777aec0dbff4bf9c02edd5b3f9d636665d55d5db9f10d092aef1293c44d15",
+  "raw_published": true,
+  "raw_sha256": "ea695323c99b7747f3d5e2f32afce60e78898c29485f9effc052bf737426d1b4",
+  "repo": "httpx",
+  "stopped": "the first 50 questions all passed the 60s time limit",
+  "tool": "prism"
+}

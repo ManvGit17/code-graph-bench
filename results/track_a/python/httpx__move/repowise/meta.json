@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "httpx__move",
+    "--tool",
+    "repowise"
+  ],
+  "finished": "2026-12-20T04:06:39+00:00",
+  "index": {
+    "output": "     Built from code \u00b7 git full \u00b7 last 5,000 commits                           \n  Indexed                 118 files \u00b7 1,245 symbols \u00b7 python 68%, markdown 25%, yaml 5%, html 1%    \n                          +2 more                                                                   \n  Documentation           78 pages built from code, not written by a model                          \n  Search                  full-text only                                                            \n  Elapsed                 23.0s                                                                     \n\n  What stood out                                                                                    \n  Health        8.7/10 Excellent  httpx/_models.py is lowest at 4.3  \n                Also in the dashboard: dead code.                                                   \n\n  Connected         Claude Code, VS Code  \n  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         \n  Also installed    Cursor, OpenCode, GitHub Copilot CLI                        \n                    repowise agents add --target=cursor,opencode,copilot --yes  \n\n  Next              Ask your agent                                                                  \n                    \"Use Repowise to give me a tour of httpx__move: what it does, its main          \n                    modules, and where I should start reading.\"                                     \n  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           \n  Repo report  .repowise/reports/repo-report.html  (template, free)                                 \n  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        \n  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   \n\nWarning: 1 page was longer than the 16,000-character embedding input and was embedded from its start. Run with -v to list it.\n"
+  },
+  "index_seconds": 28.0,
+  "peak_memory_mb": 492,
+  "queries_sha256": "c57943d4e99d1250c2c9977be31f1be703ab428907be51c794bfb101e0e2826e",
+  "raw_published": true,
+  "raw_sha256": "797b8a06b064e30d6caff29b95cee6bd895f8c6595802ca35347c770b6c8edb3",
+  "repo": "httpx__move",
+  "started": "2026-12-20T04:06:03+00:00",
+  "tool": "repowise",
+  "wall_seconds": 35.9
+}

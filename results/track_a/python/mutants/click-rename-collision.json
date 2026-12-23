@@ -1,0 +1,220 @@
+{
+  "broke_tests": [],
+  "changes": [
+    {
+      "new": "src/click/core.py::Option.resolve_color_default",
+      "old": "src/click/core.py::Option.prompt_for_value"
+    },
+    {
+      "new": "src/click/core.py::Command.process_slowly",
+      "old": "src/click/core.py::Command.get_params"
+    },
+    {
+      "new": "src/click/_compat.py::measure_table",
+      "old": "src/click/_compat.py::_find_binary_writer"
+    },
+    {
+      "new": "src/click/decorators.py::iter_rows",
+      "old": "src/click/decorators.py::pass_meta_key"
+    },
+    {
+      "new": "src/click/termui.py::_translate_ch_to_exc",
+      "old": "src/click/termui.py::_build_prompt"
+    },
+    {
+      "new": "src/click/termui.py::mine_remove",
+      "old": "src/click/termui.py::progressbar"
+    },
+    {
+      "new": "src/click/core.py::hidden_prompt_func",
+      "old": "src/click/core.py::_complete_visible_commands"
+    },
+    {
+      "new": "src/click/core.py::Group.invoke.crop_cmd",
+      "old": "src/click/core.py::Group.invoke._process_result"
+    },
+    {
+      "new": "src/click/core.py::Context.show_env",
+      "old": "src/click/core.py::Context._close_with_exception_info"
+    },
+    {
+      "new": "src/click/formatting.py::HelpFormatter.add_completion_class",
+      "old": "src/click/formatting.py::HelpFormatter.indentation"
+    }
+  ],
+  "commit": "656c391b60c93f2cb052967f7e9c66a8d678900d",
+  "kept": true,
+  "mutation": "rename-collision",
+  "queries": [
+    {
+      "end": 4099,
+      "kind": "method",
+      "line": 4052,
+      "name": "resolve_color_default",
+      "path": "src/click/core.py",
+      "qualname": "Option.resolve_color_default",
+      "query_id": "click-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 4052,
+      "symbol": "src/click/core.py::Option.resolve_color_default"
+    },
+    {
+      "end": 1179,
+      "kind": "method",
+      "line": 1138,
+      "name": "process_slowly",
+      "path": "src/click/core.py",
+      "qualname": "Command.process_slowly",
+      "query_id": "click-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 1138,
+      "symbol": "src/click/core.py::Command.process_slowly"
+    },
+    {
+      "end": 209,
+      "kind": "function",
+      "line": 194,
+      "name": "measure_table",
+      "path": "src/click/_compat.py",
+      "qualname": "measure_table",
+      "query_id": "click-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 194,
+      "symbol": "src/click/_compat.py::measure_table"
+    },
+    {
+      "end": 126,
+      "kind": "function",
+      "line": 96,
+      "name": "iter_rows",
+      "path": "src/click/decorators.py",
+      "qualname": "iter_rows",
+      "query_id": "click-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 96,
+      "symbol": "src/click/decorators.py::iter_rows"
+    },
+    {
+      "end": 125,
+      "kind": "function",
+      "line": 108,
+      "name": "_translate_ch_to_exc",
+      "path": "src/click/termui.py",
+      "qualname": "_translate_ch_to_exc",
+      "query_id": "click-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 108,
+      "symbol": "src/click/termui.py::_translate_ch_to_exc"
+    },
+    {
+      "end": 599,
+      "kind": "function",
+      "line": 403,
+      "name": "mine_remove",
+      "path": "src/click/termui.py",
+      "qualname": "mine_remove",
+      "query_id": "click-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 402,
+      "symbol": "src/click/termui.py::mine_remove"
+    },
+    {
+      "end": 81,
+      "kind": "function",
+      "line": 65,
+      "name": "hidden_prompt_func",
+      "path": "src/click/core.py",
+      "qualname": "hidden_prompt_func",
+      "query_id": "click-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 65,
+      "symbol": "src/click/core.py::hidden_prompt_func"
+    },
+    {
+      "end": 2433,
+      "kind": "function",
+      "line": 2430,
+      "name": "crop_cmd",
+      "path": "src/click/core.py",
+      "qualname": "Group.invoke.crop_cmd",
+      "query_id": "click-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 2430,
+      "symbol": "src/click/core.py::Group.invoke.crop_cmd"
+    },
+    {
+      "end": 727,
+      "kind": "method",
+      "line": 711,
+      "name": "show_env",
+      "path": "src/click/core.py",
+      "qualname": "Context.show_env",
+      "query_id": "click-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 711,
+      "symbol": "src/click/core.py::Context.show_env"
+    },
+    {
+      "end": 304,
+      "kind": "method",
+      "line": 298,
+      "name": "add_completion_class",
+      "path": "src/click/formatting.py",
+      "qualname": "HelpFormatter.add_completion_class",
+      "query_id": "click-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "click",
+      "start": 297,
+      "symbol": "src/click/formatting.py::HelpFormatter.add_completion_class"
+    }
+  ],
+  "refused": {
+    "a __x__ method": 3,
+    "its class has a base outside the repository": 5,
+    "its name is defined": 23,
+    "nested in, or around, a chosen function": 2,
+    "pyright's rename leaves the old name": 8,
+    "test, docs or example code": 2
+  },
+  "repo": "click",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 2597,
+    "skipped": 110
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 2597,
+    "skipped": 110
+  }
+}

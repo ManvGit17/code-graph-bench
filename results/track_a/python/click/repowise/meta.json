@@ -1,0 +1,24 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "click",
+    "--tool",
+    "repowise"
+  ],
+  "finished": "2026-12-19T04:28:28+00:00",
+  "index": {
+    "output": "              156 files \u00b7 1,511 symbols \u00b7 python 58%, markdown 28%, toml 7%, yaml 6%    \n                          +2 more                                                                   \n  Documentation           88 pages built from code, not written by a model                          \n  Search                  full-text only                                                            \n  Elapsed                 45.4s                                                                     \n\n  What stood out                                                                                    \n  Hotspot       src/click/core.py, changed in 451 commits  \n                Also in the dashboard: health and dead code.                                        \n\n  Connected         Claude Code, VS Code  \n  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         \n  Also installed    Cursor, OpenCode, GitHub Copilot CLI                        \n                    repowise agents add --target=cursor,opencode,copilot --yes  \n\n  Next              Ask your agent                                                                  \n                    \"Before I change src/click/core.py, use Repowise to tell me what depends on     \n                    it, who knows it best, and what tends to break with it.\"                        \n  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           \n  Repo report  .repowise/reports/repo-report.html  (template, free)                                 \n  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        \n  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   \n\n  Health check: 9/20 lowest-health files had a bug fix in the last 6 months, 2.44x the 18% baseline.\n\nWarning: 1 page was longer than the 16,000-character embedding input and was embedded from its start. Run with -v to list it.\n"
+  },
+  "index_seconds": 60.5,
+  "peak_memory_mb": 572,
+  "queries_sha256": "3c7777aec0dbff4bf9c02edd5b3f9d636665d55d5db9f10d092aef1293c44d15",
+  "raw_published": true,
+  "raw_sha256": "d1f6afa0c558c0d78e70b057ac97d015b09f3e60d6cce15123877a2b53904ac9",
+  "repo": "click",
+  "started": "2026-12-19T04:27:04+00:00",
+  "tool": "repowise",
+  "wall_seconds": 84.0
+}
