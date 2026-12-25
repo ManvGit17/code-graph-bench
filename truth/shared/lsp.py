@@ -8,6 +8,7 @@ import json
 import queue
 import subprocess
 import threading
+import time
 from pathlib import Path
 
 
@@ -16,7 +17,7 @@ class LspError(RuntimeError):
 
 
 class LanguageServer:
-    def __init__(self, command, root, settings, timeout=600, options=None):
+    def __init__(self, command, root, settings, timeout=600, options=None, configuration=None):
         self.root = Path(root).resolve()
         self.settings = settings  # answers to workspace/configuration, keyed by section
         self.timeout = timeout
@@ -40,7 +41,8 @@ class LanguageServer:
             **extra,
         })
         self.notify("initialized", {})
-        self.notify("workspace/didChangeConfiguration", {"settings": {}})
+        # JDT LS reads its settings from here too: an empty object would reset them.
+        self.notify("workspace/didChangeConfiguration", {"settings": configuration or {}})
 
     def _read(self):
         stream = self.process.stdout
@@ -78,14 +80,38 @@ class LanguageServer:
             if message is None:
                 raise LspError(f"language server exited during {method}")
             if "method" in message:
-                if "id" in message:  # the server is asking us something
-                    self._answer(message)
-                else:
-                    self.notifications.append(message)
+                self._incoming(message)
             elif message.get("id") == wanted:
                 if "error" in message:
                     raise LspError(f"{method}: {message['error']}")
                 return message.get("result")
+
+    def _incoming(self, message):
+        if "id" in message:  # the server is asking us something
+            self._answer(message)
+        else:
+            self.notifications.append(message)
+
+    def wait_for(self, wanted, timeout):
+        """Read until the server sends a notification for which wanted(message) is true."""
+        deadline = time.monotonic() + timeout
+        seen = 0
+        while True:
+            for message in self.notifications[seen:]:
+                if wanted(message):
+                    return message
+            seen = len(self.notifications)
+            left = deadline - time.monotonic()
+            if left <= 0:
+                raise LspError(f"no awaited notification in {timeout}s")
+            try:
+                message = self.inbox.get(timeout=left)
+            except queue.Empty:
+                continue
+            if message is None:
+                raise LspError("language server exited while we waited")
+            if "method" in message:
+                self._incoming(message)
 
     def _answer(self, message):
         result = None

@@ -1,0 +1,38 @@
+# Java corpus for Code Graph Bench (Phase 3b). Pinned 2026-12-24.
+# `root` is the folder the key covers, inside the clone ("" = the whole clone).
+# `test` is for the runtime keys (Phase 3b Part 2); the static step does not run it.
+# Dependencies are fetched by truth/java/java_envs.py into D:\cgb-data\m2, never ~/.m2.
+
+[[repo]]
+name = "spring-petclinic"
+url = "https://github.com/spring-projects/spring-petclinic"
+commit = "500158f732419217507c7656904b8e6aa1bcc0d6"   # PipesHub codegraph-bench's pin (calibration cell)
+commit_date = "2026-09-29"
+licence = "Apache-2.0"
+root = ""
+java_target = "17"
+test = "mvn test"   # MySQL and Postgres tests need Docker: skipped and listed (decision 3)
+
+[[repo]]
+name = "commons-cli"
+url = "https://github.com/apache/commons-cli"
+commit = "dd32fcc838cc5f7ad19e9848d0fc964a6013b345"   # default branch head on 2026-12-24
+commit_date = "2026-12-18"
+licence = "Apache-2.0"
+root = ""
+java_target = "1.8"
+test = "mvn test"
+
+[[repo]]
+name = "gson"
+url = "https://github.com/google/gson"
+commit = "e44a74aa314719656369f5f6773fe0d358f8a8cd"   # default branch head on 2026-12-24
+commit_date = "2026-12-15"
+licence = "Apache-2.0"
+root = "gson"   # the library module only (decision 2); the others test packaging
+java_target = "1.8"
+# JDT LS imports a Maven project at one Java level, the main code's (8). gson's tests are built
+# at 11, or 17 on JDK 17+, and 49 test files did not compile at 8 (`var`, `<>` on anonymous
+# classes, records). 17 is a superset of 8 for the main code. See docs/truth-java.md.
+jdt_java_release = "17"
+test = "mvn test"
