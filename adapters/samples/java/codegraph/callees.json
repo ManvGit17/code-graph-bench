@@ -1,0 +1,17 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "file": "src/main/java/shop/Checkout.java",
+     "limit": 1000,
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "symbol": "checkout"
+    },
+    "reply": "**Callees of checkout (6 found)**\n\n- apply (method) - src/main/java/shop/Discount.java:4\n- clamp (method) - src/main/java/shop/Util.java:4\n- formatReceipt (method) - src/main/java/shop/Checkout.java:7\n- subtotal (method) - src/main/java/shop/Pricing.java:10\n- Item (class) - src/main/java/shop/Item.java:3 \u2014 via reference\n- Discount (class) - src/main/java/shop/Discount.java:3 \u2014 via reference",
+    "tool": "codegraph_callees"
+   }
+  ]
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}

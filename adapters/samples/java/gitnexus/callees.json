@@ -1,0 +1,16 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "file_path": "src/main/java/shop/Checkout.java",
+     "name": "checkout",
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture"
+    },
+    "reply": "{\n  \"status\": \"found\",\n  \"symbol\": {\n    \"uid\": \"Method:src/main/java/shop/Checkout.java:Checkout.checkout#2\",\n    \"name\": \"checkout\",\n    \"kind\": \"Method\",\n    \"filePath\": \"src/main/java/shop/Checkout.java\",\n    \"startLine\": 11,\n    \"endLine\": 15\n  },\n  \"epistemic\": \"exact\",\n  \"incoming\": {\n    \"has_method\": [\n      {\n        \"uid\": \"Class:src/main/java/shop/Checkout.java:Checkout\",\n        \"name\": \"Checkout\",\n        \"filePath\": \"src/main/java/shop/Checkout.java\"\n      }\n    ],\n    \"calls\": [\n      {\n        \"uid\": \"Method:src/test/java/shop/CheckoutTest.java:CheckoutTest.testCheckoutHalfOff#0\",\n        \"name\": \"testCheckoutHalfOff\",\n        \"filePath\": \"src/test/java/shop/CheckoutTest.java\"\n      }\n    ]\n  },\n  \"outgoing\": {\n    \"calls\": [\n      {\n        \"uid\": \"Method:src/main/java/shop/Checkout.java:Checkout.formatReceipt#1\",\n        \"name\": \"formatReceipt\",\n        \"filePath\": \"src/main/java/shop/Checkout.java\"\n      },\n      {\n        \"uid\": \"Method:src/main/java/shop/Discount.java:Discount.apply#1\",\n        \"name\": \"apply\",\n        \"filePath\": \"src/main/java/shop/Discount.java\"\n      },\n      {\n        \"uid\": \"Method:src/main/java/shop/Pricing.java:Pricing.subtotal#1\",\n        \"name\": \"subtotal\",\n        \"filePath\": \"src/main/java/shop/Pricing.java\"\n      },\n      {\n        \"uid\": \"Method:src/main/java/shop/Util.java:Util.clamp#1\",\n        \"name\": \"clamp\",\n        \"filePath\": \"src/main/java/shop/Util.java\"\n      }\n    ]\n  },\n  \"processes\": [\n    {\n      \"id\": \"proc_0_checkout\",\n      \"name\": \"Checkout \u2192 Price\",\n      \"step_index\": 1,\n      \"step_count\": 4\n    },\n    {\n      \"id\": \"proc_1_checkout\",\n      \"name\": \"Checkout \u2192 Quantity\",\n      \"step_index\": 1,\n      \"step_count\": 4\n    }\n  ]\n}\n\n---\n**Next:** If planning changes, use impact({target: \"checkout\", direction: \"upstream\", repo: \"D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture\"}) to check blast radius. To see execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes.",
+    "tool": "context"
+   }
+  ]
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}

@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": "main.java.shop.Checkout.java.Checkout.checkout",
+    "exit": 1,
+    "reply": "",
+    "stderr": "no symbol matches 'main.java.shop.Checkout.java.Checkout.checkout' in repo 'fixture'\n",
+    "tool": "graph callees"
+   },
+   {
+    "args": "Checkout.checkout",
+    "exit": 0,
+    "reply": "shop.Checkout.checkout(List,Discount)  src/main/java/shop/Checkout.java:11\n  0.90  self_method     shop.Checkout.formatReceipt(double)  src/main/java/shop/Checkout.java:14\n  0.85  same_package    shop.Discount.apply(double)  src/main/java/shop/Checkout.java:13\n  0.85  same_package    shop.Pricing.subtotal(List)  src/main/java/shop/Checkout.java:12\n  0.85  same_package    shop.Util.clamp(double)  src/main/java/shop/Checkout.java:14\n",
+    "stderr": "",
+    "tool": "graph callees"
+   }
+  ]
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}

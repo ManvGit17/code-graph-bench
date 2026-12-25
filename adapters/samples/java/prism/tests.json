@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": "main.java.shop.Checkout.java.Checkout.checkout",
+    "exit": 1,
+    "reply": "",
+    "stderr": "no symbol matches 'main.java.shop.Checkout.java.Checkout.checkout' in repo 'fixture'\n",
+    "tool": "graph tests"
+   },
+   {
+    "args": "Checkout.checkout",
+    "exit": 0,
+    "reply": "shop.Checkout.checkout(List,Discount)  src/main/java/shop/Checkout.java:11\n  0.85  same_package    shop.CheckoutTest.testCheckoutHalfOff()  src/test/java/shop/CheckoutTest.java:11\n",
+    "stderr": "",
+    "tool": "graph tests"
+   }
+  ]
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}

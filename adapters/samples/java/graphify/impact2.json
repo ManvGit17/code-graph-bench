@@ -1,0 +1,27 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "label": "src/main/java/shop/Pricing.java::.lineTotal()"
+    },
+    "reply": "Node: .lineTotal()\n  ID: src_main_java_shop_pricing_pricing_linetotal\n  Source: src/main/java/shop/Pricing.java L6\n  Type: code\n  Community: Item\n  Degree: 3",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "depth": 2,
+     "relations": [
+      "calls",
+      "indirect_call"
+     ],
+     "target": "src_main_java_shop_pricing_pricing_linetotal"
+    },
+    "reply": "Affected nodes for .lineTotal()\nRelations: calls, indirect_call\nDepth: 2\n- .subtotal() [calls] src/main/java/shop/Pricing.java:L13\n- .checkout() [calls] src/main/java/shop/Checkout.java:L12\n- .testSubtotal() [calls] src/test/java/shop/CheckoutTest.java:L16",
+    "tool": "affected"
+   }
+  ],
+  "node": "src_main_java_shop_pricing_pricing_linetotal"
+ },
+ "symbol": "src/main/java/shop/Pricing.java::Pricing.lineTotal(Item)"
+}

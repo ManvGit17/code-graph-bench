@@ -1,0 +1,18 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "max_results": 100000,
+     "pattern": "callers_of",
+     "repo_root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+     "target": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Util.java::Util.clamp"
+    },
+    "reply": "{\"status\":\"ok\",\"pattern\":\"callers_of\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Util.java::Util.clamp\",\"description\":\"Find all functions that call a given function\",\"summary\":\"Found 2 call site(s) across 2 node(s) for callers_of('D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Util.java::Util.clamp')\",\"result_count\":2,\"results_omitted\":0,\"results\":[{\"id\":4,\"kind\":\"Function\",\"name\":\"checkout\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Checkout.java::Checkout.checkout\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Checkout.java\",\"line_start\":11,\"line_end\":15,\"language\":\"java\",\"parent_name\":\"Checkout\",\"is_test\":false,\"call_site\":{\"line\":14}},{\"id\":10,\"kind\":\"Function\",\"name\":\"apply\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/HalfOff.java::HalfOff.apply\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/HalfOff.java\",\"line_start\":6,\"line_end\":9,\"language\":\"java\",\"parent_name\":\"HalfOff\",\"is_test\":false,\"call_site\":{\"line\":8}}],\"edges\":[{\"id\":10,\"kind\":\"CALLS\",\"source\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Checkout.java::Checkout.checkout\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Util.java::Util.clamp\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Checkout.java\",\"line\":14,\"confidence\":1.0,\"confidence_tier\":\"EXTRACTED\"},{\"id\":17,\"kind\":\"CALLS\",\"source\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/HalfOff.java::HalfOff.apply\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Util.java::Util.clamp\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/HalfOff.java\",\"line\":8,\"confidence\":0.8,\"confidence_tier\":\"INFERRED\"}],\"distinct_nodes\":2,\"resolution_split\":{\"direct\":2,\"unresolved\":0},\"_graph\":{\"updated_at\":\"2026-12-24T10:05:41\",\"age_seconds\":14}}",
+    "tool": "query_graph_tool"
+   }
+  ],
+  "root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture"
+ },
+ "symbol": "src/main/java/shop/Util.java::Util.clamp(double)"
+}

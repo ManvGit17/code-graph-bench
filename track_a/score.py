@@ -12,18 +12,43 @@ Rules (also in the generated table):
   - Reading a property is its own edge kind. A caller or impact answer the key reaches only
     through one is neither right nor wrong.
   - An unmapped entry is a wrong answer.
-  - TypeScript: an implementation of an expected method is neither right nor wrong, and so is
-    an answer the key gives for the method the asked one implements. Tests are test files.
+  - TypeScript and Java: an implementation of an expected method is neither right nor wrong,
+    and so is an answer the key gives for the method the asked one implements. Tests are test
+    files in TypeScript, test methods in Java.
+  - Java: `C.<init>(...)` is treated as Python's `C.__init__`. An answer the mapper could only
+    read as "some overload of this name" (`Lib.over(*)`) is right if the key expects any
+    overload of that name, and counts once.
   - No answers: no precision. Empty key: no recall. Both are counted, not hidden.
   - not_found and error answers are left out of precision and recall; "recall, all asked"
     counts them as answering nothing.
 """
 import random
+import re
 
 import truth
 
 QUESTIONS = ("callers", "callees", "impact2", "tests")
 CONSTRUCTORS = (".__init__", ".constructor")
+JAVA_CONSTRUCTOR = re.compile(r"\.<init>\(.*\)$")
+
+
+def constructed_class(node):
+    """`C.__init__`, `C.constructor` or Java's `C.<init>(int)` -> C; anything else -> None."""
+    if node.endswith(CONSTRUCTORS):
+        return node.rsplit(".", 1)[0]
+    match = JAVA_CONSTRUCTOR.search(node)
+    return node[:match.start()] if match else None
+
+
+def any_overload(answer, expected):
+    """Java: `Lib.over(*)` becomes an expected overload of Lib.over when there is one."""
+    resolved = set()
+    for node in answer:
+        if node.endswith("(*)"):
+            matches = sorted(e for e in expected if e.startswith(node[:-3] + "("))
+            node = matches[0] if matches else node
+        resolved.add(node)
+    return resolved
 BOOTSTRAPS = 1000
 
 
@@ -37,11 +62,11 @@ def adjusted(record, key):
     """(answer, expected) as sets, after the rules above have been applied to the answer."""
     question, symbol = record["question"], record["symbol"]
     expected = key.answer(question, symbol)
-    answer = set(record["answer"]) - {symbol}
+    answer = any_overload(set(record["answer"]), expected) - {symbol}
     if question == "callees":
         for node in list(answer):
-            cls = node.rsplit(".", 1)[0]
-            if (node.endswith(CONSTRUCTORS) and node not in expected and cls in expected):
+            cls = constructed_class(node)
+            if cls and node not in expected and cls in expected:
                 answer.discard(node)
                 answer.add(cls)
         answer -= set().union(*(key.implementations.get(e, set()) for e in expected)) - expected
@@ -54,8 +79,8 @@ def adjusted(record, key):
     elif question == "tests":
         answer = key.as_tests(answer)
     if question != "callees":
-        if symbol.endswith(CONSTRUCTORS):
-            answer -= key.answer(question, symbol.rsplit(".", 1)[0]) - expected
+        if constructed_class(symbol):
+            answer -= key.answer(question, constructed_class(symbol)) - expected
         for declared in key.declarations.get(symbol, ()):
             answer -= key.answer(question, declared) - expected
     return answer, expected

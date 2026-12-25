@@ -1,0 +1,149 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "label": "src/main/java/shop/Checkout.java::.checkout()"
+    },
+    "reply": "Ambiguous: 'src/main/java/shop/Checkout.java::.checkout()' matches 2 nodes in src/main/java/shop/Checkout.java.\n  L6\n    id: src_main_java_shop_checkout_checkout\n  L11\n    id: src_main_java_shop_checkout_checkout_checkout\nRetry with the full node id.",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src_main_java_shop_checkout_checkout"
+    },
+    "reply": "Node: Checkout\n  ID: src_main_java_shop_checkout_checkout\n  Source: src/main/java/shop/Checkout.java L6\n  Type: code\n  Community: .checkout\n  Degree: 3",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src_main_java_shop_checkout_checkout_checkout"
+    },
+    "reply": "Node: .checkout()\n  ID: src_main_java_shop_checkout_checkout_checkout\n  Source: src/main/java/shop/Checkout.java L11\n  Type: code\n  Community: .checkout\n  Degree: 8",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "node_id": "src_main_java_shop_checkout_checkout_checkout",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of .checkout():\n  --> .subtotal() [calls] [EXTRACTED] at=src/main/java/shop/Checkout.java:L12\n  --> .formatReceipt() [calls] [EXTRACTED] at=src/main/java/shop/Checkout.java:L14\n  --> .clamp() [calls] [EXTRACTED] at=src/main/java/shop/Checkout.java:L14\n  --> Item [references] [EXTRACTED] at=src/main/java/shop/Checkout.java:L11\n  --> Discount [references] [EXTRACTED] at=src/main/java/shop/Checkout.java:L11\n  --> .apply() [calls] [INFERRED 0.85] at=src/main/java/shop/Checkout.java:L13\n  <-- .testCheckoutHalfOff() [calls] [EXTRACTED] at=src/test/java/shop/CheckoutTest.java:L11\n  <-- Checkout [method] [EXTRACTED] at=src/main/java/shop/Checkout.java:L11",
+    "tool": "get_neighbors"
+   },
+   {
+    "args": {
+     "label": ".subtotal()"
+    },
+    "reply": "Node: .subtotal()\n  ID: src_main_java_shop_pricing_pricing_subtotal\n  Source: src/main/java/shop/Pricing.java L10\n  Type: code\n  Community: Item\n  Degree: 5",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": ".formatReceipt()"
+    },
+    "reply": "Node: .formatReceipt()\n  ID: src_main_java_shop_checkout_checkout_formatreceipt\n  Source: src/main/java/shop/Checkout.java L7\n  Type: code\n  Community: .checkout\n  Degree: 2",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": ".clamp()"
+    },
+    "reply": "Ambiguous: '.clamp()' matches 2 nodes in different files.\n  src/main/java/shop/Util.java\n    id: src_main_java_shop_util_util_clamp\n  clamp\n    id: clamp\nRetry with path::symbol using one of the paths above (e.g. <path>::.clamp()) or the full node id.",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src/main/java/shop/Util.java::.clamp()"
+    },
+    "reply": "Node: .clamp()\n  ID: src_main_java_shop_util_util_clamp\n  Source: src/main/java/shop/Util.java L4\n  Type: code\n  Community: HalfOff\n  Degree: 3",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "node_id": "src_main_java_shop_util_util_clamp",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of .clamp():\n  <-- .checkout() [calls] [EXTRACTED] at=src/main/java/shop/Checkout.java:L14\n  <-- Util [method] [EXTRACTED] at=src/main/java/shop/Util.java:L4\n  <-- .apply() [calls] [INFERRED 0.85] at=src/main/java/shop/HalfOff.java:L8",
+    "tool": "get_neighbors"
+   },
+   {
+    "args": {
+     "label": "src_main_java_shop_util_util_clamp"
+    },
+    "reply": "Node: .clamp()\n  ID: src_main_java_shop_util_util_clamp\n  Source: src/main/java/shop/Util.java L4\n  Type: code\n  Community: HalfOff\n  Degree: 3",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": ".apply()"
+    },
+    "reply": "Ambiguous: '.apply()' matches 3 nodes in different files.\n  src/main/java/shop/HalfOff.java\n    id: src_main_java_shop_halfoff_halfoff_apply\n  src/main/java/shop/Discount.java\n    id: src_main_java_shop_discount_discount_apply\n  src/main/java/shop/Report.java\n    id: src_main_java_shop_report_report_apply\nRetry with path::symbol using one of the paths above (e.g. <path>::.apply()) or the full node id.",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src/main/java/shop/HalfOff.java::.apply()"
+    },
+    "reply": "Node: .apply()\n  ID: src_main_java_shop_halfoff_halfoff_apply\n  Source: src/main/java/shop/HalfOff.java L6\n  Type: code\n  Community: HalfOff\n  Degree: 2",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src/main/java/shop/Discount.java::.apply()"
+    },
+    "reply": "Node: .apply()\n  ID: src_main_java_shop_discount_discount_apply\n  Source: src/main/java/shop/Discount.java L4\n  Type: code\n  Community: .checkout\n  Degree: 2",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src/main/java/shop/Report.java::.apply()"
+    },
+    "reply": "Node: .apply()\n  ID: src_main_java_shop_report_report_apply\n  Source: src/main/java/shop/Report.java L5\n  Type: code\n  Community: Report\n  Degree: 1",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "node_id": "src_main_java_shop_halfoff_halfoff_apply",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of .apply():\n  --> .clamp() [calls] [INFERRED 0.85] at=src/main/java/shop/HalfOff.java:L8\n  <-- HalfOff [method] [EXTRACTED] at=src/main/java/shop/HalfOff.java:L6",
+    "tool": "get_neighbors"
+   },
+   {
+    "args": {
+     "node_id": "src_main_java_shop_discount_discount_apply",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of .apply():\n  <-- Discount [method] [EXTRACTED] at=src/main/java/shop/Discount.java:L4\n  <-- .checkout() [calls] [INFERRED 0.85] at=src/main/java/shop/Checkout.java:L13",
+    "tool": "get_neighbors"
+   },
+   {
+    "args": {
+     "label": "src_main_java_shop_discount_discount_apply"
+    },
+    "reply": "Node: .apply()\n  ID: src_main_java_shop_discount_discount_apply\n  Source: src/main/java/shop/Discount.java L4\n  Type: code\n  Community: .checkout\n  Degree: 2",
+    "tool": "get_node"
+   }
+  ],
+  "node": "src_main_java_shop_checkout_checkout_checkout",
+  "resolved": {
+   ".apply()@13": [
+    "src/main/java/shop/Discount.java",
+    4
+   ],
+   ".clamp()@14": [
+    "src/main/java/shop/Util.java",
+    4
+   ],
+   ".formatReceipt()@14": [
+    "src/main/java/shop/Checkout.java",
+    7
+   ],
+   ".subtotal()@12": [
+    "src/main/java/shop/Pricing.java",
+    10
+   ]
+  }
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}

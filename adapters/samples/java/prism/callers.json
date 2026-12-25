@@ -1,0 +1,21 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": "main.java.shop.Util.java.Util.clamp",
+    "exit": 1,
+    "reply": "",
+    "stderr": "no symbol matches 'main.java.shop.Util.java.Util.clamp' in repo 'fixture'\n",
+    "tool": "graph callers"
+   },
+   {
+    "args": "Util.clamp",
+    "exit": 0,
+    "reply": "shop.Util.clamp(double)  src/main/java/shop/Util.java:4\n  0.90  import          shop.HalfOff.apply(double)  src/main/java/shop/HalfOff.java:8\n  0.85  same_package    shop.Checkout.checkout(List,Discount)  src/main/java/shop/Checkout.java:14\n",
+    "stderr": "",
+    "tool": "graph callers"
+   }
+  ]
+ },
+ "symbol": "src/main/java/shop/Util.java::Util.clamp(double)"
+}

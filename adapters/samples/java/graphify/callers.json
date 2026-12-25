@@ -1,0 +1,23 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "label": "src/main/java/shop/Util.java::.clamp()"
+    },
+    "reply": "Node: .clamp()\n  ID: src_main_java_shop_util_util_clamp\n  Source: src/main/java/shop/Util.java L4\n  Type: code\n  Community: HalfOff\n  Degree: 3",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "node_id": "src_main_java_shop_util_util_clamp",
+     "token_budget": 100000
+    },
+    "reply": "Neighbors of .clamp():\n  <-- .checkout() [calls] [EXTRACTED] at=src/main/java/shop/Checkout.java:L14\n  <-- Util [method] [EXTRACTED] at=src/main/java/shop/Util.java:L4\n  <-- .apply() [calls] [INFERRED 0.85] at=src/main/java/shop/HalfOff.java:L8",
+    "tool": "get_neighbors"
+   }
+  ],
+  "node": "src_main_java_shop_util_util_clamp"
+ },
+ "symbol": "src/main/java/shop/Util.java::Util.clamp(double)"
+}

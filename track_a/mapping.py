@@ -13,12 +13,22 @@ function expression or a member of an object literal (truth/typescript/list_fold
 as the function holding it, with or without a line. Answers in JavaScript
 files, which the key does not read, are set aside (`outside`), and so is a callee that is such
 a finer node: the key has nothing to judge it by.
+In Java the key's ids carry a signature (`Lib.over(int)`, `Lib.<init>(int)`). Names are
+compared without it; a signature the tool prints picks the overload, and so does a line. If
+several overloads of the name are still left, the answer is `Lib.over(*)`: scoring counts it as
+any overload of that name (docs/truth-java.md). A constructor is named as tools write it,
+`Lib.Lib` (a tool's `Lib.<init>` is read the same way); in a Java file a name that is exactly a
+symbol's is preferred to one that only ends like it, and `C.C` with no constructor written is
+the class C (as the key reads `new C()`). A method Java writes itself (a record's accessor, an
+enum's values()) has no source, so an answer naming one is set aside (`outside`). A package path (`shop.Checkout.checkout`) leads to the classes in that folder.
 Anything else stays unmapped, and is counted as a wrong answer.
 """
 import ast
 import re
 
 SEPARATORS = re.compile(r"::|/|\.")
+SIGNATURE = re.compile(r"\((.*)\)$")  # Java: `over(int)`, `checkout(java.util.List<Item>, Discount)`
+GENERICS = re.compile(r"<[^<>]*>")
 EXTENSIONS = {".py": "__init__", ".ts": "index", ".tsx": "index", ".mts": "index",
               ".cts": "index"}  # extension -> the file that stands for its folder
 # A TypeScript name bound at module level: a declaration that starts its line.
@@ -26,10 +36,39 @@ OUTSIDE = (".js", ".jsx", ".mjs", ".cjs")  # not read by the TypeScript key
 TS_VARIABLE = re.compile(r"^(?:export\s+)?(?:declare\s+)?(?:const|let|var)\s+([A-Za-z_$][\w$]*)", re.M)
 
 
+def split_signature(name):
+    """`Lib.over(int)` -> ("Lib.over", "int"); `apply()` -> ("apply", ""); `f` -> ("f", None).
+    Types are reduced as the Java key writes them: no type arguments, last name only."""
+    name = name.strip()
+    match = SIGNATURE.search(name)
+    if not match:
+        return name, None
+    params = match.group(1)
+    while GENERICS.search(params):
+        params = GENERICS.sub("", params)
+    types = [t.strip().replace("...", "[]").replace(" ", "") for t in params.split(",") if t.strip()]
+    types = [t.split(".")[-1] if "[" not in t else t.split("[")[0].split(".")[-1] + t[t.index("["):]
+             for t in types]
+    return name[:match.start()], ",".join(types)
+
+
 def parts_of(name):
-    """`.apply()` -> [apply]; `Discount::apply` and `Discount/apply` -> [Discount, apply]."""
-    name = name.strip().removesuffix("()")
-    return [p for p in SEPARATORS.split(name) if p]
+    """`.apply()` -> [apply]; `Discount::apply` and `Discount/apply` -> [Discount, apply].
+    Java: a signature is dropped, and `Lib.<init>` is `Lib.Lib`."""
+    return constructor_named([p for p in SEPARATORS.split(split_signature(name)[0]) if p])
+
+
+def constructor_named(parts):
+    """[Lib, <init>] -> [Lib, Lib]: how Java tools name a constructor."""
+    if len(parts) >= 2 and parts[-1] == "<init>":
+        return parts[:-1] + [parts[-2]]
+    return parts
+
+
+def signature_of(node):
+    """The signature in a Java id, or None."""
+    match = SIGNATURE.search(node)
+    return match.group(1) if match else None
 
 
 class Index:
@@ -40,10 +79,15 @@ class Index:
         self.by_name = {}  # last part of the name -> symbols
         for s in symbols:
             path, qualified = s["id"].split("::", 1)
-            entry = dict(s, path=path, parts=qualified.split("."))
+            entry = dict(s, path=path, parts=constructor_named(split_signature(qualified)[0].split(".")))
             self.by_file.setdefault(path, []).append(entry)
             self.by_name.setdefault(entry["parts"][-1], []).append(entry)
         self.files = set(self.by_file)
+        self.implicit = {}  # Java: file -> {Class.member} that Java writes itself
+        for s in symbols:
+            for member in s.get("implicit", ()):
+                path, qualified = s["id"].split("::", 1)
+                self.implicit.setdefault(path, set()).add(f"{qualified}.{member}")
         self.variables = {}  # file -> names assigned at module level
         self.folded = {}  # file -> [{name, qual, line}]: what the TypeScript key folds away
         self.outside_names = set()  # dotted names of the JavaScript files
@@ -103,6 +147,10 @@ class Index:
         """Tools write a package's __init__.py both as `pkg` and as `pkg.__init__`, and a
         folder's index.ts both ways too."""
         stem, dot, extension = path.rpartition(".")
+        if extension == "java":  # a package is its folder; the classes are inside the file
+            folders = stem.split("/")[:-1]
+            for start in range(len(folders)):
+                self.dotted.setdefault(".".join(folders[start:]), []).append(path)
         folder_file = EXTENSIONS.get(dot + extension)
         names = (stem if folder_file else path).split("/")
         forms = [names, names[:-1]] if names[-1] == folder_file else [names]
@@ -116,9 +164,23 @@ class Index:
             path = path[len(self.root):]
         return path.removeprefix("./")
 
+    def choose(self, ids, sig=None):
+        """One id from candidates: the one whose Java signature the tool gave, else the only one.
+        Several overloads of one name, and nothing to pick by: `name(*)`."""
+        ids = set(ids)
+        if sig is not None and len(ids) > 1:
+            ids = {i for i in ids if signature_of(i) == sig} or ids
+        if len(ids) == 1:
+            return ids.pop()
+        bases = {i[:i.index("(")] for i in ids if signature_of(i) is not None}
+        if len(bases) == 1 and all(signature_of(i) is not None for i in ids):
+            return bases.pop() + "(*)"
+        return None
+
     def node(self, ref, fold=True):
         path = self.relative(ref.path) if ref.path else ""
         name = ref.name.strip()
+        sig = split_signature(name)[1]
         if path:
             if path not in self.files:
                 return None
@@ -126,22 +188,25 @@ class Index:
                 return self.enclosing(path, ref.line) if not name else f"{path}::<module>"
             if ref.line and not path.endswith(".py"):
                 return self.in_file_folding(path, parts_of(name), ref.line, fold)
-            found = self.in_file(path, parts_of(name), ref.line)
+            found = self.in_file(path, parts_of(name), ref.line, sig)
             if not found and fold and not path.endswith(".py"):
                 found = self.folded_match([path], parts_of(name))
             return found
-        return self.dotted_name(name, fold=fold) if name else None
+        return self.dotted_name(name, fold=fold, sig=sig) if name else None
 
-    def in_file(self, path, parts, line):
+    def in_file(self, path, parts, line, sig=None):
         found = [s for s in self.by_file.get(path, []) if s["parts"][-len(parts):] == parts]
+        if path.endswith(".java"):  # `Lib` is the class, not also its constructor `Lib.Lib`
+            found = [s for s in found if s["parts"] == parts] or found
+            if not found and len(parts) >= 2 and parts[-1] == parts[-2]:  # a default constructor
+                return self.in_file(path, parts[:-1], line, None)
         if len(found) > 1 and line:
             holding = [s for s in found if s["start"] <= line <= s["end"]]
             found = sorted(holding, key=lambda s: -s["start"])[:1] or found
         if not found and line:  # a nested function named without the one around it
             found = [s for s in self.by_file.get(path, [])
                      if s["parts"][-1] == parts[-1] and line in (s["line"], s["start"])]
-        ids = {s["id"] for s in found}
-        return ids.pop() if len(ids) == 1 else None
+        return self.choose({s["id"] for s in found}, sig)
 
     def in_file_folding(self, path, parts, line, fold=True):
         """TypeScript: the symbol of this name that holds the line, else the code around it."""
@@ -162,8 +227,21 @@ class Index:
             return self.dotted_name(ref.name, folded_only=True) is not None
         return False
 
+    def is_implicit(self, ref):
+        """Java: a record accessor or an enum's values()/valueOf(). `Item.price`, written with
+        or without the package and outer classes, and with at least the class."""
+        parts = parts_of(ref.name)
+        if len(parts) < 2:
+            return False
+        name = "." + ".".join(parts)
+        paths = [self.relative(ref.path)] if ref.path else list(self.implicit)
+        return any(name.endswith("." + member) or ("." + member).endswith(name)
+                   for path in paths for member in self.implicit.get(path, ()))
+
     def outside(self, ref):
-        """An answer in a file the key does not read."""
+        """An answer in a file the key does not read, or a method with no source (Java)."""
+        if self.implicit and self.is_implicit(ref):
+            return True
         if ref.path:
             return self.relative(ref.path).endswith(OUTSIDE)
         parts = parts_of(ref.name)
@@ -172,10 +250,10 @@ class Index:
     def enclosing(self, path, line):
         """The innermost function holding the line; a class body is not a caller."""
         holding = [s for s in self.by_file.get(path, [])
-                   if s["kind"] != "class" and s["start"] <= line <= s["end"]]
+                   if s["kind"] not in ("class", "interface") and s["start"] <= line <= s["end"]]
         return max(holding, key=lambda s: s["start"])["id"] if holding else f"{path}::<module>"
 
-    def dotted_name(self, name, folded_only=False, fold=True):
+    def dotted_name(self, name, folded_only=False, fold=True, sig=None):
         parts = parts_of(name)
         for cut in range(len(parts), 0, -1):  # longest module prefix first
             files = self.dotted.get(".".join(parts[:cut]), [])
@@ -195,11 +273,11 @@ class Index:
             if not ids:  # TypeScript: the tool leaves out the functions the symbol is nested in
                 ids = {s["id"] for f in files if not f.endswith(".py")
                        for s in self.by_file.get(f, []) if s["parts"][-len(rest):] == rest}
-            if len(ids) == 1:
-                return ids.pop()
+            if chosen := self.choose(ids, sig):
+                return chosen
             if not ids and rest and fold and (held := self.folded_match(files, rest)):
                 return held
         if folded_only:
             return None
         ids = {s["id"] for s in self.by_name.get(parts[-1], []) if s["parts"][-len(parts):] == parts}
-        return ids.pop() if len(ids) == 1 else None
+        return self.choose(ids, sig)

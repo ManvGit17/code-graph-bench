@@ -20,7 +20,7 @@ Read before comparing columns: the keys differ. Python's static key and TypeScri
 - Query file SHA-256: `fb2714e3b9098adf0d2c72db8fac0b084dfd8355795a472b6df786765fbe102a`
 - Scores file SHA-256: `acc397e77f42`
 
-- **Java:** not run: moved to Phase 3b (see README).
+- **Java:** Phase 3b: no stored answers yet.
 
 ## Callers of X
 

@@ -1,0 +1,20 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "include": [
+      "callers"
+     ],
+     "targets": [
+      "src/main/java/shop/Util.java::Util.clamp"
+     ]
+    },
+    "reply": "{\"targets\":{\"src/main/java/shop/Util.java::Util.clamp\":{\"type\":\"symbol\",\"docs\":{\"name\":\"clamp\",\"kind\":\"method\",\"file_path\":\"src/main/java/shop/Util.java\",\"qualified_name\":\"src.main.java.shop.Util.Util.clamp\",\"signature\":\"clamp(double value) -> double\",\"file_summary\":\"`Util.java` defines `Util`. It is imported by `src/main/java/shop/Checkout.java` and `src/main/java/shop/HalfOff.java`.\",\"used_by\":[\"src/main/java/shop/Checkout.java\",\"src/main/java/shop/HalfOff.java\"]},\"hotspot\":false,\"callers\":[{\"symbol_id\":\"src/main/java/shop/Checkout.java::Checkout::checkout\",\"name\":\"checkout\",\"kind\":\"method\",\"file\":\"src/main/java/shop/Checkout.java\",\"line\":11,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"receiver_same_package\",\"call_line\":14,\"text\":\"return formatReceipt(Util.clamp(total));\"},{\"symbol_id\":\"src/main/java/shop/HalfOff.java::HalfOff::apply\",\"name\":\"apply\",\"kind\":\"method\",\"file\":\"src/main/java/shop/HalfOff.java\",\"line\":6,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"import_scoped\",\"call_line\":8,\"text\":\"return clamp(total / 2);\"}]}},\"_meta\":{\"index_scope\":{\"run_mode\":\"standard\",\"content_provenance\":\"template\",\"git_tier\":\"full\",\"status\":\"degraded\",\"degraded_analyses\":[\"No git commits here, so hotspots, ownership and decisions are empty. Commit this folder to git, then run repowise update.\"]},\"semantic_search\":false}}",
+    "tool": "get_context"
+   }
+  ],
+  "target": "src/main/java/shop/Util.java::Util.clamp"
+ },
+ "symbol": "src/main/java/shop/Util.java::Util.clamp(double)"
+}

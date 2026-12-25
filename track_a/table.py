@@ -1,5 +1,5 @@
 """Write the Track A results from the stored answers: `make track-a LANG=python`
-(or typescript).
+(or typescript, or java).
 
 Reads results/track_a/<language>/<repo>/<tool>/answers.jsonl, writes
 results/track_a/<language>/scores.json and docs/results/track-a-<language>.md. No tool is run
@@ -18,8 +18,12 @@ import score  # noqa: E402
 import truth  # noqa: E402
 from registry import ADAPTERS, EXTRA_ROW  # noqa: E402
 
-REPOS_OF = {"python": ("requests", "click", "attrs", "httpx"), "typescript": ("zustand", "h3", "hono")}
-TITLES = {"python": "Python", "typescript": "TypeScript"}
+REPOS_OF = {"python": ("requests", "click", "attrs", "httpx"), "typescript": ("zustand", "h3", "hono"),
+            "java": ("spring-petclinic", "commons-cli", "gson")}
+TITLES = {"python": "Python", "typescript": "TypeScript", "java": "Java"}
+KEY_LINES = {
+    "typescript": "- Key: static only (TypeScript's language server, `docs/truth-typescript.md`); runtime truth is Phase 3b",
+    "java": "- Key: static only so far (Eclipse JDT LS, `docs/truth-java.md`); runtime truth is Phase 3b Part 2"}
 
 
 def use_language(language):
@@ -119,7 +123,11 @@ TEST_NOTES = {"python": ("**Read before comparing tools.** The key counts every 
         "its test files. Python's figures count functions, so the two are not comparable. Most tests are "
         "unnamed callbacks, so a tool can only say which file. CodeGraph's test-file entries are kept for this "
         "question, though its reply cannot tell a call from an import, which costs it precision. "
-        "code-review-graph's query returns direct tests only.")}
+        "code-review-graph's query returns direct tests only."),
+    "java": (
+        "**Read before comparing tools.** Java tests are scored by test method: a method marked `@Test` (or "
+        "another JUnit test annotation, or a JUnit 3 `testX()`), as Python counts test functions. "
+        "code-review-graph's and " + EXTRA_ROW + "'s tests queries return direct test callers only.")}
 
 
 def coverage_note(flags):
@@ -211,6 +219,19 @@ TYPESCRIPT_READING = [
     "not scored: it uses the same language server as the key."]
 
 
+JAVA_READING = [
+    "- Ids carry the parameter types (`Gson.toJson(Object)`), so overloads are separate symbols. A tool's "
+    "answer is matched to an overload by the signature or line it gives; one it gives by name only counts "
+    "as any overload of that name, once (`docs/truth-java.md`).",
+    "- An implementation of an expected method is neither right nor wrong, and neither is an answer the "
+    "key gives for the method an implementation overrides. A method reference (`Lib::over`) is scored apart.",
+    "- Lambdas, anonymous and local classes fold into the method around them. An answer naming a method "
+    "Java writes itself (a record accessor, an enum's `values()`) is set aside.",
+    "- Tools read each repository (gson: its `gson/` module) without build output. Serena is not scored: "
+    "it uses the same kind of language server as the key."]
+READING = {"typescript": TYPESCRIPT_READING, "java": JAVA_READING}
+
+
 def header_lines(cells, query_meta):
     lock = tomllib.loads((truth.PROJECT / "tools.lock.toml").read_text(encoding="utf-8"))["tools"]
     with open(truth.PROJECT / "corpus" / f"{LANGUAGE}.toml", "rb") as f:
@@ -228,7 +249,7 @@ def header_lines(cells, query_meta):
         "- Corpus commits: " + ", ".join(f"{r} {c}" for r, c in commits.items()),
         f"- Query file SHA-256: `{query_meta['sha256']}` ({query_meta['questions']} questions)",
         *([f"- Property list SHA-256: `{sha256(truth.PROPERTIES)[:12]}`"] if LANGUAGE == "python" else
-          ["- Key: static only (TypeScript's language server, `docs/truth-typescript.md`); runtime truth is Phase 3b"]),
+          [KEY_LINES[LANGUAGE]]),
         "- Truth files (SHA-256, first 12): " + "; ".join(
             f"{r}: " + ", ".join(f"{n} {h}" for n, h in files.items()) for r, files in hashes.items()),
         "- Adapter files (SHA-256, first 12): " + ", ".join(f"{n} {h}" for n, h in adapters.items()),
@@ -240,7 +261,7 @@ def header_lines(cells, query_meta):
         "- not_found and error are left out of precision and recall; \"recall, all asked\" counts "
         "them as empty answers.",
         "- An answer that maps to no symbol of the repository is wrong. Library calls are left out.",
-        "- A class is asked for callers and impact only."] + (TYPESCRIPT_READING if LANGUAGE == "typescript" else []) + [""]
+        "- A class is asked for callers and impact only."] + READING.get(LANGUAGE, []) + [""]
 
 
 def main():

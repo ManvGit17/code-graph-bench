@@ -182,7 +182,7 @@ class Adapter:
 
     name = ""
     supports = QUESTIONS
-    languages = ("python", "typescript")
+    languages = ("python", "typescript", "java")
 
     @classmethod
     def supports_in(cls, language):

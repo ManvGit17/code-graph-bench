@@ -6,7 +6,7 @@ others), a tenth of each with no caller in any key, plus every hand-checked symb
 gets only the callers and impact questions: the keys record no callees or covering tests for
 a class.
 
-    python track_a/make_queries.py [python|typescript]
+    python track_a/make_queries.py [python|typescript|java]
 
 Writes track_a/queries/<language>.jsonl and .meta.json. Run once; --force redraws, which
 invalidates every stored answer.
@@ -30,6 +30,9 @@ SETTINGS = {
                "repos": ("requests", "click", "attrs", "httpx")},
     "typescript": {"seed": 20261220, "quota": {"function": 50, "method": 40, "class": 10},
                    "repos": ("zustand", "h3", "hono")},
+    # Java has no free functions: 90 methods (constructors included) and 10 classes.
+    "java": {"seed": 20261224, "quota": {"method": 90, "class": 10},
+             "repos": ("spring-petclinic", "commons-cli", "gson")},
 }
 
 
@@ -50,6 +53,8 @@ def hand_checked(repo, language="python"):
 def in_tests(symbol_id, language):
     if language == "typescript":  # test folders too, as when the hand-check was sampled
         return sample_static.is_test_file(symbol_id)
+    if language == "java":
+        return truth.is_test_file(symbol_id.split("::")[0], "java")
     return truth.is_test_file(symbol_id.split("::")[0])
 
 
@@ -68,7 +73,7 @@ def draw(repo, language="python"):
         n_quiet = min(len(quiet), round(quota / 10))
         for i in rng.sample(quiet, n_quiet) + rng.sample(busy, min(len(busy), quota - n_quiet)):
             chosen[i] = "random"
-    if language == "typescript":  # small repositories have few classes
+    if language in ("typescript", "java"):  # small repositories have few classes
         rest = [i for i in pool if i not in chosen]
         for i in rng.sample(rest, min(len(rest), sum(settings["quota"].values()) - len(chosen))):
             chosen[i] = "random"
@@ -76,10 +81,11 @@ def draw(repo, language="python"):
         chosen.setdefault(i, "hand-check")
     for i in sorted(chosen):
         s = by_id[i]
-        path, qualified = i.split("::")
+        path = i.split("::")[0]
+        qualified, name = truth.names_of(i)
         yield {"query_id": f"{repo}-{len(i)}-{hashlib.sha256(i.encode()).hexdigest()[:12]}",
                "repo": repo, "symbol": i, "path": path, "qualname": qualified,
-               "name": qualified.rsplit(".", 1)[-1], "kind": s["kind"], "line": s["line"],
+               "name": name, "kind": s["kind"], "line": s["line"],
                "start": s["start"], "end": s["end"], "drawn": chosen[i],
                "questions": questions_for(s["kind"])}
 

@@ -1,0 +1,17 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "file": "src/main/java/shop/Util.java",
+     "limit": 1000,
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "symbol": "clamp"
+    },
+    "reply": "**Callers of clamp (2 found)**\n\n- apply (method) - src/main/java/shop/HalfOff.java:8\n- checkout (method) - src/main/java/shop/Checkout.java:14",
+    "tool": "codegraph_callers"
+   }
+  ]
+ },
+ "symbol": "src/main/java/shop/Util.java::Util.clamp(double)"
+}

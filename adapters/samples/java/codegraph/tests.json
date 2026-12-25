@@ -1,0 +1,17 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "depth": 10,
+     "file": "src/main/java/shop/Checkout.java",
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "symbol": "checkout"
+    },
+    "reply": "**Impact: \"checkout\" affects 2 symbols**\n\n**src/main/java/shop/Checkout.java:**\ncheckout:11\n\n**src/test/java/shop/CheckoutTest.java:**\ntestCheckoutHalfOff:9\n",
+    "tool": "codegraph_impact"
+   }
+  ]
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}

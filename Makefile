@@ -1,6 +1,7 @@
-# make track-a LANG=python|typescript|all: score the stored answers. No tool is run.
+# make track-a LANG=python|typescript|java|all: score the stored answers. No tool is run.
+# `all` includes Java once its queries are drawn (Phase 3b).
 PY ?= D:/cgb-data/venvs/fixture/Scripts/python.exe
-LANGS = $(if $(filter all,$(LANG)),python typescript,$(LANG))
+LANGS = $(if $(filter all,$(LANG)),python typescript $(if $(wildcard track_a/queries/java.jsonl),java),$(LANG))
 RUN = PYTHONUTF8=1 PYTHONDONTWRITEBYTECODE=1 $(PY)
 
 .PHONY: track-a test
@@ -12,4 +13,4 @@ track-a:
 	$(if $(filter all,$(LANG)),$(RUN) track_a/summary.py)
 
 test:
-	PYTHONUTF8=1 PYTHONDONTWRITEBYTECODE=1 $(PY) -m pytest truth/python truth/typescript track_a track_b adapters -q -p no:cacheprovider
+	PYTHONUTF8=1 PYTHONDONTWRITEBYTECODE=1 $(PY) -m pytest truth/python truth/typescript truth/java track_a track_b adapters -q -p no:cacheprovider

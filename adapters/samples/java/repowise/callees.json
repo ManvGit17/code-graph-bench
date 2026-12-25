@@ -1,0 +1,20 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "include": [
+      "callees"
+     ],
+     "targets": [
+      "src/main/java/shop/Checkout.java::Checkout.checkout"
+     ]
+    },
+    "reply": "{\"targets\":{\"src/main/java/shop/Checkout.java::Checkout.checkout\":{\"type\":\"symbol\",\"docs\":{\"name\":\"checkout\",\"kind\":\"method\",\"file_path\":\"src/main/java/shop/Checkout.java\",\"qualified_name\":\"src.main.java.shop.Checkout.Checkout.checkout\",\"signature\":\"checkout(List<Item> items, Discount discount) -> String\",\"file_summary\":\"`Checkout.java` defines `Checkout`. It is imported by `src/test/java/shop/CheckoutTest.java`.\",\"used_by\":[\"src/test/java/shop/CheckoutTest.java\"]},\"hotspot\":false,\"callees\":[{\"symbol_id\":\"src/main/java/shop/Checkout.java::Checkout::formatReceipt\",\"name\":\"formatReceipt\",\"kind\":\"method\",\"file\":\"src/main/java/shop/Checkout.java\",\"line\":7,\"confidence\":0.95,\"edge_type\":\"calls\",\"via\":\"same_file\"},{\"symbol_id\":\"src/main/java/shop/Discount.java::Discount::apply\",\"name\":\"apply\",\"kind\":\"method\",\"file\":\"src/main/java/shop/Discount.java\",\"line\":4,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"receiver_typed_same_package\"},{\"symbol_id\":\"src/main/java/shop/Pricing.java::Pricing::subtotal\",\"name\":\"subtotal\",\"kind\":\"method\",\"file\":\"src/main/java/shop/Pricing.java\",\"line\":10,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"receiver_same_package\"},{\"symbol_id\":\"src/main/java/shop/Util.java::Util::clamp\",\"name\":\"clamp\",\"kind\":\"method\",\"file\":\"src/main/java/shop/Util.java\",\"line\":4,\"confidence\":0.9,\"edge_type\":\"calls\",\"via\":\"receiver_same_package\"}]}},\"_meta\":{\"index_scope\":{\"run_mode\":\"standard\",\"content_provenance\":\"template\",\"git_tier\":\"full\",\"status\":\"degraded\",\"degraded_analyses\":[\"No git commits here, so hotspots, ownership and decisions are empty. Commit this folder to git, then run repowise update.\"]},\"semantic_search\":false}}",
+    "tool": "get_context"
+   }
+  ],
+  "target": "src/main/java/shop/Checkout.java::Checkout.checkout"
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}

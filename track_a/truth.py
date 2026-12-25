@@ -1,7 +1,7 @@
 """What each answer key says the right answer is (Phase 2 plan, section 3).
 
 Read from the published copies in truth/data/<language>, so anyone can re-score. Python has
-a static and a runtime key; TypeScript has a static one only (Phase 3a).
+a static and a runtime key; TypeScript (Phase 3a) and Java (Phase 3b Part 1) a static one so far.
 """
 import gzip
 import hashlib
@@ -14,8 +14,8 @@ DATA = PROJECT / "truth" / "data" / "python"
 KEYS = ("static", "runtime")
 KINDS = ("headline", "decorator", "module", "via_external", "property")
 # Per language: its keys, and the kinds scored apart from the headline.
-KEYS_OF = {"python": KEYS, "typescript": ("static",)}
-KINDS_OF = {"python": KINDS, "typescript": (*KINDS, "jsx")}
+KEYS_OF = {"python": KEYS, "typescript": ("static",), "java": ("static",)}
+KINDS_OF = {"python": KINDS, "typescript": (*KINDS, "jsx"), "java": (*KINDS, "reference")}
 # Which targets are properties (make_properties.py): the keys do not say.
 PROPERTIES = PROJECT / "track_a" / "properties" / "python.json"
 
@@ -34,8 +34,22 @@ def is_test_file(path, language="python"):
     name = path.rsplit("/", 1)[-1]
     if language == "typescript":  # Vitest's default; helpers beside the tests are not tests
         return ".test." in name or ".spec." in name
+    if language == "java":  # Maven's layout
+        return path.startswith("src/test/") or "/src/test/" in path
     return (path.startswith(("tests/", "typing_tests/")) or "/tests/" in path
             or name.startswith("test_") or name == "conftest.py")
+
+
+def names_of(symbol_id):
+    """(qualname, name) a tool is asked by. Java ids carry a signature, `Lib.over(int)`, and a
+    constructor is `Lib.<init>(int)`: tools know those as `Lib.over` and `Lib.Lib`."""
+    qualified = symbol_id.split("::", 1)[1]
+    if qualified.endswith(")") and "(" in qualified:  # Java
+        qualified = qualified[:qualified.index("(")]
+        owner, _, name = qualified.rpartition(".")
+        if name == "<init>":
+            qualified = f"{owner}.{owner.rsplit('.', 1)[-1]}"
+    return qualified, qualified.rsplit(".", 1)[-1]
 
 
 def is_test_function(node):
@@ -51,15 +65,19 @@ def kind_of(edge, properties=()):
             return kind
     if edge["kinds"] and set(edge["kinds"]) <= {"jsx", "property"}:  # TypeScript says which
         return "jsx" if "jsx" in edge["kinds"] else "property"
+    if edge["kinds"] == ["reference"]:  # Java: a method reference, `Lib::over`, with no call
+        return "reference"
     return "property" if edge["to"] in properties else "headline"
 
 
 class Truth:
     """One key (static or runtime) for one repository."""
 
-    def __init__(self, edges, covering=None, properties=(), language="python", overrides=()):
+    def __init__(self, edges, covering=None, properties=(), language="python", overrides=(),
+                 test_methods=()):
         self.into, self.out_of = {}, {}
         self.language = language
+        self.test_methods = set(test_methods)  # Java: methods the symbol list marks as tests
         self.implementations, self.declarations = {}, {}  # from TypeScript's overrides list
         for row in overrides:
             self.implementations.setdefault(row["declared"], set()).add(row["implementation"])
@@ -108,7 +126,10 @@ class Truth:
         return self.as_tests(seen)
 
     def as_tests(self, nodes):
-        """What the tests question counts: test functions in Python, test files in TypeScript."""
+        """What the tests question counts: test functions in Python, test files in TypeScript,
+        test methods (@Test and the like, docs/truth-java.md) in Java."""
+        if self.language == "java":
+            return nodes & self.test_methods
         if self.language == "typescript":
             files = {node.split("::")[0] for node in nodes}
             return {f for f in files if is_test_file(f, self.language)}
@@ -122,10 +143,11 @@ def load(repo, data=None, language="python"):
     for s in symbols:
         # From the `def` line: a call in a decorator belongs to the code around the function.
         s.setdefault("start", s["line"])
-    if language == "typescript":
+    if language in ("typescript", "java"):
         overrides = read_jsonl(folder / "overrides.jsonl.gz")
-        return symbols, {"static": Truth(read_jsonl(folder / "static.jsonl.gz"),
-                                         language=language, overrides=overrides)}
+        tests = {s["id"] for s in symbols if s.get("test")}
+        return symbols, {"static": Truth(read_jsonl(folder / "static.jsonl.gz"), language=language,
+                                         overrides=overrides, test_methods=tests)}
     covering = {r["function"]: r["tests"] for r in read_jsonl(folder / "tests_covering.jsonl.gz")}
     listed = json.loads(PROPERTIES.read_text(encoding="utf-8")).get(repo, {})
     properties = set(listed.get("properties", ()))

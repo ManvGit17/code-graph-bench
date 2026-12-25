@@ -1,0 +1,32 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "file_path": "src/main/java/shop/Pricing.java",
+     "name": "lineTotal",
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture"
+    },
+    "reply": "{\n  \"status\": \"found\",\n  \"symbol\": {\n    \"uid\": \"Method:src/main/java/shop/Pricing.java:Pricing.lineTotal#1\",\n    \"name\": \"lineTotal\",\n    \"kind\": \"Method\",\n    \"filePath\": \"src/main/java/shop/Pricing.java\",\n    \"startLine\": 6,\n    \"endLine\": 8\n  },\n  \"epistemic\": \"exact\",\n  \"incoming\": {\n    \"has_method\": [\n      {\n        \"uid\": \"Class:src/main/java/shop/Pricing.java:Pricing\",\n        \"name\": \"Pricing\",\n        \"filePath\": \"src/main/java/shop/Pricing.java\"\n      }\n    ],\n    \"calls\": [\n      {\n        \"uid\": \"Method:src/main/java/shop/Pricing.java:Pricing.subtotal#1\",\n        \"name\": \"subtotal\",\n        \"filePath\": \"src/main/java/shop/Pricing.java\"\n      }\n    ]\n  },\n  \"outgoing\": {\n    \"calls\": [\n      {\n        \"uid\": \"Method:src/main/java/shop/Item.java:Item.price#0\",\n        \"name\": \"price\",\n        \"filePath\": \"src/main/java/shop/Item.java\"\n      },\n      {\n        \"uid\": \"Method:src/main/java/shop/Item.java:Item.quantity#0\",\n        \"name\": \"quantity\",\n        \"filePath\": \"src/main/java/shop/Item.java\"\n      }\n    ]\n  },\n  \"processes\": [\n    {\n      \"id\": \"proc_0_checkout\",\n      \"name\": \"Checkout \u2192 Price\",\n      \"step_index\": 3,\n      \"step_count\": 4\n    },\n    {\n      \"id\": \"proc_1_checkout\",\n      \"name\": \"Checkout \u2192 Quantity\",\n      \"step_index\": 3,\n      \"step_count\": 4\n    }\n  ]\n}\n\n---\n**Next:** If planning changes, use impact({target: \"lineTotal\", direction: \"upstream\", repo: \"D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture\"}) to check blast radius. To see execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes.",
+    "tool": "context"
+   },
+   {
+    "args": {
+     "direction": "upstream",
+     "includeTests": true,
+     "limit": 10000,
+     "maxDepth": 2,
+     "relationTypes": [
+      "CALLS"
+     ],
+     "repo": "D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture",
+     "target": "lineTotal",
+     "target_uid": "Method:src/main/java/shop/Pricing.java:Pricing.lineTotal#1"
+    },
+    "reply": "{\n  \"target\": {\n    \"id\": \"Method:src/main/java/shop/Pricing.java:Pricing.lineTotal#1\",\n    \"name\": \"lineTotal\",\n    \"type\": \"Method\",\n    \"filePath\": \"src/main/java/shop/Pricing.java\"\n  },\n  \"direction\": \"upstream\",\n  \"impactedCount\": 3,\n  \"risk\": \"LOW\",\n  \"riskSharedAxes\": \"LOW\",\n  \"riskScale\": {\n    \"comparableAcrossKinds\": true,\n    \"unusedAxes\": []\n  },\n  \"epistemic\": \"exact\",\n  \"summary\": {\n    \"direct\": 1,\n    \"processes_affected\": 1,\n    \"modules_affected\": 1\n  },\n  \"byDepthCounts\": {\n    \"1\": 1,\n    \"2\": 2\n  },\n  \"affected_processes\": [\n    {\n      \"name\": \"checkout\",\n      \"type\": \"Function\",\n      \"filePath\": \"src/main/java/shop/Checkout.java\",\n      \"affected_process_count\": 2,\n      \"total_hits\": 4,\n      \"earliest_broken_step\": 1\n    }\n  ],\n  \"affected_modules\": [\n    {\n      \"name\": \"Shop\",\n      \"hits\": 3,\n      \"impact\": \"direct\"\n    }\n  ],\n  \"byDepth\": {\n    \"1\": [\n      {\n        \"depth\": 1,\n        \"id\": \"Method:src/main/java/shop/Pricing.java:Pricing.subtotal#1\",\n        \"name\": \"subtotal\",\n        \"filePath\": \"src/main/java/shop/Pricing.java\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": [\n          {\n            \"id\": \"proc_0_checkout\",\n            \"label\": \"Checkout \u2192 Price\",\n            \"processType\": \"cross_community\",\n            \"step\": 2\n          },\n          {\n            \"id\": \"proc_1_checkout\",\n            \"label\": \"Checkout \u2192 Quantity\",\n            \"processType\": \"cross_community\",\n            \"step\": 2\n          }\n        ]\n      }\n    ],\n    \"2\": [\n      {\n        \"depth\": 2,\n        \"id\": \"Method:src/main/java/shop/Checkout.java:Checkout.checkout#2\",\n        \"name\": \"checkout\",\n        \"filePath\": \"src/main/java/shop/Checkout.java\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": [\n          {\n            \"id\": \"proc_1_checkout\",\n            \"label\": \"Checkout \u2192 Quantity\",\n            \"processType\": \"cross_community\",\n            \"step\": 1\n          },\n          {\n            \"id\": \"proc_0_checkout\",\n            \"label\": \"Checkout \u2192 Price\",\n            \"processType\": \"cross_community\",\n            \"step\": 1\n          }\n        ]\n      },\n      {\n        \"depth\": 2,\n        \"id\": \"Method:src/test/java/shop/CheckoutTest.java:CheckoutTest.testSubtotal#0\",\n        \"name\": \"testSubtotal\",\n        \"filePath\": \"src/test/java/shop/CheckoutTest.java\",\n        \"relationType\": \"CALLS\",\n        \"confidence\": 0.85,\n        \"processes\": []\n      }\n    ]\n  }\n}\n\n---\n**Next:** Review d=1 items first (WILL BREAK). To check affected execution flows, READ gitnexus://repo/D:\\cgb-data\\work\\track_a\\gitnexus\\fixture\\fixture/processes.",
+    "tool": "impact"
+   }
+  ]
+ },
+ "symbol": "src/main/java/shop/Pricing.java::Pricing.lineTotal(Item)"
+}

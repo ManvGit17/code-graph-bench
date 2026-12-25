@@ -6,6 +6,7 @@
     python track_a/run.py --repo fixture --tool all             a smoke test on fixture/python
     python track_a/run.py --repo requests --tool all --mutants  the mutant copies (mutate.py)
     python track_a/run.py --lang typescript --repo zustand --tool all
+    python track_a/run.py --lang java --repo commons-cli --tool all
 
 One tool on one repository at a time. Raw output is saved before it is parsed. A question that
 already has raw output is not asked again, so a stopped run continues; --force starts over.
@@ -26,11 +27,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path[:0] = [str(HERE), str(HERE.parent / "adapters"), str(HERE.parent / "truth" / "python"),
-                str(HERE.parent / "truth" / "typescript")]
+                str(HERE.parent / "truth" / "typescript"), str(HERE.parent / "truth" / "java")]
 
 import common  # noqa: E402  (truth/python: memory meter, corpus, process list)
 import pipeline  # noqa: E402  (truth/shared, on the path through common)
 import ts_static  # noqa: E402  (truth/typescript: the TypeScript symbol lister)
+import java_static  # noqa: E402  (truth/java: the Java symbol lister)
 
 import base  # noqa: E402
 import mapping  # noqa: E402
@@ -68,6 +70,12 @@ def queries_file(repo):
     return mutant_record(repo) if "__" in repo else QUERIES
 
 
+def queries_hash(repo):
+    """The fixture's questions are listed here, not drawn into a file: no hash."""
+    file = queries_file(repo)
+    return None if repo == FIXTURE else hashlib.sha256(file.read_bytes()).hexdigest()
+
+
 def queries_for(repo):
     if "__" in repo:
         return json.loads(mutant_record(repo).read_text(encoding="utf-8"))["queries"]
@@ -78,9 +86,9 @@ def queries_for(repo):
         for s in symbols:
             if truth.is_test_file(name, LANGUAGE):
                 continue
+            qualified, short = truth.names_of(s["id"])
             rows.append({"query_id": f"fixture-{len(rows):03}", "repo": FIXTURE, "symbol": s["id"],
-                         "path": name, "qualname": s["id"].split("::")[1],
-                         "name": s["id"].rsplit(".", 1)[-1].split("::")[-1], "kind": s["kind"],
+                         "path": name, "qualname": qualified, "name": short, "kind": s["kind"],
                          "line": s["line"], "start": s["start"], "end": s["end"],
                          "questions": ["callers", "impact2"] if s["kind"] == "class"
                          else list(base.QUESTIONS)})
@@ -92,6 +100,8 @@ def source_of(repo):
         return base.PROJECT / "fixture" / LANGUAGE
     if "__" in repo:
         return common.DATA / "mutants" / "python" / repo.replace("__", "-")
+    if LANGUAGE == "java":  # the clone, or the one module the key covers
+        return java_static.source_root(pipeline.load_corpus(LANGUAGE)[repo])
     return pipeline.clone_dir(LANGUAGE, pipeline.load_corpus(LANGUAGE)[repo])
 
 
@@ -99,6 +109,9 @@ def symbols_by_file(root):
     """{path: its symbols}. Lines: `line` of the definition, `start`..`end` of the whole of it."""
     if LANGUAGE == "python":
         return {name: m.symbols for name, m in common.index_repo(root).items()}
+    if LANGUAGE == "java":
+        listing = java_static.list_symbols(root, common.DATA / "work" / "track_a-listing" / f"{Path(root).name}-java.json")
+        return {rel: info["symbols"] for rel, info in listing["files"].items()}
     listing = ts_static.list_symbols(root, common.DATA / "work" / "track_a-listing" / f"{Path(root).name}.json")
     return {rel: info["symbols"] for rel, info in listing["files"].items()}
 
@@ -135,8 +148,9 @@ def mapper(repo, copy):
         index.add_outside(sorted(p.relative_to(root).as_posix() for p in root.rglob("*")
                                  if p.suffix in mapping.OUTSIDE and p.is_file() and not
                                  {"node_modules", ".git", "dist", "build", "coverage"} & set(p.relative_to(root).parts)))
-    for path in modules:
-        index.add_variables(path, (source_of(repo) / path).read_bytes())
+    if LANGUAGE != "java":  # Java has no code outside a class
+        for path in modules:
+            index.add_variables(path, (source_of(repo) / path).read_bytes())
     return index
 
 
@@ -189,7 +203,7 @@ def fresh_copy(repo, tool):
     (root / "work").mkdir(parents=True)
     copy = root / repo
     # Without installed dependencies, as for Python, where the clone holds none.
-    shutil.copytree(source_of(repo), copy, ignore=shutil.ignore_patterns("__pycache__", "node_modules"))
+    shutil.copytree(source_of(repo), copy, ignore=shutil.ignore_patterns("__pycache__", "node_modules", "target"))
     env = base.environment(tool, root / "home")
     return copy, root / "work", env
 
@@ -252,7 +266,7 @@ def run_cell(repo, tool, args):
         copy, work, env = fresh_copy(repo, tool)
         adapter = cls(copy, work, env, LANGUAGE)
         meta = {"tool": tool, "repo": repo, "started": common.now(),
-                "queries_sha256": hashlib.sha256(queries_file(repo).read_bytes()).hexdigest(),
+                "queries_sha256": queries_hash(repo),
                 "command": [sys.executable, *sys.argv], "other_processes": common.busiest_processes()}
         try:
             meta["index"] = adapter.index()
@@ -280,7 +294,7 @@ def run_cell(repo, tool, args):
     if stopped_early(ordered):
         meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {
             "tool": tool, "repo": repo,
-            "queries_sha256": hashlib.sha256(queries_file(repo).read_bytes()).hexdigest()}
+            "queries_sha256": queries_hash(repo)}
         meta["stopped"] = f"the first {STOP_AFTER} questions all passed the {base.TIMEOUT}s time limit"
         common.write_json(meta_path, meta)
         print(f"  stopped: {meta['stopped']}")
@@ -321,7 +335,7 @@ def mutant_cells(repos, tools):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--lang", default="python", choices=("python", "typescript"))
+    parser.add_argument("--lang", default="python", choices=("python", "typescript", "java"))
     parser.add_argument("--repo", default="all")
     parser.add_argument("--tool", default="all")
     parser.add_argument("--max-jobs", type=int, default=1)

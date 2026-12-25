@@ -244,3 +244,84 @@ def test_gitnexus_anonymous_scopes_are_no_names():
     assert (nested.name, nested.line) == ("persistImpl.hydrate", 241)
     inner = ref("Function:t.test.tsx:fn@34:23.fn@120:76.TestShallow@127:4")
     assert (inner.name, inner.line) == ("TestShallow", 127)
+
+
+# Java: raw replies from a run on fixture/java, saved in samples/java/ (Phase 3b). Each expected
+# set below was checked against the reply itself, not copied from the mapped answer.
+J_MAIN, J_TEST = "src/main/java/shop/", "src/test/java/shop/CheckoutTest.java::CheckoutTest."
+J_CHECKOUT = J_MAIN + "Checkout.java::Checkout.checkout(List,Discount)"
+J_RECEIPT = J_MAIN + "Checkout.java::Checkout.formatReceipt(double)"
+J_APPLY, J_HALF = J_MAIN + "Discount.java::Discount.apply(double)", J_MAIN + "HalfOff.java::HalfOff.apply(double)"
+J_CLAMP, J_SUBTOTAL = J_MAIN + "Util.java::Util.clamp(double)", J_MAIN + "Pricing.java::Pricing.subtotal(List)"
+J_LINE = J_MAIN + "Pricing.java::Pricing.lineTotal(Item)"
+J_T_HALF, J_T_SUB = J_TEST + "testCheckoutHalfOff()", J_TEST + "testSubtotal()"
+J_SYMBOL = {"callers": J_CLAMP, "callees": J_CHECKOUT, "impact2": J_LINE, "tests": J_CHECKOUT}
+J_CALLERS, J_CALLEES = {J_CHECKOUT, J_HALF}, {J_RECEIPT, J_APPLY, J_SUBTOTAL, J_CLAMP}
+J_IMPACT = {J_SUBTOTAL, J_CHECKOUT, J_T_SUB}
+J_EXPECTED = {
+    "graphify": {"callers": J_CALLERS, "callees": J_CALLEES, "impact2": J_IMPACT, "tests": {J_T_HALF}},
+    "codegraph": {"callers": J_CALLERS, "callees": J_CALLEES,
+                  "impact2": J_IMPACT | {J_LINE},           # it lists the symbol itself
+                  "tests": {J_CHECKOUT, J_T_HALF}},         # and here the function in between
+    "codebase-memory-mcp": {"callers": J_CALLERS, "callees": J_CALLEES, "impact2": J_IMPACT,
+                            "tests": {J_T_HALF}},
+    "gitnexus": {"callers": J_CALLERS, "callees": J_CALLEES, "impact2": J_IMPACT, "tests": {J_T_HALF}},
+    "code-review-graph": {"callers": J_CALLERS, "callees": J_CALLEES,
+                          "tests": {J_T_HALF, J_T_SUB}},    # testSubtotal is its own "indirect" guess
+    "repowise": {"callers": J_CALLERS, "callees": J_CALLEES},
+    "prism": {"callers": J_CALLERS, "callees": J_CALLEES, "tests": {J_T_HALF}},
+}
+J_CASES = [(tool, question) for tool, questions in J_EXPECTED.items() for question in questions]
+
+
+@pytest.fixture
+def java():
+    run.use_language("java")
+    yield
+    run.use_language("python")
+
+
+def test_every_java_question_has_a_sample():
+    assert {(t, q) for t, cls in ADAPTERS.items() for q in cls.supports_in("java")} == set(J_CASES)
+
+
+@pytest.mark.parametrize("tool,question", J_CASES)
+def test_parse_java_sample(tool, question, java):
+    sample = json.loads((HERE / "samples" / "java" / tool / f"{question}.json").read_text(encoding="utf-8"))
+    assert sample["symbol"] == J_SYMBOL[question]
+    query = next(q for q in run.queries_for("fixture") if q["symbol"] == sample["symbol"])
+    parsed = ADAPTERS[tool](HERE, HERE, language="java").parse(question, query, sample["raw"])
+    assert parsed.status == "ok", parsed.note
+    index = run.mapper("fixture", run.WORK / tool / "fixture" / "fixture")
+    got = {index.node(r) for r in parsed.refs if not index.outside(r)}
+    assert got == J_EXPECTED[tool][question]
+
+
+JAVA_SYMBOLS = [
+    {"id": "a/Lib.java::Lib", "kind": "class", "line": 1, "start": 1, "end": 30},
+    {"id": "a/Lib.java::Lib.<init>(int)", "kind": "method", "line": 3, "start": 3, "end": 5},
+    {"id": "a/Lib.java::Lib.over(int)", "kind": "method", "line": 7, "start": 7, "end": 9},
+    {"id": "a/Lib.java::Lib.over(String[])", "kind": "method", "line": 11, "start": 11, "end": 13},
+    {"id": "a/Point.java::Point", "kind": "class", "line": 1, "start": 1, "end": 1, "implicit": ["x", "y"]},
+    {"id": "a/Plain.java::Plain", "kind": "class", "line": 1, "start": 1, "end": 2},
+]
+
+
+def test_java_names_signatures_and_overloads():
+    index = mapping.Index(JAVA_SYMBOLS, "/r")
+    assert mapping.split_signature("Lib.over(java.util.List<Map<K, V>>, String...)") == ("Lib.over", "List,String[]")
+    assert index.node(base.Ref("a/Lib.java", "Lib.over(int)")) == "a/Lib.java::Lib.over(int)"
+    assert index.node(base.Ref("a/Lib.java", "over(String...)")) == "a/Lib.java::Lib.over(String[])"
+    assert index.node(base.Ref("a/Lib.java", "over", 12)) == "a/Lib.java::Lib.over(String[])"  # by line
+    assert index.node(base.Ref("a/Lib.java", "Lib.over")) == "a/Lib.java::Lib.over(*)"     # nothing to pick by
+    assert index.node(base.Ref(name="a.Lib.over(int)")) == "a/Lib.java::Lib.over(int)"     # a package path
+
+
+def test_java_constructors_and_implicit_members():
+    index = mapping.Index(JAVA_SYMBOLS, "/r")
+    assert index.node(base.Ref("a/Lib.java", "Lib.Lib")) == "a/Lib.java::Lib.<init>(int)"
+    assert index.node(base.Ref("a/Lib.java", "Lib.<init>")) == "a/Lib.java::Lib.<init>(int)"
+    assert index.node(base.Ref("a/Lib.java", "Lib")) == "a/Lib.java::Lib"              # the class itself
+    assert index.node(base.Ref("a/Plain.java", "Plain.Plain")) == "a/Plain.java::Plain"  # no constructor written
+    assert index.outside(base.Ref("a/Point.java", "Point.x")) and index.outside(base.Ref(name="a.Point.y"))
+    assert not index.outside(base.Ref("a/Lib.java", "Lib.over"))

@@ -1,0 +1,41 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "label": "src/main/java/shop/Checkout.java::.checkout()"
+    },
+    "reply": "Ambiguous: 'src/main/java/shop/Checkout.java::.checkout()' matches 2 nodes in src/main/java/shop/Checkout.java.\n  L6\n    id: src_main_java_shop_checkout_checkout\n  L11\n    id: src_main_java_shop_checkout_checkout_checkout\nRetry with the full node id.",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src_main_java_shop_checkout_checkout"
+    },
+    "reply": "Node: Checkout\n  ID: src_main_java_shop_checkout_checkout\n  Source: src/main/java/shop/Checkout.java L6\n  Type: code\n  Community: .checkout\n  Degree: 3",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "label": "src_main_java_shop_checkout_checkout_checkout"
+    },
+    "reply": "Node: .checkout()\n  ID: src_main_java_shop_checkout_checkout_checkout\n  Source: src/main/java/shop/Checkout.java L11\n  Type: code\n  Community: .checkout\n  Degree: 8",
+    "tool": "get_node"
+   },
+   {
+    "args": {
+     "depth": 10,
+     "relations": [
+      "calls",
+      "indirect_call"
+     ],
+     "target": "src_main_java_shop_checkout_checkout_checkout"
+    },
+    "reply": "Affected nodes for .checkout()\nRelations: calls, indirect_call\nDepth: 6\n- .testCheckoutHalfOff() [calls] src/test/java/shop/CheckoutTest.java:L11",
+    "tool": "affected"
+   }
+  ],
+  "node": "src_main_java_shop_checkout_checkout_checkout"
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}

@@ -1,0 +1,18 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "max_results": 100000,
+     "pattern": "tests_for",
+     "repo_root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture",
+     "target": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Checkout.java::Checkout.checkout"
+    },
+    "reply": "{\"status\":\"ok\",\"pattern\":\"tests_for\",\"target\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Checkout.java::Checkout.checkout\",\"description\":\"Find all tests for a given function or class\",\"summary\":\"Found 2 result(s) for tests_for('D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/main/java/shop/Checkout.java::Checkout.checkout')\",\"result_count\":2,\"results_omitted\":0,\"results\":[{\"id\":25,\"kind\":\"Test\",\"name\":\"testCheckoutHalfOff\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/test/java/shop/CheckoutTest.java::CheckoutTest.testCheckoutHalfOff\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/test/java/shop/CheckoutTest.java\",\"line_start\":9,\"line_end\":12,\"language\":\"java\",\"parent_name\":\"CheckoutTest\",\"is_test\":true,\"indirect\":false},{\"id\":26,\"kind\":\"Test\",\"name\":\"testSubtotal\",\"qualified_name\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/test/java/shop/CheckoutTest.java::CheckoutTest.testSubtotal\",\"file_path\":\"D:/cgb-data/work/track_a/code-review-graph/fixture/fixture/src/test/java/shop/CheckoutTest.java\",\"line_start\":14,\"line_end\":17,\"language\":\"java\",\"parent_name\":\"CheckoutTest\",\"is_test\":true,\"indirect\":true}],\"edges\":[],\"_graph\":{\"updated_at\":\"2026-12-24T10:05:41\",\"age_seconds\":13}}",
+    "tool": "query_graph_tool"
+   }
+  ],
+  "root": "D:/cgb-data/work/track_a/code-review-graph/fixture/fixture"
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}

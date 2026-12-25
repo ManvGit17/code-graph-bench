@@ -219,3 +219,40 @@ def test_typescript_a_javascript_file_named_alone_is_set_aside():
     assert index.outside(Ref(name="examples.handler-fetch"))
     assert index.outside(Ref(name="examples.handler-fetch.run"))
     assert not index.outside(Ref(name="a.f"))
+
+
+def java_key():
+    edge = lambda a, b, *kinds: {"from": a, "to": b, "kinds": list(kinds or ["call"])}
+    return truth.Truth([
+        edge("L.java::L.run()", "L.java::L.over(int)"),
+        edge("L.java::L.run()", "L.java::L", "ctor"),
+        edge("L.java::L.run()", "L.java::L.pick(Supplier)", "reference"),
+        edge("T.java::T.test()", "L.java::L.run()"),
+        edge("T.java::T.helper()", "L.java::L.run()"),
+    ], language="java", test_methods={"T.java::T.test()"})
+
+
+def java_record(question, symbol, answer):
+    return {"repo": "r", "symbol": symbol, "question": question, "status": "ok",
+            "answer": answer, "unmapped": []}
+
+
+def test_java_any_overload_counts_once_and_only_if_expected():
+    key = java_key()
+    right = score.adjusted(java_record("callees", "L.java::L.run()", ["L.java::L.over(*)"]), key)[0]
+    assert right == {"L.java::L.over(int)"}
+    wrong = score.adjusted(java_record("callees", "L.java::L.run()", ["L.java::L.other(*)"]), key)[0]
+    assert wrong == {"L.java::L.other(*)"}
+
+
+def test_java_constructor_and_reference_rules():
+    key = java_key()
+    # A callee given as the constructor counts as the class the key lists.
+    callees = score.adjusted(java_record("callees", "L.java::L.run()", ["L.java::L.<init>(int)"]), key)[0]
+    assert callees == {"L.java::L"}
+    # A method reference is scored apart: neither right nor wrong.
+    assert score.adjusted(java_record("callees", "L.java::L.run()", ["L.java::L.pick(Supplier)"]), key)[0] == set()
+    # Tests are the methods marked as tests, not every caller in a test file.
+    assert key.answer("tests", "L.java::L.over(int)") == {"T.java::T.test()"}
+    assert truth.names_of("L.java::L.Inner.<init>(int)") == ("L.Inner.Inner", "Inner")
+    assert truth.names_of("L.java::L.over(String[])") == ("L.over", "over")

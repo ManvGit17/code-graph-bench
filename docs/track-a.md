@@ -56,6 +56,25 @@ track_a\run.ps1 -Lang typescript -Repo zustand -Tool all -Rerun
 make track-a LANG=typescript
 ```
 
+## Java (Phase 3b)
+
+Same rules, with the differences written in [truth-java.md](truth-java.md#queries-and-scoring):
+- one static key so far, made with Eclipse JDT LS;
+- tests answered by test method;
+- ids carry the parameter types, so overloads are separate, and an answer that names only the method counts as any overload of that name, once;
+- implementations of an expected method are neutral, and method references are scored apart;
+- lambdas, anonymous and local classes are read as the method around them;
+- answers naming a method Java writes itself (a record accessor, an enum's `values()`) are set aside.
+
+Tools read each repository, or gson's `gson/` module, without `target/`. Serena is not scored until runtime truth exists.
+
+```powershell
+track_a\run.ps1 -Lang java -Repo commons-cli -Tool all     # the pilot
+track_a\run.ps1 -Lang java -Repo spring-petclinic,gson -Tool all
+track_a\run.ps1 -Lang java -Repo commons-cli -Tool all -Rerun
+make track-a LANG=java
+```
+
 A tool that does not support a language has no cell: it is listed as "not supported" on the page, never as 0.
 
 ## Invariance

@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "format": "json",
+     "limit": 1000,
+     "max_output_tokens": 1000000,
+     "name_pattern": "^clamp$",
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture"
+    },
+    "reply": "{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"label\",\"lines\",\"in\",\"out\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Util\",\"file\":\"src/main/java/shop/Util.java\",\"rows\":[[\"clamp\",\"Method\",\"4-6\",2,0]]}],\"total\":1,\"returned\":1,\"count\":1,\"has_more\":false,\"truncated\":false}",
+    "tool": "search_graph"
+   },
+   {
+    "args": {
+     "depth": 1,
+     "direction": "inbound",
+     "format": "json",
+     "function_name": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Util.clamp",
+     "include_tests": true,
+     "limit": 5000,
+     "max_output_tokens": 1000000,
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture"
+    },
+    "reply": "{\"function\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Util.clamp\",\"direction\":\"inbound\",\"self_recursive\":false,\"recursive\":false,\"self_call_policy\":\"omitted\",\"callers_total\":2,\"callers_total_relation\":\"eq\",\"callers\":{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"hop\",\"test\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Checkout\",\"rows\":[[\"checkout\",1,false]]},{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.HalfOff\",\"rows\":[[\"apply\",1,false]]}]}}",
+    "tool": "trace_path"
+   }
+  ],
+  "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture"
+ },
+ "symbol": "src/main/java/shop/Util.java::Util.clamp(double)"
+}

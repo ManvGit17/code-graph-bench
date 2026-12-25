@@ -15,7 +15,7 @@ def module_name(path):
 
 class Prism(Adapter):
     name = "prism"
-    languages = ("python",)
+    languages = ("python", "java")
     supports = ("callers", "callees", "tests")  # `neighbours` mixes both directions, so no impact
 
     def index(self):

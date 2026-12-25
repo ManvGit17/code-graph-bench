@@ -1,0 +1,17 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "depth": 2,
+     "file": "src/main/java/shop/Pricing.java",
+     "projectPath": "D:\\cgb-data\\work\\track_a\\codegraph\\fixture\\fixture",
+     "symbol": "lineTotal"
+    },
+    "reply": "**Impact: \"lineTotal\" affects 4 symbols**\n\n**src/main/java/shop/Pricing.java:**\nlineTotal:6, subtotal:10\n\n**src/main/java/shop/Checkout.java:**\ncheckout:11\n\n**src/test/java/shop/CheckoutTest.java:**\ntestSubtotal:14\n",
+    "tool": "codegraph_impact"
+   }
+  ]
+ },
+ "symbol": "src/main/java/shop/Pricing.java::Pricing.lineTotal(Item)"
+}

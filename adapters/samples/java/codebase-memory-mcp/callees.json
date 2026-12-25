@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "format": "json",
+     "limit": 1000,
+     "max_output_tokens": 1000000,
+     "name_pattern": "^checkout$",
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture"
+    },
+    "reply": "{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"label\",\"lines\",\"in\",\"out\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop\",\"file\":\"src/main/java/shop/Checkout.java\",\"rows\":[[\"Checkout\",\"Class\",\"6-16\",1,0]]},{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Checkout\",\"file\":\"src/main/java/shop/Checkout.java\",\"rows\":[[\"checkout\",\"Method\",\"11-15\",1,8]]}],\"total\":2,\"returned\":2,\"count\":2,\"has_more\":false,\"truncated\":false}",
+    "tool": "search_graph"
+   },
+   {
+    "args": {
+     "depth": 1,
+     "direction": "outbound",
+     "format": "json",
+     "function_name": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Checkout.checkout",
+     "include_tests": true,
+     "limit": 5000,
+     "max_output_tokens": 1000000,
+     "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture"
+    },
+    "reply": "{\"function\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Checkout.checkout\",\"direction\":\"outbound\",\"self_recursive\":false,\"recursive\":false,\"self_call_policy\":\"omitted\",\"callees_total\":4,\"callees_total_relation\":\"eq\",\"callees\":{\"qn_rule\":\"qn = qn_prefix == \\\"\\\" ? name : qn_prefix + \\\".\\\" + name\",\"cols\":[\"name\",\"hop\",\"test\"],\"groups\":[{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Checkout\",\"rows\":[[\"formatReceipt\",1,false]]},{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Discount\",\"rows\":[[\"apply\",1,false]]},{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Pricing\",\"rows\":[[\"subtotal\",1,false]]},{\"qn_prefix\":\"D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture.src.main.java.shop.Util\",\"rows\":[[\"clamp\",1,false]]}]}}",
+    "tool": "trace_path"
+   }
+  ],
+  "project": "D-cgb-data-work-track_a-codebase-memory-mcp-fixture-fixture"
+ },
+ "symbol": "src/main/java/shop/Checkout.java::Checkout.checkout(List,Discount)"
+}
