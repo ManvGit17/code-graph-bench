@@ -256,3 +256,89 @@ def test_java_constructor_and_reference_rules():
     assert key.answer("tests", "L.java::L.over(int)") == {"T.java::T.test()"}
     assert truth.names_of("L.java::L.Inner.<init>(int)") == ("L.Inner.Inner", "Inner")
     assert truth.names_of("L.java::L.over(String[])") == ("L.over", "over")
+
+
+def test_java_runtime_key_names_what_ran():
+    edge = lambda a, b: {"from": a, "to": b, "kinds": ["call"]}  # noqa: E731
+    up, down, odd = "U.java::U.f(int)", "D.java::D.f(int)", "O.java::O.f(int)"
+    shape, run, test = "S.java::S.area()", "R.java::R.run()", "T.java::T.test()"
+
+    def key(**extra):
+        return truth.Truth([edge(run, down), edge(test, run)], {down: [test]}, language="java", test_methods={test},
+                           overrides=[{"declared": up, "implementation": down}], **extra)
+
+    runtime = key(no_body={shape})
+    # Naming the parent's method, by id or by name only, or one with no body: neither right nor wrong.
+    for answer in (up, "U.java::U.f(*)", shape):
+        assert score.adjusted(java_record("callees", run, [answer]), runtime)[0] == set()
+    # The override that ran is right, and an unrelated method of that name is still wrong.
+    assert score.adjusted(java_record("callees", run, [down, odd]), runtime) == ({down, odd}, {down})
+    # Asked about the parent's method: the override's callers and tests are not wrong.
+    assert score.adjusted(java_record("callers", up, [run, odd]), runtime)[0] == {odd}
+    assert score.adjusted(java_record("tests", up, [test]), runtime)[0] == set()
+    # A question about a method with no body is not judged at all.
+    records = [java_record("callers", shape, [run]), java_record("callers", down, [run])]
+    cell = score.summarize(records, {"r": {"runtime": runtime}}, "runtime", "seed")
+    assert (cell["asked"], cell["precision"], cell["recall"]) == (1, 1.0, 1.0)
+    # None of this touches a static key.
+    assert score.adjusted(java_record("callees", run, [up]), key())[0] == {up}
+
+
+def test_java_class_or_file_can_mean_its_initialiser():
+    edge = lambda a, b, kind: {"from": a, "to": b, "kinds": ["call", kind]}  # noqa: E731
+    key = truth.Truth([edge("T.java::T.<clinit>", "L.java::L.over(int)", "module"),
+                       edge("U.java::U.run()", "L.java::L.over(int)", "call"),
+                       edge("V.java::V.<initializer>", "U.java::U.run()", "module")], language="java")
+
+    def left(question, *answer):
+        return score.adjusted(java_record(question, "L.java::L.over(int)", list(answer)), key)[0]
+
+    # The class or the file stands for its initialiser: scored apart, neither right nor wrong.
+    assert left("callers", "T.java::T", "T.java::<module>") == set()
+    assert left("impact2", "T.java::T", "V.java::V") == set()
+    # No call from an initialiser there: still a wrong answer.
+    assert left("callers", "U.java::U", "V.java::V", "U.java::<module>") == {
+        "U.java::U", "V.java::V", "U.java::<module>"}
+    # ... and it is found in the module row.
+    records = [java_record("callers", "L.java::L.over(int)", ["T.java::T"])]
+    assert score.other_kind_recall(records, {"r": {"static": key}}, "static", "module", "callers") == [1, 1]
+
+
+def test_java_nested_class_is_not_also_its_constructor():
+    symbol = lambda name, kind: {"id": f"L.java::{name}", "kind": kind, "line": 1, "start": 1, "end": 9}  # noqa: E731
+    index = mapping.Index([symbol("L", "class"), symbol("L.Builder", "class"),
+                           symbol("L.Builder.<init>()", "method")], "/r")
+    assert index.node(Ref("L.java", "Builder")) == "L.java::L.Builder"
+    assert index.node(Ref("L.java", "Builder.Builder")) == "L.java::L.Builder.<init>()"
+    # A method of an anonymous class, as a callee: finer than the key, set aside.
+    assert index.is_folded(Ref("L.java", "L$1.run"))
+    assert not index.is_folded(Ref("L.java", "L.Inner$Deep.run"))
+    assert index.is_folded(Ref("L.java", "run", 5))  # by its line: no symbol starts there
+    assert not index.is_folded(Ref("L.java", "run", 1))  # one does, so the name was misread
+    # As a caller it is the code around it.
+    index.add_folded({"L.java": [{"name": "run", "qual": "L$1.run", "line": 5}]})
+    assert index.node(Ref("L.java", "L$1.run#0")) == "L.java::L.Builder.<init>()"
+
+
+def test_java_overload_written_with_its_parameter_count():
+    symbol = lambda name: {"id": f"L.java::L.{name}", "kind": "method", "line": 1, "start": 1, "end": 9}  # noqa: E731
+    index = mapping.Index([symbol("f(int)"), symbol("f(String)"), symbol("f(int,Supplier)")], "/r")
+    assert index.node(Ref("L.java", "L.f#1(String)")) == "L.java::L.f(String)"
+    assert index.node(Ref("L.java", "L.f#2")) == "L.java::L.f(int,Supplier)"
+    assert index.node(Ref("L.java", "L.f#2(int,Supplier[])")) == "L.java::L.f(int,Supplier)"
+    assert index.node(Ref("L.java", "L.f#1")) == "L.java::L.f(*)"
+
+
+@pytest.mark.parametrize("repo", ["spring-petclinic", "commons-cli", "gson"])
+def test_gate_on_the_real_java_keys(repo):
+    """Every drawn query, both keys: the key's own answer scores 1, a made-up one 0."""
+    keys = truth.load(repo, language="java")[1]
+    queries = [q for q in truth.read_jsonl(truth.PROJECT / "track_a" / "queries" / "java.jsonl") if q["repo"] == repo]
+    for name, key in keys.items():
+        for question in score.QUESTIONS:
+            asked = [(q["symbol"], key.answer(question, q["symbol"])) for q in queries if question in q["questions"]]
+            right = [dict(java_record(question, s, sorted(a)), repo=repo) for s, a in asked]
+            wrong = [dict(java_record(question, s, ["X.java::X.no()"]), repo=repo) for s, a in asked if a]
+            cell = score.summarize(right, {repo: keys}, name, "seed")
+            assert (cell["precision"], cell["recall"]) == (1.0, 1.0), (name, question)
+            assert score.summarize(wrong, {repo: keys}, name, "seed")["right"] == 0, (name, question)

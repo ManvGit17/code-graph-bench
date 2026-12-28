@@ -1,7 +1,7 @@
 """What each answer key says the right answer is (Phase 2 plan, section 3).
 
-Read from the published copies in truth/data/<language>, so anyone can re-score. Python has
-a static and a runtime key; TypeScript (Phase 3a) and Java (Phase 3b Part 1) a static one so far.
+Read from the published copies in truth/data/<language>, so anyone can re-score. Python and Java
+have a static and a runtime key; TypeScript a static one so far.
 """
 import gzip
 import hashlib
@@ -14,7 +14,7 @@ DATA = PROJECT / "truth" / "data" / "python"
 KEYS = ("static", "runtime")
 KINDS = ("headline", "decorator", "module", "via_external", "property")
 # Per language: its keys, and the kinds scored apart from the headline.
-KEYS_OF = {"python": KEYS, "typescript": ("static",), "java": ("static",)}
+KEYS_OF = {"python": KEYS, "typescript": ("static",), "java": KEYS}
 KINDS_OF = {"python": KINDS, "typescript": (*KINDS, "jsx"), "java": (*KINDS, "reference")}
 # Which targets are properties (make_properties.py): the keys do not say.
 PROPERTIES = PROJECT / "track_a" / "properties" / "python.json"
@@ -74,10 +74,14 @@ class Truth:
     """One key (static or runtime) for one repository."""
 
     def __init__(self, edges, covering=None, properties=(), language="python", overrides=(),
-                 test_methods=()):
+                 test_methods=(), no_body=None):
         self.into, self.out_of = {}, {}
         self.language = language
         self.test_methods = set(test_methods)  # Java: methods the symbol list marks as tests
+        # Java's runtime key names the method that ran, so a call written against a parent's
+        # method shows up under the override, and one to a method with no body not at all.
+        self.names_what_ran = no_body is not None
+        self.no_body = set(no_body or ())
         self.implementations, self.declarations = {}, {}  # from TypeScript's overrides list
         for row in overrides:
             self.implementations.setdefault(row["declared"], set()).add(row["implementation"])
@@ -136,6 +140,10 @@ class Truth:
         return {node for node in nodes if is_test_function(node)}
 
 
+def read_covering(folder):
+    return {r["function"]: r["tests"] for r in read_jsonl(folder / "tests_covering.jsonl.gz")}
+
+
 def load(repo, data=None, language="python"):
     """(symbols, {key: Truth}) for one repository."""
     folder = (data or data_dir(language)) / repo
@@ -146,9 +154,14 @@ def load(repo, data=None, language="python"):
     if language in ("typescript", "java"):
         overrides = read_jsonl(folder / "overrides.jsonl.gz")
         tests = {s["id"] for s in symbols if s.get("test")}
-        return symbols, {"static": Truth(read_jsonl(folder / "static.jsonl.gz"), language=language,
-                                         overrides=overrides, test_methods=tests)}
-    covering = {r["function"]: r["tests"] for r in read_jsonl(folder / "tests_covering.jsonl.gz")}
+        keys = {"static": Truth(read_jsonl(folder / "static.jsonl.gz"), language=language,
+                                overrides=overrides, test_methods=tests)}
+        if language == "java":
+            keys["runtime"] = Truth(
+                read_jsonl(folder / "runtime.jsonl.gz"), read_covering(folder), language=language,
+                overrides=overrides, test_methods=tests, no_body={s["id"] for s in symbols if s.get("abstract")})
+        return symbols, keys
+    covering = read_covering(folder)
     listed = json.loads(PROPERTIES.read_text(encoding="utf-8")).get(repo, {})
     properties = set(listed.get("properties", ()))
     return symbols, {

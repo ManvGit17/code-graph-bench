@@ -19,7 +19,8 @@ from registry import ADAPTERS  # noqa: E402
 
 OUT = truth.PROJECT / "docs" / "results" / "track-a.md"
 # (language, key) columns, in order. A language with no scores yet says why in its column.
-ALL_COLUMNS = [("python", "static"), ("python", "runtime"), ("typescript", "static"), ("java", "static")]
+ALL_COLUMNS = [("python", "static"), ("python", "runtime"), ("typescript", "static"), ("java", "static"),
+               ("java", "runtime")]
 PENDING = {"java": "Phase 3b: no stored answers yet"}  # said in place of a language with no scores
 
 
@@ -28,13 +29,17 @@ def load(language):
     return json.loads(path.read_text(encoding="utf-8"))["scores"]
 
 
+def key_missing(language):
+    return "runtime" not in table.truth.KEYS_OF[language]
+
+
 def cell(scores, tool, question, key, language):
     table.use_language(language)
     cls = ADAPTERS[tool]
     if key not in table.keys_for(tool):
-        return "not scored: LSP-backed" + ("; runtime truth in 3b" if language != "python" else "")
+        return "not scored: LSP-backed" + ("; runtime truth in 3b" if key_missing(language) else "")
     if question not in cls.supports_in(language):
-        return "not supported"
+        return table.unsupported(tool)
     found = [s for s in scores[language] if (s["tool"], s["question"], s["key"], s["repo"])
              == (tool, question, key, "all")]
     if not found:
@@ -55,7 +60,8 @@ def main():
            "labelled extra row, asked and scored like the others.", "",
            "Read before comparing columns: the keys differ. Python's static key and TypeScript's are both made "
            "with a language server; the TypeScript key is incomplete, so TypeScript precision is a lower bound. "
-           "TypeScript 'tests' counts test files, Python's counts test functions. A cell is never 0 when a tool "
+           "A runtime key knows only the calls the tests made, so its precision is a lower bound too. "
+           "TypeScript 'tests' counts test files, Python's and Java's count test functions. A cell is never 0 when a tool "
            "does not support a language: it says so.", ""]
     for language in scores:
         table.use_language(language)

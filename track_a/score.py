@@ -18,6 +18,14 @@ Rules (also in the generated table):
   - Java: `C.<init>(...)` is treated as Python's `C.__init__`. An answer the mapper could only
     read as "some overload of this name" (`Lib.over(*)`) is right if the key expects any
     overload of that name, and counts once.
+  - Java: tools name field initialisers and `static {}` blocks after the class or the file. A
+    caller given as the class `C` or as the file is read as `C`'s initialiser when the key has a
+    call from there: scored apart as module code, like Python's. Otherwise it is wrong.
+  - Java's runtime key names the method that ran. A call written against a parent's method is the
+    same call, so naming that method instead of the override is neither right nor wrong; so are
+    the callers of an override when the parent's method was asked about. A method with no body
+    never runs (a lambda, proxy or mock does): the runtime key does not judge it, as a callee or
+    as the symbol asked about. These two rules were fixed before any Java runtime score was seen.
   - No answers: no precision. Empty key: no recall. Both are counted, not hidden.
   - not_found and error answers are left out of precision and recall; "recall, all asked"
     counts them as answering nothing.
@@ -49,6 +57,21 @@ def any_overload(answer, expected):
             node = matches[0] if matches else node
         resolved.add(node)
     return resolved
+
+
+def initialisers_meant(node, question, symbol, key):
+    """Java: the initialisers that call the asked symbol from the class or file `node` names."""
+    if key.language != "java" or question == "callees":
+        return set()
+    targets = {symbol, constructed_class(symbol), *key.declarations.get(symbol, ())}
+    if question == "impact2":  # or that call one of its direct callers
+        targets |= key.answer("callers", symbol)
+    callers = set().union(*(key.into.get(t, {}).get("module", set()) for t in targets))
+    if node.endswith("::<module>"):
+        return {c for c in callers if c.split("::")[0] == node.split("::")[0]}
+    return {c for c in callers if c.rpartition(".")[0] == node}
+
+
 BOOTSTRAPS = 1000
 
 
@@ -63,6 +86,7 @@ def adjusted(record, key):
     question, symbol = record["question"], record["symbol"]
     expected = key.answer(question, symbol)
     answer = any_overload(set(record["answer"]), expected) - {symbol}
+    answer = {a for a in answer if not initialisers_meant(a, question, symbol, key)}
     if question == "callees":
         for node in list(answer):
             cls = constructed_class(node)
@@ -70,6 +94,9 @@ def adjusted(record, key):
                 answer.discard(node)
                 answer.add(cls)
         answer -= set().union(*(key.implementations.get(e, set()) for e in expected)) - expected
+        if key.names_what_ran:
+            parents = set().union(key.no_body, *(key.declarations.get(e, set()) for e in expected)) - expected
+            answer = any_overload(answer, parents) - parents
     if question in ("callers", "callees"):
         other = set().union(*(key.answer(question, symbol, k) for k in truth.KINDS_OF[key.language][1:]))
         answer -= other - expected
@@ -83,6 +110,9 @@ def adjusted(record, key):
             answer -= key.answer(question, constructed_class(symbol)) - expected
         for declared in key.declarations.get(symbol, ()):
             answer -= key.answer(question, declared) - expected
+        if key.names_what_ran:
+            for override in key.implementations.get(symbol, ()):
+                answer -= key.answer(question, override) - expected
     return answer, expected
 
 
@@ -107,6 +137,7 @@ def mean(values):
 
 def summarize(records, keys_by_repo, key_name, seed):
     """One cell: the records of one tool, one question, one or all repositories."""
+    records = [r for r in records if r["symbol"] not in keys_by_repo[r["repo"]][key_name].no_body]
     statuses = {s: sum(r["status"] == s for r in records)
                 for s in ("ok", "not_found", "error", "unsupported")}
     rows, unanswered_expected = [], 0
@@ -142,8 +173,11 @@ def other_kind_recall(records, keys_by_repo, key_name, kind, question):
     for r in records:
         if r["status"] != "ok" or r["question"] != question:
             continue
-        want = keys_by_repo[r["repo"]][key_name].answer(question, r["symbol"], kind)
-        found += len(want & set(r["answer"]))
+        key = keys_by_repo[r["repo"]][key_name]
+        want = key.answer(question, r["symbol"], kind)
+        got = set(r["answer"]).union(*(initialisers_meant(a, question, r["symbol"], key)
+                                       for a in r["answer"]))
+        found += len(want & got)
         expected += len(want)
     return [found, expected]
 

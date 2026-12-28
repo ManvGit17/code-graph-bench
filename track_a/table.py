@@ -23,7 +23,7 @@ REPOS_OF = {"python": ("requests", "click", "attrs", "httpx"), "typescript": ("z
 TITLES = {"python": "Python", "typescript": "TypeScript", "java": "Java"}
 KEY_LINES = {
     "typescript": "- Key: static only (TypeScript's language server, `docs/truth-typescript.md`); runtime truth is Phase 3b",
-    "java": "- Key: static only so far (Eclipse JDT LS, `docs/truth-java.md`); runtime truth is Phase 3b Part 2"}
+    "java": "- Keys: static (Eclipse JDT LS) and runtime (the repositories' own tests under a tracer): `docs/truth-java.md`"}
 
 
 def use_language(language):
@@ -46,9 +46,14 @@ def sha256(path):
 
 def keys_for(tool):
     """Serena is LSP-backed: circular against a static key made with a language server."""
-    if LANGUAGE == "python":
-        return ("runtime",) if tool == "serena" else truth.KEYS
-    return () if tool == "serena" else truth.KEYS_OF[LANGUAGE]
+    keys = truth.KEYS_OF[LANGUAGE]
+    return tuple(k for k in keys if k != "static") if tool == "serena" else keys
+
+
+def unsupported(tool):
+    """Serena does read Java and TypeScript; it has not been run on them yet."""
+    waits = tool == "serena" and LANGUAGE not in ADAPTERS[tool].languages
+    return "not run yet (Phase 3b Part 4)" if waits else "not supported"
 
 
 def load_cells(query_hash):
@@ -148,11 +153,11 @@ def render(result, cells, header, outside=None):
             rows = []
             for tool, cls in ADAPTERS.items():
                 if key not in keys_for(tool):
-                    why = "not scored: LSP-backed" + ("; needs runtime truth (Phase 3b)" if LANGUAGE != "python" else "")
+                    why = "not scored: LSP-backed" + ("; needs runtime truth (Phase 3b)" if "runtime" not in truth.KEYS_OF[LANGUAGE] else "")
                     rows.append([label(tool)] + [why] + [""] * 8)
                     continue
                 if question not in cls.supports_in(LANGUAGE):
-                    rows.append([label(tool)] + ["not supported"] + [""] * 8)
+                    rows.append([label(tool)] + [unsupported(tool)] + [""] * 8)
                     continue
                 found = [s for s in result["scores"] if (s["tool"], s["question"], s["key"], s["repo"])
                          == (tool, question, key, "all")]
@@ -227,8 +232,11 @@ JAVA_READING = [
     "key gives for the method an implementation overrides. A method reference (`Lib::over`) is scored apart.",
     "- Lambdas, anonymous and local classes fold into the method around them. An answer naming a method "
     "Java writes itself (a record accessor, an enum's `values()`) is set aside.",
-    "- Tools read each repository (gson: its `gson/` module) without build output. Serena is not scored: "
-    "it uses the same kind of language server as the key."]
+    "- **The runtime key knows only what the tests ran.** A correct answer about a call no test makes counts "
+    "as wrong, so its precision is a lower bound. It names the override that ran: naming the parent's method "
+    "is neither right nor wrong. It does not judge a method with no body.",
+    "- Tools read each repository (gson: its `gson/` module) without build output. Serena is never scored "
+    "against the static key, which is made with the same kind of language server."]
 READING = {"typescript": TYPESCRIPT_READING, "java": JAVA_READING}
 
 
