@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic",
+    "--tool",
+    "codegraph",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-26T14:08:34+00:00",
+  "index": {
+    "output": "\u250c  Initializing CodeGraph\n\u2502\n\u25c6  Initialized in D:\\cgb-data\\work\\track_a\\codegraph\\spring-petclinic\\spring-petclinic\n\u2502\nScanning files...\nParsing code...\nResolving refs...\nLinking dynamic dispatch...\n\u2502\n\u25c6  Indexed 77 files\n\u2502\n\u25cf  944 nodes, 1,450 edges in 1.7s\n\u2502\n\u2514  Done\n\n"
+  },
+  "index_seconds": 4.7,
+  "peak_memory_mb": 514,
+  "queries_sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
+  "raw_published": true,
+  "raw_sha256": "4cb4bb69c07ad6ecd2a329050db5cb2b68bf5d8957693623b9944508312dc6ac",
+  "repo": "spring-petclinic",
+  "started": "2026-12-26T14:08:26+00:00",
+  "tool": "codegraph",
+  "wall_seconds": 7.9
+}

@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "gson",
+    "--tool",
+    "gitnexus",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-26T14:19:47+00:00",
+  "index": {
+    "output": "argets; dropped: TypeAdapters$32.create, TypeAdapters$33.create, SqlDateTypeAdapter$1.create, SqlTimeTypeAdapter$1.create, SqlTimestampTypeAdapter$1.create, +2 more)\",\"TypeAdapterFactory.create (39 targets; dropped: TypeAdapters$32.create, TypeAdapters$33.create, SqlDateTypeAdapter$1.create, SqlTimeTypeAdapter$1.create, SqlTimestampTypeAdapter$1.create, +2 more)\",\"TypeAdapterFactory.create (39 targets; dropped: TypeAdapters$32.create, TypeAdapters$33.create, SqlDateTypeAdapter$1.create, SqlTimeTypeAdapter$1.create, SqlTimestampTypeAdapter$1.create, +2 more)\",\"TypeAdapterFactory.create (39 targets; dropped: TypeAdapters$32.create, TypeAdapters$33.create, SqlDateTypeAdapter$1.create, SqlTimeTypeAdapter$1.create, SqlTimestampTypeAdapter$1.create, +2 more)\"],\"fanoutCap\":32,\"msg\":\"interface-dispatch: members over the fan-out cap dropped implementors (their CALLS edges were not emitted)\"}\n{\"level\":40,\"time\":1798294680846,\"name\":\"gitnexus\",\"truncation\":{\"truncated\":true,\"entryPointCandidatesDropped\":383,\"entryPointsUnexplored\":86,\"walksCutByBudget\":83,\"tracesDepthCapped\":58,\"calleesDropped\":808,\"processesDropped\":0},\"msg\":\"[processes] 477 flows reported, but whole flows are MISSING: 383 of 583 candidate entry point(s) never ranked in, 86 ranked entry point(s) never traced, 0 deduplicated flow(s) dropped at maxProcesses, 58 trace(s) cut at maxTraceDepth, 808 callee(s) skipped at maxBranching, 83 walk(s) cut by the per-entry trace budget. An absent flow does NOT mean the code path does not exist.\"}\n{\"level\":40,\"time\":1798294686510,\"name\":\"gitnexus\",\"msg\":\"GitNexus: FTS extension unavailable; continuing without FTS features. extension install for fts failed with exit code 1: Error: IO exception: HTTP Returns: 404, Failed to download extension: \\\"fts\\\" from https://extension.ladybugdb.com/v0.18.1/win_amd64/fts/libfts.lbug_extension.; LOAD fts had failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts.\"}\n"
+  },
+  "index_seconds": 76.9,
+  "peak_memory_mb": 5389,
+  "queries_sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
+  "raw_published": true,
+  "raw_sha256": "5acfb7a79a47bdfd6fada2ddb4f1cc5c613070dc1fb524f3b78bd14fa45ca994",
+  "repo": "gson",
+  "started": "2026-12-26T14:16:50+00:00",
+  "tool": "gitnexus",
+  "wall_seconds": 176.4
+}

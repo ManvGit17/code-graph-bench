@@ -1,0 +1,27 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "commons-cli",
+    "--tool",
+    "repowise",
+    "--force",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-26T14:08:01+00:00",
+  "index": {
+    "output": "6 pages built from code, not written by a model                          \n  Search                  full-text only                                                            \n  Elapsed                 40.7s                                                                     \n\n  What stood out                                                                                    \n  Hotspot       src/main/java/org/apache/commons/cli/PatternOptionBuilder.java, changed in 60       \n                commits                                                                             \n                Also in the dashboard: health and dead code.                                        \n\n  Connected         Claude Code, VS Code  \n  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         \n  Also installed    Cursor, OpenCode, GitHub Copilot CLI                        \n                    repowise agents add --target=cursor,opencode,copilot --yes  \n\n  Next              Ask your agent                                                                  \n                    \"Before I change                                                                \n                    src/main/java/org/apache/commons/cli/PatternOptionBuilder.java, use Repowise    \n                    to tell me what depends on it, who knows it best, and what tends to break with  \n                    it.\"                                                                            \n  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           \n  Repo report  .repowise/reports/repo-report.html  (template, free)                                 \n  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        \n  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   \n\n  Health check: 4/20 lowest-health files had a bug fix in the last 6 months, 2.23x the 9% baseline.\n\n"
+  },
+  "index_seconds": 48.8,
+  "peak_memory_mb": 514,
+  "queries_sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
+  "raw_published": true,
+  "raw_sha256": "5fc5c93756b1502aa20ed18a299708250c3898b0a3c3d3fc275b7ca294b76ef4",
+  "repo": "commons-cli",
+  "started": "2026-12-26T14:06:50+00:00",
+  "tool": "repowise",
+  "wall_seconds": 71.3
+}

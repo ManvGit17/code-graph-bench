@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "commons-cli",
+    "--tool",
+    "codebase-memory-mcp",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-26T04:54:09+00:00",
+  "index": {
+    "output": "{\"project\":\"D-cgb-data-work-track_a-codebase-memory-mcp-commons-cli-commons-cli\",\"excluded\":{\"dirs\":[\".git\",\".settings\"],\"count\":2,\"truncated\":false},\"not_indexed_files_count\":11,\"not_indexed_files\":{\"files\":[{\"path\":\".classpath\",\"reason\":\"gitignore\"},{\"path\":\".project\",\"reason\":\"gitignore\"},{\"path\":\"src/site/resources/images/1x1.gif\",\"reason\":\"ignored-suffix\"},{\"path\":\"src/site/resources/images/logo.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"src/site/resources/images/options.png\",\"reason\":\"ignored-suffix\"}],\"count\":11,\"truncated\":true,\"note\":\"Excluded by design (gitignore/.cbmignore/skip-lists); examples only \u2014 full list in 'logfile'.\"},\"skipped_count\":0,\"unresolved_calls_count\":36,\"parse_partial_count\":0,\"parse_unusable_count\":0,\"files_indexed\":128,\"parse_partial_pct\":0.0,\"nodes\":1924,\"edges\":12681,\"expected_nodes\":1924,\"expected_edges\":12681,\"adr_present\":false,\"adr_hint\":\"Project indexed. Consider creating an Architecture Decision Record: explore the codebase with get_architecture(aspects=['all']), then use manage_adr(mode='update') to persist architectural insights across sessions.\",\"artifact_present\":false,\"status\":\"indexed\"}"
+  },
+  "index_seconds": 49.0,
+  "peak_memory_mb": 56,
+  "queries_sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
+  "raw_published": true,
+  "raw_sha256": "207f0ce6bbaa7be0b28461403607e4a9708f2ed8fe88d8e281344970164dc419",
+  "repo": "commons-cli",
+  "started": "2026-12-26T04:52:57+00:00",
+  "tool": "codebase-memory-mcp",
+  "wall_seconds": 72.3
+}

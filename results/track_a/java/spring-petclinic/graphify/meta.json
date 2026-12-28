@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic",
+    "--tool",
+    "graphify",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-26T14:08:19+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\spring-petclinic\\spring-petclinic (no LLM needed)...\n[graphify watch] 36 file(s) not classified (no supported extension or shebang), skipped: .editorconfig, .gitattributes, .gitignore, Dockerfile, application-mysql.properties, application-postgres.properties (+30 more)\n[graphify watch] warning: 36 of 132 files seen (27%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.\n  AST cache: 0/73 files served from cache (0%); 73 to extract\n[graphify watch] Rebuilt: 692 nodes, 1569 edges, 37 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\spring-petclinic\\spring-petclinic\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 7 .sql file(s) contributed nothing to the graph because a dependency is missing: tree_sitter_sql not installed. Install it with: pip install \"graphifyy[sql]\" (#1745)\n  warning: 8 code file(s) yielded no symbols (0.02 MB) \u2014 a data file, or source this extractor models no symbols for: build.gradle, pom.xml, settings.gradle, src/main/java/org/springframework/samples/petclinic/model/package-info.java, src/main/java/org/springframework/samples/petclinic/owner/package-info.java (+3 more)\n"
+  },
+  "index_seconds": 7.1,
+  "peak_memory_mb": 788,
+  "queries_sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
+  "raw_published": true,
+  "raw_sha256": "a2ba166fff1044bb8f6bb9fe783b05df6cba26464ef2bf8f37032bdba61cc93e",
+  "repo": "spring-petclinic",
+  "started": "2026-12-26T14:08:08+00:00",
+  "tool": "graphify",
+  "wall_seconds": 11.4
+}

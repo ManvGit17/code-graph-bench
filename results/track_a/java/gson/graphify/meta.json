@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "gson",
+    "--tool",
+    "graphify",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-26T14:15:20+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\gson\\gson (no LLM needed)...\n[graphify watch] 10 file(s) not classified (no supported extension or shebang), skipped: .classpath, .project, LICENSE, gson.pro, org.eclipse.core.resources.prefs, org.eclipse.jdt.apt.core.prefs (+4 more)\n  AST cache: 0/216 files served from cache (0%); 216 to extract\n  AST extraction: 100/216 uncached files (46%) [4 workers]\n  AST extraction: 200/216 uncached files (92%) [4 workers]\n  AST extraction: 216/216 uncached files (100%) [4 workers]\n[graphify watch] Rebuilt: 4499 nodes, 16962 edges, 190 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\gson\\gson\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 7 code file(s) yielded no symbols (0.03 MB) \u2014 a data file, or source this extractor models no symbols for: pom.xml, src/main/java/com/google/gson/annotations/package-info.java, src/main/java/com/google/gson/internal/package-info.java, src/main/java/com/google/gson/package-info.java, src/main/java/com/google/gson/reflect/package-info.java (+2 more)\n"
+  },
+  "index_seconds": 17.9,
+  "peak_memory_mb": 919,
+  "queries_sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
+  "raw_published": true,
+  "raw_sha256": "d37aec2dbb0b0ce01e2ab0483a129f0f696da42abcfbc829fbe88768041c7033",
+  "repo": "gson",
+  "started": "2026-12-26T14:14:49+00:00",
+  "tool": "graphify",
+  "wall_seconds": 31.9
+}
