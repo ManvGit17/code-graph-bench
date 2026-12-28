@@ -63,6 +63,8 @@ def draw(repo, language="python"):
     symbols, keys = truth.load(repo, language=language)
     by_id = {s["id"]: s for s in symbols}  # a redefined name (property pair) is one symbol
     pool = sorted(i for i in by_id if not in_tests(i, language))
+    if language == "java":  # interfaces and annotation types have no callees, tests or callers
+        pool = [i for i in pool if by_id[i]["kind"] in settings["quota"]]
     called = {i for i in pool if any(k.any_into.get(i) for k in keys.values())}
     rng = random.Random(f"{settings['seed']}-{repo}")
     chosen = {}
@@ -78,7 +80,8 @@ def draw(repo, language="python"):
         for i in rng.sample(rest, min(len(rest), sum(settings["quota"].values()) - len(chosen))):
             chosen[i] = "random"
     for i in hand_checked(repo, language):
-        chosen.setdefault(i, "hand-check")
+        if language != "java" or i in pool:
+            chosen.setdefault(i, "hand-check")
     for i in sorted(chosen):
         s = by_id[i]
         path = i.split("::")[0]
@@ -90,10 +93,26 @@ def draw(repo, language="python"):
                "questions": questions_for(s["kind"])}
 
 
+def add_runtime(language):
+    """A runtime key was added after the draw. Record its hashes; the queries stay as drawn, and
+    the files they were drawn from must be the same."""
+    path = HERE / "queries" / f"{language}.meta.json"
+    meta = json.loads(path.read_text(encoding="utf-8"))
+    for repo, drawn_from in meta["truth_files"].items():
+        now = truth.file_hashes(repo, language=language)
+        if any(now.get(n) != h for n, h in drawn_from.items() if n.startswith(("static", "symbols", "overrides"))):
+            raise SystemExit(f"{repo}: the static key changed since the queries were drawn")
+        meta["truth_files"][repo] = now
+    path.write_bytes((json.dumps(meta, indent=2, sort_keys=True) + "\n").encode())
+    print(f"recorded the runtime files of {', '.join(meta['truth_files'])}")
+
+
 def main():
     named = [a for a in sys.argv[1:] if not a.startswith("-")]
     language = named[0] if named else "python"
     out = HERE / "queries" / f"{language}.jsonl"
+    if "--add-runtime" in sys.argv:
+        return add_runtime(language)
     if out.exists() and "--force" not in sys.argv:
         raise SystemExit(f"{out} exists; --force redraws it")
     repos = SETTINGS[language]["repos"]

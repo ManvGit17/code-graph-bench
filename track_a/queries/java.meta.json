@@ -1,0 +1,36 @@
+{
+  "questions": 1158,
+  "seed": 20261224,
+  "sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
+  "symbols": {
+    "commons-cli": 106,
+    "gson": 106,
+    "spring-petclinic": 100
+  },
+  "truth_files": {
+    "commons-cli": {
+      "overrides.jsonl.gz": "f929065bcde1c5b41eb48c69c3a1c20b34f65037d03d59ca07592e5401c942ae",
+      "runtime.jsonl.gz": "b2fea2c72c7020bbe53ac78027725ca4da5934da0e0ca0c5ad9e218b0e1b8139",
+      "static.jsonl.gz": "ccab4d594c8748fa03b4c27e9fc70c250aa3ee2191dd114a4441ccce0592c4c7",
+      "symbols.jsonl.gz": "e685cce6920e99d5c67972c716d693250e7deacb788050c529dfb59bbabda484",
+      "tests-summary.json.gz": "21f357d6f36e21ce5745963eb4d1fa0a539c5c2ea0ca17d4b77d31977c409027",
+      "tests_covering.jsonl.gz": "4ee19a0a5f90c6d598bac6016e49f49910b2183548bc5301e1057579aea4a725"
+    },
+    "gson": {
+      "overrides.jsonl.gz": "67de54475ab01e5c1bd2aa69259ab5d4097a30d9cffe63781d03f8438be0c212",
+      "runtime.jsonl.gz": "bcb65d3a6c2de5d24c4e228f815d0f98e11b898d3ce475b7621d46bf522c4212",
+      "static.jsonl.gz": "4d05dc0c0daed3fe78ee71a417d9f39364f4cbd6570d6c64a011c9d254675260",
+      "symbols.jsonl.gz": "3181c055684125a0f3dd7e6afd9d6ec07a4a2735ac2cc603d4092ce445c7bdff",
+      "tests-summary.json.gz": "1da7a3a14ce2f3f97e76c7537f8cb55ad7d0351e29847615d67f1cf791dc26f8",
+      "tests_covering.jsonl.gz": "b741930188fe2ee221eae65704a810a736b8dbc8547473f84a8ca5d2044a08ac"
+    },
+    "spring-petclinic": {
+      "overrides.jsonl.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "runtime.jsonl.gz": "644d48abb6d688c4b4174ac13326769c4e309e2dad36360a42371102dd822f4e",
+      "static.jsonl.gz": "d131f6f61301a1935941e87a8b3716defcdc9ebf0456e39a41182943451b3660",
+      "symbols.jsonl.gz": "e8cc20093c81662bc66adb893dec791fbbd1ae2e7d0cfaf8970407f8ef536448",
+      "tests-summary.json.gz": "4f7e0b3c3c5f10fbc439b0260027d7484db7541c47987c704b97ad3ecde3636e",
+      "tests_covering.jsonl.gz": "e9ccb0ba779ff3c296d45f88e093bb25c14f649e98db989bdd99469f85d99347"
+    }
+  }
+}
