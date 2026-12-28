@@ -9,7 +9,7 @@ from pathlib import Path
 
 PROJECT = Path(__file__).resolve().parents[1]
 START, END = "<!-- generated:start -->", "<!-- generated:end -->"
-LANGUAGES = {"python": "Python", "typescript": "TypeScript"}
+LANGUAGES = {"python": "Python", "typescript": "TypeScript", "java": "Java"}
 
 
 def count(path):
@@ -18,8 +18,8 @@ def count(path):
 
 
 def block():
-    lines = ["| language | repository | commit | symbols | static edges | questions asked |",
-             "| --- | --- | --- | --- | --- | --- |"]
+    lines = ["| language | repository | commit | symbols | static edges | runtime edges | questions asked |",
+             "| --- | --- | --- | --- | --- | --- | --- |"]
     totals = {}
     for language, title in LANGUAGES.items():
         queries = PROJECT / "track_a" / "queries" / f"{language}.meta.json"
@@ -32,9 +32,11 @@ def block():
                 .read_text(encoding="utf-8").splitlines()]
         for repo in repos:
             folder = PROJECT / "truth" / "data" / language / repo["name"]
+            runtime = folder / "runtime.jsonl.gz"
             asked = sum(len(r["questions"]) for r in rows if r["repo"] == repo["name"])
             lines.append(f"| {title} | {repo['name']} | `{repo['commit'][:12]}` | "
-                         f"{count(folder / 'symbols.jsonl.gz')} | {count(folder / 'static.jsonl.gz')} | {asked} |")
+                         f"{count(folder / 'symbols.jsonl.gz')} | {count(folder / 'static.jsonl.gz')} | "
+                         f"{count(runtime) if runtime.exists() else 'not yet'} | {asked} |")
         totals[language] = meta["questions"]
     lines += ["", "Results pages (generated): " + ", ".join(
         f"[{p.stem}](docs/results/{p.name})" for p in sorted((PROJECT / "docs" / "results").glob("*.md")))]
