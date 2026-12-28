@@ -59,19 +59,21 @@ make track-a LANG=typescript
 ## Java (Phase 3b)
 
 Same rules, with the differences written in [truth-java.md](truth-java.md#queries-and-scoring):
-- one static key so far, made with Eclipse JDT LS;
+- two keys: static (Eclipse JDT LS) and runtime (the projects' own tests under a tracer);
+- under the runtime key, naming the parent's method instead of the override that ran is neutral, and a method with no body is not judged;
 - tests answered by test method;
 - ids carry the parameter types, so overloads are separate, and an answer that names only the method counts as any overload of that name, once;
 - implementations of an expected method are neutral, and method references are scored apart;
 - lambdas, anonymous and local classes are read as the method around them;
 - answers naming a method Java writes itself (a record accessor, an enum's `values()`) are set aside.
 
-Tools read each repository, or gson's `gson/` module, without `target/`. Serena is not scored until runtime truth exists.
+Tools read each repository, or gson's `gson/` module, without `target/`. Serena has not been run on Java yet (Phase 3b Part 4); it will be scored against the runtime key only.
 
 ```powershell
 track_a\run.ps1 -Lang java -Repo commons-cli -Tool all     # the pilot
 track_a\run.ps1 -Lang java -Repo spring-petclinic,gson -Tool all
-track_a\run.ps1 -Lang java -Repo commons-cli -Tool all -Rerun
+track_a\run.ps1 -Lang java -Repo spring-petclinic -Tool all -Rerun     # the smallest repo
+python track_a/calibrate_petclinic.py                                  # after petclinic has answers
 make track-a LANG=java
 ```
 
@@ -106,4 +108,6 @@ A cell (tool x repository) whose first 50 questions all pass the 60 s limit is n
 
 `make track-a` also runs `track_a/classify.py`, which writes `docs/results/track-a-python-taxonomy.md`. Where it differs from the plan: it covers callers and callees only (impact and tests misses follow from missed call edges), and the plan's `other` is split into property reads, `__x__` methods and the rest, a split added after seeing how large `other` was.
 
-The hand check found one bug: an answer naming `C.__init__` was not recognised as the call `C()`. It was fixed afterwards, so the agreement figure is for the rules as they were when checked. The other two disagreements were mistakes in the hand labels.
+TypeScript and Java use `track_a/classify_lines.py`, which reads the source line of each call instead of a syntax tree, and the static key only. The categories are nearly the same, but the methods differ, so compare across languages with care. One known limit: TypeScript functions that share a name in one test file share an id, so a few wrong answers by such a caller may get the wrong category. Scores are not affected.
+
+In Python, the hand check found one bug: an answer naming `C.__init__` was not recognised as the call `C()`. It was fixed afterwards, so the agreement figure is for the rules as they were when checked. The other two disagreements were mistakes in the hand labels.
