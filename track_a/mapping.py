@@ -28,6 +28,7 @@ import re
 
 SEPARATORS = re.compile(r"::|/|\.")
 SIGNATURE = re.compile(r"\((.*)\)$")  # Java: `over(int)`, `checkout(java.util.List<Item>, Discount)`
+ARGUMENTS = re.compile(r"#(\d+)$")  # Java: `over#1`, the number of parameters
 GENERICS = re.compile(r"<[^<>]*>")
 EXTENSIONS = {".py": "__init__", ".ts": "index", ".tsx": "index", ".mts": "index",
               ".cts": "index"}  # extension -> the file that stands for its folder
@@ -38,18 +39,27 @@ TS_VARIABLE = re.compile(r"^(?:export\s+)?(?:declare\s+)?(?:const|let|var)\s+([A
 
 def split_signature(name):
     """`Lib.over(int)` -> ("Lib.over", "int"); `apply()` -> ("apply", ""); `f` -> ("f", None).
+    Some tools add the number of parameters: `over#1(int)` is `over(int)`; `over#1` gives "#1".
     Types are reduced as the Java key writes them: no type arguments, last name only."""
     name = name.strip()
     match = SIGNATURE.search(name)
     if not match:
-        return name, None
+        count = ARGUMENTS.search(name)
+        return (name[:count.start()], count.group(0)) if count else (name, None)
     params = match.group(1)
     while GENERICS.search(params):
         params = GENERICS.sub("", params)
     types = [t.strip().replace("...", "[]").replace(" ", "") for t in params.split(",") if t.strip()]
     types = [t.split(".")[-1] if "[" not in t else t.split("[")[0].split(".")[-1] + t[t.index("["):]
              for t in types]
-    return name[:match.start()], ",".join(types)
+    return ARGUMENTS.sub("", name[:match.start()]), ",".join(types)
+
+
+def same_count(node, sig):
+    """Does this Java id have as many parameters as the signature (`int,String` or `#2`)?"""
+    count = lambda types: len(types.split(",")) if types else 0  # noqa: E731
+    own = signature_of(node)
+    return own is not None and count(own) == (int(sig[1:]) if sig.startswith("#") else count(sig))
 
 
 def parts_of(name):
@@ -89,7 +99,7 @@ class Index:
                 path, qualified = s["id"].split("::", 1)
                 self.implicit.setdefault(path, set()).add(f"{qualified}.{member}")
         self.variables = {}  # file -> names assigned at module level
-        self.folded = {}  # file -> [{name, qual, line}]: what the TypeScript key folds away
+        self.folded = {}  # file -> [{name, qual, line}]: what the key folds away (not Python)
         self.outside_names = set()  # dotted names of the JavaScript files
         self.dotted = {}  # every dotted suffix of a module path -> files
         for path in self.files:
@@ -169,7 +179,10 @@ class Index:
         Several overloads of one name, and nothing to pick by: `name(*)`."""
         ids = set(ids)
         if sig is not None and len(ids) > 1:
-            ids = {i for i in ids if signature_of(i) == sig} or ids
+            ids = ({i for i in ids if signature_of(i) == sig}
+                   or {i for i in ids if same_count(i, sig)} or ids)
+        # Java: `Builder` is the nested class Lib.Builder, not also its constructor.
+        ids = {i for i in ids if i.rsplit(".<init>(", 1)[0] == i or i.rsplit(".<init>(", 1)[0] not in ids}
         if len(ids) == 1:
             return ids.pop()
         bases = {i[:i.index("(")] for i in ids if signature_of(i) is not None}
@@ -217,7 +230,11 @@ class Index:
         return self.enclosing(path, line) if fold else None
 
     def is_folded(self, ref):
-        """A TypeScript node finer than the key's symbols (not a module-level variable)."""
+        """A node finer than the key's symbols (not a module-level variable): in TypeScript a
+        callback or object member, in Java a method of an anonymous class (`Lib$1.run`)."""
+        if ref.path.endswith(".java"):
+            starts = {s["line"] for s in self.by_file.get(self.relative(ref.path), [])}
+            return re.search(r"\$\d+", ref.name) is not None or bool(ref.line and ref.line not in starts)
         path = self.relative(ref.path) if ref.path else ""
         if path in self.files and not path.endswith(".py") and not self.module_variable(ref):
             if ref.line:

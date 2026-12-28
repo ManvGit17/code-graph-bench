@@ -131,8 +131,13 @@ def whole_span(query, modules):
 
 
 def folded_by_file(root):
-    """TypeScript: the named function expressions and object-literal members the key folds away."""
-    out = common.DATA / "work" / "track_a-listing" / f"{Path(root).name}-folded.json"
+    """What the key folds away. TypeScript: named function expressions and object-literal members.
+    Java: methods of anonymous classes."""
+    out = common.DATA / "work" / "track_a-listing" / f"{Path(root).name}-{LANGUAGE}-folded.json"
+    if LANGUAGE == "java":
+        files = sorted(symbols_by_file(root))
+        subprocess.run(["java", str(java_static.HERE / "ListFolded.java"), str(root), str(out), *files], check=True)
+        return json.loads(out.read_text(encoding="utf-8"))
     subprocess.run(["node", str(ts_static.HERE / "list_folded.js"), str(ts_static.TYPESCRIPT), str(root),
                     str(out)], check=True)
     return json.loads(out.read_text(encoding="utf-8"))
@@ -142,8 +147,9 @@ def mapper(repo, copy):
     modules = symbols_by_file(source_of(repo))
     index = mapping.Index(definitions(modules), str(copy))
     index.add_files(modules)
-    if LANGUAGE == "typescript":
+    if LANGUAGE != "python":
         index.add_folded(folded_by_file(source_of(repo)))
+    if LANGUAGE == "typescript":
         root = source_of(repo)
         index.add_outside(sorted(p.relative_to(root).as_posix() for p in root.rglob("*")
                                  if p.suffix in mapping.OUTSIDE and p.is_file() and not

@@ -15,5 +15,12 @@ if ($Rerun) { $options += '--rerun' }
 if ($Reparse) { $options += '--reparse' }
 if ($Force) { $options += '--force' }
 if ($Mutants) { $options += '--mutants' }
-& $python "$PSScriptRoot\run.py" @options
+# Below-normal priority, which the tools inherit, so the machine stays usable meanwhile.
+$shell = Get-Process -Id $PID
+$before = $shell.PriorityClass
+try {
+    $shell.PriorityClass = 'BelowNormal'
+    & $python "$PSScriptRoot\run.py" @options
+}
+finally { $shell.PriorityClass = $before }
 exit $LASTEXITCODE
