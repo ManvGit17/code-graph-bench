@@ -56,7 +56,7 @@ static,gson,src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.val
 static,gson,src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.value(long),"src/main/java/com/google/gson/internal/bind/TypeAdapters.java::TypeAdapters.IntegerFieldsTypeAdapter.write(JsonWriter,T)",right
 static,gson,src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.value(long),src/test/java/com/google/gson/GsonTest.java::GsonTest.testNewJsonWriter_Custom(),right
 static,gson,src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.value(long),src/test/java/com/google/gson/GsonTest.java::GsonTest.testNewJsonWriter_Default(),right
-static,gson,src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.value(long),src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java::OverrideCoreTypeAdaptersTest.<clinit>,missing
+static,gson,src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.value(long),src/test/java/com/google/gson/OverrideCoreTypeAdaptersTest.java::OverrideCoreTypeAdaptersTest.<clinit>,right
 static,gson,src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.value(long),src/test/java/com/google/gson/functional/JavaTimeTest.java::JavaTimeTest.testCustomAdapter(),right
 static,gson,src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.value(long),src/test/java/com/google/gson/functional/JdkOptionalTest.java::JdkOptionalTest.testCustomAdapterPrecedence(),right
 static,gson,src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.value(long),src/test/java/com/google/gson/internal/bind/JsonTreeWriterTest.java::JsonTreeWriterTest.testObject(),right
