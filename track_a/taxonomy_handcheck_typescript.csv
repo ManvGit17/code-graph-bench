@@ -1,0 +1,31 @@
+what,repo,key,caller,target,lines,by_hand,script_at_check
+wrong,h3,static,test/dist.test.ts::<module>,src/h3.ts::H3,44 51 57 64 152,module-level,module-level
+miss,zustand,static,tests/vanilla/basic.test.ts::<module>,src/vanilla.ts::StoreApi.subscribe,103,module-level,module-level
+wrong,zustand,static,tests/persistAsync.test.tsx::Counter,src/react.ts::createImpl.useBoundStore,84 130 167 247 304 359 404 456 500 553 595 745 791,direct,direct
+miss,h3,static,test/rules/middleware.test.ts::appWithContextProbe,src/h3.ts::H3,21,ctor,ctor
+wrong,zustand,static,src/middleware/immer.ts::<module>,src/middleware/immer.ts::immerImpl,,other,other
+wrong,zustand,static,src/traditional.ts::createWithEqualityFnImpl,src/traditional.ts::useStoreWithEqualityFn,75,direct,direct
+wrong,hono,static,src/utils/cookie.ts::makeSignature,src/utils/jwt/jwt.ts::sign,46,untyped-member,untyped-member
+wrong,h3,static,test/rules/match.test.ts::<module>,src/h3.ts::H3.all,460,module-level,module-level
+miss,hono,static,benchmarks/routers/src/hono.mts::createHonoRouter,src/router.ts::Router.add,10,common-name,common-name
+miss,hono,static,runtime-tests/deno/middleware.test.tsx::<module>,src/hono-base.ts::Hono.fetch,124,module-level,module-level
+miss,hono,static,src/jsx/dom/index.test.tsx::Counter,src/jsx/hooks/index.ts::useInsertionEffect,2186 2200 2203 2220,direct,direct
+miss,hono,static,src/hono-base.ts::Hono.mount,src/hono-base.ts::Hono.#addRoute,381,self-member,self-member
+wrong,hono,static,benchmarks/jsx/src/react-jsx/hono.ts::render,src/helper/css/index.test.tsx::toString,3,untyped-member,untyped-member
+miss,hono,static,src/helper/streaming/text.test.ts::<module>,src/context.ts::Context,8,module-level,module-level
+miss,h3,static,src/utils/static.ts::serveStatic,src/utils/static.ts::ServeStaticOptions.getContents,291,typed-member,typed-member
+miss,h3,static,src/utils/fingerprint.ts::getRequestFingerprint.addComponent,src/utils/fingerprint.ts::escapeComponent,43,direct,direct
+miss,hono,static,src/middleware/compress/index.test.ts::<module>,src/context.ts::Context.body,41 47 53 59,module-level,module-level
+miss,zustand,static,tests/persistSync.test.tsx::createStore,src/react.ts::create,103 697,re-export,direct
+miss,hono,static,src/jsx/context-isolation.test.ts::Fallback,src/jsx/base.ts::jsx,274 511 545 573 627 652,re-export,direct
+miss,h3,static,test/unit/timing.test.ts::<module>,src/utils/timing.ts::withServerTiming,58 69 77 113,module-level,module-level
+miss,h3,static,src/utils/event-stream.ts::EventStream.constructor,src/response.ts::HTTPResponse.constructor,81,ctor,ctor
+miss,h3,static,test/unit/sse.test.ts::<module>,src/utils/internal/event-stream.ts::formatEventStreamMessages,22 47,module-level,module-level
+miss,hono,static,src/helper/streaming/stream.test.ts::<module>,src/helper/streaming/stream.ts::stream,12 30 60 92 112,module-level,module-level
+miss,hono,static,src/jsx/context-isolation.test.ts::<module>,src/jsx/base.ts::JSXNode.toString,142 167 178 208 615 640 659,module-level,module-level
+miss,hono,static,src/adapter/cloudflare-pages/handler.test.ts::<module>,src/adapter/cloudflare-pages/handler.ts::serveStatic,260 279,module-level,module-level
+miss,zustand,static,src/middleware/devtools.ts::getTrackedConnectionState,src/vanilla.ts::StoreApi.getState,172,untyped-member,untyped-member
+miss,h3,static,src/utils/cache.ts::withCacheIsolation._handlerWithCacheIsolation,src/utils/internal/staged-headers.ts::getStagedHeader,123,direct,direct
+wrong,hono,static,src/adapter/deno/websocket.ts::<module>,src/hono-base.ts::Hono.onError,,other,other
+miss,hono,static,src/adapter/aws-lambda/handler.ts::handle,src/adapter/aws-lambda/handler.ts::EventProcessor.createRequest,257,untyped-member,untyped-member
+miss,h3,static,test/route.test.ts::<module>,src/types/h3.ts::H3.register,14 31 45 68 88,module-level,module-level

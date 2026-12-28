@@ -10,6 +10,9 @@ track-a:
 	$(if $(filter python,$(LANGS)),$(RUN) track_a/classify.py)
 	$(if $(filter python,$(LANGS)),$(RUN) track_a/invariance.py)
 	$(if $(filter typescript,$(LANGS)),$(RUN) track_a/calibrate_hono.py)
+	$(if $(filter typescript,$(LANGS)),$(RUN) track_a/classify_lines.py typescript)
+	$(if $(filter java,$(LANGS)),$(RUN) track_a/classify_lines.py java)
+	$(if $(filter java,$(LANGS)),$(RUN) track_a/calibrate_petclinic.py)
 	$(if $(filter all,$(LANG)),$(RUN) track_a/summary.py)
 
 test:
