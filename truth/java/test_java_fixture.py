@@ -65,6 +65,7 @@ def test_maven_import_ok(static_out):
     assert meta["maven_import"]["last"] == "OK", meta["maven_import"]
     assert meta["counts"]["call_sites_without_definition"] == 0
     assert meta["maven_import"]["compile_errors"]["files"] == 0
+    assert meta["maven_import"]["compile_errors"]["files_reported_on"] == meta["maven_import"]["compile_errors"]["files_listed"]
 
 
 def test_static_equals_expected(static_out):
@@ -292,3 +293,22 @@ def test_java_level_setting(tmp_path):
     settings = java_static.jdt_settings(path)
     assert settings["java"]["configuration"]["maven"]["userSettings"] == str(path)
     assert java_static.SETTINGS["java"]["configuration"]["maven"]["userSettings"] == str(java_static.MAVEN_SETTINGS)
+
+
+def test_compile_errors_are_counted(tmp_path):
+    """A file that does not compile is reported, so a broken import cannot pass as clean.
+    The folder name has an "@", as every corpus clone's does: Python writes it as %40, JDT LS not."""
+    root = tmp_path / "repo@abc123"
+    (root / "src" / "main" / "java" / "b").mkdir(parents=True)
+    shutil.copy(FIXTURE / "pom.xml", root / "pom.xml")
+    (root / "src" / "main" / "java" / "b" / "Good.java").write_text(
+        "package b;\n\npublic class Good {\n    static int one() {\n        return 1;\n    }\n\n"
+        "    static int two() {\n        return one() + one();\n    }\n}\n", encoding="utf-8", newline="\n")
+    (root / "src" / "main" / "java" / "b" / "Broken.java").write_text(
+        "package b;\n\npublic class Broken {\n    static int three() {\n        return Missing.value();\n    }\n}\n",
+        encoding="utf-8", newline="\n")
+    run_static(root, tmp_path / "out")
+    meta = json.loads((tmp_path / "out" / "meta_static.json").read_text(encoding="utf-8"))
+    errors = meta["maven_import"]["compile_errors"]
+    assert errors["files_reported_on"] == errors["files_listed"] == 2
+    assert errors["files"] == 1 and "src/main/java/b/Broken.java" in errors["by_file"]

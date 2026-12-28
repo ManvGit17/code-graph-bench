@@ -137,17 +137,36 @@ class Extractor:
         return {"last": status[-1] if status else None, "errors": errors[:10],
                 "error_count": len(errors)}
 
-    def compile_errors(self):
-        """Files JDT LS could not compile, from its diagnostics: inside broken code, calls can
-        lose their target. The last non-empty error list per file (closing a file clears it)."""
-        latest = {}
-        for m in self.server.notifications:
-            if m.get("method") == "textDocument/publishDiagnostics":
-                errors = [d for d in m["params"]["diagnostics"] if d.get("severity") == 1]
-                if errors:
-                    latest[m["params"]["uri"]] = errors
-        files = {self.relative(uri) or uri: errors for uri, errors in latest.items()}
-        return {"files": len(files), "errors": sum(len(e) for e in files.values()),
+    def compile_errors(self, timeout=300):
+        """Files JDT LS cannot compile: inside broken code, calls can lose their target.
+
+        JDT LS reports a file's errors some time after it is opened, and clears them when it is
+        closed, so this runs at the end: open every file, read diagnostics until every file has
+        been reported on (or the timeout), then close them all.
+        """
+        # Matched by decoded path, not by URI text: Python writes "@" as "%40", JDT LS as "@",
+        # and every corpus clone's folder name has one (gson@e44a74aa3147).
+        uris = [(self.root / rel).as_uri() for rel in self.files]
+        start = len(self.server.notifications)
+        for rel in sorted(self.files):
+            self.server.open(self.root / rel, "java")
+        reported, deadline = {}, time.monotonic() + timeout
+        while True:
+            self.server.request("workspace/symbol", {"query": "cgb-drain"})  # reads pending notices
+            for m in self.server.notifications[start:]:
+                rel = (self.relative(m["params"]["uri"])
+                       if m.get("method") == "textDocument/publishDiagnostics" else None)
+                if rel:
+                    reported[rel] = [d for d in m["params"]["diagnostics"] if d.get("severity") == 1]
+            start = len(self.server.notifications)
+            if len(reported) == len(uris) or time.monotonic() > deadline:
+                break
+            time.sleep(5)
+        for uri in uris:
+            self.server.notify("textDocument/didClose", {"textDocument": {"uri": uri}})
+        files = {rel: e for rel, e in reported.items() if e}
+        return {"files_reported_on": len(reported), "files_listed": len(uris),
+                "files": len(files), "errors": sum(len(e) for e in files.values()),
                 "by_file": {f: [len(e), f"line {e[0]['range']['start']['line'] + 1}: "
                                 + e[0]["message"][:150]]
                             for f, e in sorted(files.items())[:40]}}
@@ -306,7 +325,7 @@ class Extractor:
             progress(f"{len(overrides)} implementation pairs, {time.monotonic() - clock:.0f}s; reverse check next")
             check = self.consistency(0.10, seed=1)
             status = self.project_status()  # after everything: errors can be logged at any time
-            self.server.request("workspace/symbol", {"query": "cgb-drain"})  # reads pending notices
+            progress("checking which files compile")
             status["compile_errors"] = self.compile_errors()
         finally:
             self.server.close()
@@ -415,7 +434,9 @@ def extract(root, out_dir, repo, work_dir):
           f"{len(overrides)} implementation pairs, {meta['wall_seconds']}s, peak {meta['peak_memory_mb']} MB")
     print(f"Maven import: {status['last']}, {status['error_count']} errors logged, "
           f"{status['workspace_log']['errors']} errors in JDT LS's own log")
-    print(f"compile errors: {status['compile_errors']['errors']} in {status['compile_errors']['files']} files")
+    errors = status["compile_errors"]
+    print(f"compile errors: {errors['errors']} in {errors['files']} files "
+          f"({errors['files_reported_on']} of {errors['files_listed']} files reported on)")
     for message in status["workspace_log"]["messages"]:
         print(f"    JDT LS error: {message}")
     if check["server_failed_on"]:
