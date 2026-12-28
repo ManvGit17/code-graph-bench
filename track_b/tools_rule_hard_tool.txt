@@ -1,0 +1,1 @@
+The tools you may use are Read, Grep and Glob, and the code-graph tool `{tool}` (its tools have `{tool}` in their names; if you cannot see them, load them with ToolSearch first). Start with `{tool}`: ask it the question before anything else. Then check or complete its answer with Read, Grep or Glob if you need to.

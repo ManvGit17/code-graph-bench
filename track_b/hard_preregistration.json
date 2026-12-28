@@ -1,0 +1,17 @@
+{
+ "written": "2026-12-28",
+ "before_any_call": true,
+ "gate": "The baseline arm answers the 5 h3 tasks first. If it passes 4 or 5, the tasks are too easy: stop. If it passes 3 or fewer, go on, with a new approval for the other arms. No task is dropped because of its result.",
+ "never_pooled": "These tasks are chosen to be hard for text search, which favours graph tools by design. They are reported apart from the first 60 tasks.",
+ "files": {
+  "hard_tasks_draft.jsonl": "77007571359adc962a118cd5eaeb6150f9363c47f5959539b698825ca6acecd8",
+  "make_hard_tasks.py": "49c8d9bd1ee1a3b703d262d76e4e32910818700ff44403e743be0f98f673bfe7",
+  "hard_calls.py": "34dd8dae8e02f672f474a13de02b5287509cd0073e34f942531d105246420483",
+  "hard_run_order.json": "b86b027741ba467a284ceab7f9a22066a861e567f6d8bbe123fad9cb66dfec67",
+  "prompt.md": "df9ead9a6b3da37b48670d0c5c89a2d675826c4f92764cf13540f46ec725f7d8",
+  "tools_rule_baseline.txt": "314e03e16c37c4423f87df590d4b222230e5c246976c3eab67cfca4204232fb3",
+  "tools_rule_hard_tool.txt": "af22c2a4b551ab4610ee005f50815bc4b504ba2c5ff1e1692e89da38990f48ef",
+  "grade.py": "141fbab014f0928adbf8be9d3fe9e35654b87166b59c98a57b33ac91657e386a"
+ },
+ "amendments": []
+}

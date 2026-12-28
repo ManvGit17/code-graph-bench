@@ -12,21 +12,25 @@ import make_tasks
 import truth
 
 OUT = Path("D:/cgb-data/track_b/results/pilot")
+HARD = OUT.parent / "hard"  # the harder tasks are kept apart
 
 
 def main():
     call_id = sys.argv[1]
     reply = sys.stdin.read()
-    call = next(c for c in json.loads((Path(__file__).parent / "run_order.json").read_text(encoding="utf-8"))["calls"]
-                if c["call_id"] == call_id)
-    task = next(json.loads(l) for l in (Path(__file__).parent / "tasks.jsonl").read_text(encoding="utf-8").splitlines()
-                if json.loads(l)["task_id"] == call["task_id"])
+    here = Path(__file__).parent
+    order, tasks = ("hard_run_order.json", "hard_tasks_draft.jsonl") if call_id.startswith("hard-") \
+        else ("run_order.json", "tasks.jsonl")
+    call = next(c for c in json.loads((here / order).read_text(encoding="utf-8"))["calls"] if c["call_id"] == call_id)
+    task = next(t for t in map(json.loads, (here / tasks).read_text(encoding="utf-8").splitlines())
+                if t["task_id"] == call["task_id"])
     symbols, keys = truth.load(task["repo"], language=task["language"])
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"{call_id}.reply.txt").write_text(reply, encoding="utf-8", newline="\n")
+    out = HARD if call_id.startswith("hard-") else OUT
+    out.mkdir(parents=True, exist_ok=True)
+    (out / f"{call_id}.reply.txt").write_text(reply, encoding="utf-8", newline="\n")
     result = grade.grade(task, call["arm"], reply, symbols, keys)
     result["call_id"] = call_id
-    (OUT / f"{call_id}.graded.json").write_text(json.dumps(result, indent=1), encoding="utf-8", newline="\n")
+    (out / f"{call_id}.graded.json").write_text(json.dumps(result, indent=1), encoding="utf-8", newline="\n")
     shown = {name: {k: v[k] for k in ("success", "precision", "recall", "emitted", "expected")}
              for name, v in result["by_key"].items()}
     print(call_id, result["status"], result["adherence"], shown)

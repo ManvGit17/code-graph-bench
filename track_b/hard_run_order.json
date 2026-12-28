@@ -1,0 +1,1348 @@
+{
+ "calls": [
+  {
+   "call_id": "hard-h3-impact2-18.baseline.r1",
+   "task_id": "hard-h3-impact2-18",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "gate"
+  },
+  {
+   "call_id": "hard-h3-callers-15.baseline.r1",
+   "task_id": "hard-h3-callers-15",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "gate"
+  },
+  {
+   "call_id": "hard-h3-callers-17.baseline.r1",
+   "task_id": "hard-h3-callers-17",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "gate"
+  },
+  {
+   "call_id": "hard-h3-impact2-19.baseline.r1",
+   "task_id": "hard-h3-impact2-19",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "gate"
+  },
+  {
+   "call_id": "hard-h3-callers-16.baseline.r1",
+   "task_id": "hard-h3-callers-16",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "gate"
+  },
+  {
+   "call_id": "hard-h3-impact2-18.code-review-graph.r1",
+   "task_id": "hard-h3-impact2-18",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-18.graphify.r1",
+   "task_id": "hard-h3-impact2-18",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-18.codebase-memory-mcp.r1",
+   "task_id": "hard-h3-impact2-18",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-18.codegraph.r1",
+   "task_id": "hard-h3-impact2-18",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-18.gitnexus.r1",
+   "task_id": "hard-h3-impact2-18",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-18.serena.r1",
+   "task_id": "hard-h3-impact2-18",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-18.repowise.r1",
+   "task_id": "hard-h3-impact2-18",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-15.graphify.r1",
+   "task_id": "hard-h3-callers-15",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-15.serena.r1",
+   "task_id": "hard-h3-callers-15",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-15.repowise.r1",
+   "task_id": "hard-h3-callers-15",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-15.gitnexus.r1",
+   "task_id": "hard-h3-callers-15",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-15.code-review-graph.r1",
+   "task_id": "hard-h3-callers-15",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-15.codebase-memory-mcp.r1",
+   "task_id": "hard-h3-callers-15",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-15.codegraph.r1",
+   "task_id": "hard-h3-callers-15",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-17.graphify.r1",
+   "task_id": "hard-h3-callers-17",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-17.codegraph.r1",
+   "task_id": "hard-h3-callers-17",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-17.code-review-graph.r1",
+   "task_id": "hard-h3-callers-17",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-17.repowise.r1",
+   "task_id": "hard-h3-callers-17",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-17.gitnexus.r1",
+   "task_id": "hard-h3-callers-17",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-17.serena.r1",
+   "task_id": "hard-h3-callers-17",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-17.codebase-memory-mcp.r1",
+   "task_id": "hard-h3-callers-17",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-19.codegraph.r1",
+   "task_id": "hard-h3-impact2-19",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-19.repowise.r1",
+   "task_id": "hard-h3-impact2-19",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-19.graphify.r1",
+   "task_id": "hard-h3-impact2-19",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-19.code-review-graph.r1",
+   "task_id": "hard-h3-impact2-19",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-19.codebase-memory-mcp.r1",
+   "task_id": "hard-h3-impact2-19",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-19.gitnexus.r1",
+   "task_id": "hard-h3-impact2-19",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-impact2-19.serena.r1",
+   "task_id": "hard-h3-impact2-19",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-16.serena.r1",
+   "task_id": "hard-h3-callers-16",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-16.code-review-graph.r1",
+   "task_id": "hard-h3-callers-16",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-16.codegraph.r1",
+   "task_id": "hard-h3-callers-16",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-16.gitnexus.r1",
+   "task_id": "hard-h3-callers-16",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-16.codebase-memory-mcp.r1",
+   "task_id": "hard-h3-callers-16",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-16.repowise.r1",
+   "task_id": "hard-h3-callers-16",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-h3-callers-16.graphify.r1",
+   "task_id": "hard-h3-callers-16",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-14.codegraph.r1",
+   "task_id": "hard-httpx-tests-14",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-14.gitnexus.r1",
+   "task_id": "hard-httpx-tests-14",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-14.code-review-graph.r1",
+   "task_id": "hard-httpx-tests-14",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-14.repowise.r1",
+   "task_id": "hard-httpx-tests-14",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-14.graphify.r1",
+   "task_id": "hard-httpx-tests-14",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-14.serena.r1",
+   "task_id": "hard-httpx-tests-14",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-14.baseline.r1",
+   "task_id": "hard-httpx-tests-14",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-14.codebase-memory-mcp.r1",
+   "task_id": "hard-httpx-tests-14",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-13.codegraph.r1",
+   "task_id": "hard-httpx-tests-13",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-13.code-review-graph.r1",
+   "task_id": "hard-httpx-tests-13",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-13.codebase-memory-mcp.r1",
+   "task_id": "hard-httpx-tests-13",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-13.repowise.r1",
+   "task_id": "hard-httpx-tests-13",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-13.graphify.r1",
+   "task_id": "hard-httpx-tests-13",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-13.baseline.r1",
+   "task_id": "hard-httpx-tests-13",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-13.serena.r1",
+   "task_id": "hard-httpx-tests-13",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-tests-13.gitnexus.r1",
+   "task_id": "hard-httpx-tests-13",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-10.gitnexus.r1",
+   "task_id": "hard-httpx-impact2-10",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-10.baseline.r1",
+   "task_id": "hard-httpx-impact2-10",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-10.repowise.r1",
+   "task_id": "hard-httpx-impact2-10",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-10.graphify.r1",
+   "task_id": "hard-httpx-impact2-10",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-10.codebase-memory-mcp.r1",
+   "task_id": "hard-httpx-impact2-10",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-10.codegraph.r1",
+   "task_id": "hard-httpx-impact2-10",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-10.code-review-graph.r1",
+   "task_id": "hard-httpx-impact2-10",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-10.serena.r1",
+   "task_id": "hard-httpx-impact2-10",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-12.serena.r1",
+   "task_id": "hard-httpx-impact2-12",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-12.repowise.r1",
+   "task_id": "hard-httpx-impact2-12",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-12.gitnexus.r1",
+   "task_id": "hard-httpx-impact2-12",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-12.code-review-graph.r1",
+   "task_id": "hard-httpx-impact2-12",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-12.codegraph.r1",
+   "task_id": "hard-httpx-impact2-12",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-12.baseline.r1",
+   "task_id": "hard-httpx-impact2-12",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-12.codebase-memory-mcp.r1",
+   "task_id": "hard-httpx-impact2-12",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-12.graphify.r1",
+   "task_id": "hard-httpx-impact2-12",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-07.baseline.r1",
+   "task_id": "hard-httpx-callers-07",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-07.graphify.r1",
+   "task_id": "hard-httpx-callers-07",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-07.codegraph.r1",
+   "task_id": "hard-httpx-callers-07",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-07.code-review-graph.r1",
+   "task_id": "hard-httpx-callers-07",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-07.codebase-memory-mcp.r1",
+   "task_id": "hard-httpx-callers-07",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-07.gitnexus.r1",
+   "task_id": "hard-httpx-callers-07",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-07.repowise.r1",
+   "task_id": "hard-httpx-callers-07",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-07.serena.r1",
+   "task_id": "hard-httpx-callers-07",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-09.baseline.r1",
+   "task_id": "hard-httpx-callers-09",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-09.graphify.r1",
+   "task_id": "hard-httpx-callers-09",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-09.repowise.r1",
+   "task_id": "hard-httpx-callers-09",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-09.serena.r1",
+   "task_id": "hard-httpx-callers-09",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-09.codebase-memory-mcp.r1",
+   "task_id": "hard-httpx-callers-09",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-09.codegraph.r1",
+   "task_id": "hard-httpx-callers-09",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-09.gitnexus.r1",
+   "task_id": "hard-httpx-callers-09",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-09.code-review-graph.r1",
+   "task_id": "hard-httpx-callers-09",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-11.gitnexus.r1",
+   "task_id": "hard-httpx-impact2-11",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-11.repowise.r1",
+   "task_id": "hard-httpx-impact2-11",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-11.baseline.r1",
+   "task_id": "hard-httpx-impact2-11",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-11.serena.r1",
+   "task_id": "hard-httpx-impact2-11",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-11.code-review-graph.r1",
+   "task_id": "hard-httpx-impact2-11",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-11.graphify.r1",
+   "task_id": "hard-httpx-impact2-11",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-11.codebase-memory-mcp.r1",
+   "task_id": "hard-httpx-impact2-11",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-impact2-11.codegraph.r1",
+   "task_id": "hard-httpx-impact2-11",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-08.repowise.r1",
+   "task_id": "hard-httpx-callers-08",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-08.code-review-graph.r1",
+   "task_id": "hard-httpx-callers-08",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-08.codegraph.r1",
+   "task_id": "hard-httpx-callers-08",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-08.graphify.r1",
+   "task_id": "hard-httpx-callers-08",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-08.baseline.r1",
+   "task_id": "hard-httpx-callers-08",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-08.serena.r1",
+   "task_id": "hard-httpx-callers-08",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-08.gitnexus.r1",
+   "task_id": "hard-httpx-callers-08",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-httpx-callers-08.codebase-memory-mcp.r1",
+   "task_id": "hard-httpx-callers-08",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-03.graphify.r1",
+   "task_id": "hard-click-callers-03",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-03.repowise.r1",
+   "task_id": "hard-click-callers-03",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-03.codegraph.r1",
+   "task_id": "hard-click-callers-03",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-03.serena.r1",
+   "task_id": "hard-click-callers-03",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-03.gitnexus.r1",
+   "task_id": "hard-click-callers-03",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-03.codebase-memory-mcp.r1",
+   "task_id": "hard-click-callers-03",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-03.baseline.r1",
+   "task_id": "hard-click-callers-03",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-03.code-review-graph.r1",
+   "task_id": "hard-click-callers-03",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-01.codebase-memory-mcp.r1",
+   "task_id": "hard-click-callers-01",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-01.code-review-graph.r1",
+   "task_id": "hard-click-callers-01",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-01.baseline.r1",
+   "task_id": "hard-click-callers-01",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-01.gitnexus.r1",
+   "task_id": "hard-click-callers-01",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-01.repowise.r1",
+   "task_id": "hard-click-callers-01",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-01.codegraph.r1",
+   "task_id": "hard-click-callers-01",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-01.serena.r1",
+   "task_id": "hard-click-callers-01",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-01.graphify.r1",
+   "task_id": "hard-click-callers-01",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-tests-06.gitnexus.r1",
+   "task_id": "hard-click-tests-06",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-tests-06.code-review-graph.r1",
+   "task_id": "hard-click-tests-06",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-tests-06.serena.r1",
+   "task_id": "hard-click-tests-06",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-tests-06.repowise.r1",
+   "task_id": "hard-click-tests-06",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-tests-06.baseline.r1",
+   "task_id": "hard-click-tests-06",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-tests-06.graphify.r1",
+   "task_id": "hard-click-tests-06",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-tests-06.codebase-memory-mcp.r1",
+   "task_id": "hard-click-tests-06",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-tests-06.codegraph.r1",
+   "task_id": "hard-click-tests-06",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-04.code-review-graph.r1",
+   "task_id": "hard-click-impact2-04",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-04.graphify.r1",
+   "task_id": "hard-click-impact2-04",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-04.codegraph.r1",
+   "task_id": "hard-click-impact2-04",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-04.gitnexus.r1",
+   "task_id": "hard-click-impact2-04",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-04.serena.r1",
+   "task_id": "hard-click-impact2-04",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-04.baseline.r1",
+   "task_id": "hard-click-impact2-04",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-04.repowise.r1",
+   "task_id": "hard-click-impact2-04",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-04.codebase-memory-mcp.r1",
+   "task_id": "hard-click-impact2-04",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-05.graphify.r1",
+   "task_id": "hard-click-impact2-05",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-05.gitnexus.r1",
+   "task_id": "hard-click-impact2-05",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-05.codebase-memory-mcp.r1",
+   "task_id": "hard-click-impact2-05",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-05.baseline.r1",
+   "task_id": "hard-click-impact2-05",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-05.repowise.r1",
+   "task_id": "hard-click-impact2-05",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-05.serena.r1",
+   "task_id": "hard-click-impact2-05",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-05.codegraph.r1",
+   "task_id": "hard-click-impact2-05",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-impact2-05.code-review-graph.r1",
+   "task_id": "hard-click-impact2-05",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-02.gitnexus.r1",
+   "task_id": "hard-click-callers-02",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-02.baseline.r1",
+   "task_id": "hard-click-callers-02",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-02.repowise.r1",
+   "task_id": "hard-click-callers-02",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-02.serena.r1",
+   "task_id": "hard-click-callers-02",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-02.graphify.r1",
+   "task_id": "hard-click-callers-02",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-02.codebase-memory-mcp.r1",
+   "task_id": "hard-click-callers-02",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-02.code-review-graph.r1",
+   "task_id": "hard-click-callers-02",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-click-callers-02.codegraph.r1",
+   "task_id": "hard-click-callers-02",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-20.code-review-graph.r1",
+   "task_id": "hard-hono-callers-20",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-20.codebase-memory-mcp.r1",
+   "task_id": "hard-hono-callers-20",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-20.graphify.r1",
+   "task_id": "hard-hono-callers-20",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-20.repowise.r1",
+   "task_id": "hard-hono-callers-20",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-20.codegraph.r1",
+   "task_id": "hard-hono-callers-20",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-20.baseline.r1",
+   "task_id": "hard-hono-callers-20",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-20.gitnexus.r1",
+   "task_id": "hard-hono-callers-20",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-20.serena.r1",
+   "task_id": "hard-hono-callers-20",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-23.codebase-memory-mcp.r1",
+   "task_id": "hard-hono-impact2-23",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-23.code-review-graph.r1",
+   "task_id": "hard-hono-impact2-23",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-23.baseline.r1",
+   "task_id": "hard-hono-impact2-23",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-23.gitnexus.r1",
+   "task_id": "hard-hono-impact2-23",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-23.codegraph.r1",
+   "task_id": "hard-hono-impact2-23",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-23.serena.r1",
+   "task_id": "hard-hono-impact2-23",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-23.repowise.r1",
+   "task_id": "hard-hono-impact2-23",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-23.graphify.r1",
+   "task_id": "hard-hono-impact2-23",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-24.baseline.r1",
+   "task_id": "hard-hono-impact2-24",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-24.serena.r1",
+   "task_id": "hard-hono-impact2-24",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-24.graphify.r1",
+   "task_id": "hard-hono-impact2-24",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-24.code-review-graph.r1",
+   "task_id": "hard-hono-impact2-24",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-24.codegraph.r1",
+   "task_id": "hard-hono-impact2-24",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-24.gitnexus.r1",
+   "task_id": "hard-hono-impact2-24",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-24.repowise.r1",
+   "task_id": "hard-hono-impact2-24",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-impact2-24.codebase-memory-mcp.r1",
+   "task_id": "hard-hono-impact2-24",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-22.code-review-graph.r1",
+   "task_id": "hard-hono-callers-22",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-22.graphify.r1",
+   "task_id": "hard-hono-callers-22",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-22.gitnexus.r1",
+   "task_id": "hard-hono-callers-22",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-22.repowise.r1",
+   "task_id": "hard-hono-callers-22",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-22.baseline.r1",
+   "task_id": "hard-hono-callers-22",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-22.codegraph.r1",
+   "task_id": "hard-hono-callers-22",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-22.serena.r1",
+   "task_id": "hard-hono-callers-22",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-22.codebase-memory-mcp.r1",
+   "task_id": "hard-hono-callers-22",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-21.graphify.r1",
+   "task_id": "hard-hono-callers-21",
+   "arm": "graphify",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-21.codebase-memory-mcp.r1",
+   "task_id": "hard-hono-callers-21",
+   "arm": "codebase-memory-mcp",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-21.serena.r1",
+   "task_id": "hard-hono-callers-21",
+   "arm": "serena",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-21.repowise.r1",
+   "task_id": "hard-hono-callers-21",
+   "arm": "repowise",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-21.code-review-graph.r1",
+   "task_id": "hard-hono-callers-21",
+   "arm": "code-review-graph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-21.gitnexus.r1",
+   "task_id": "hard-hono-callers-21",
+   "arm": "gitnexus",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-21.codegraph.r1",
+   "task_id": "hard-hono-callers-21",
+   "arm": "codegraph",
+   "repeat": 1,
+   "stage": "all arms"
+  },
+  {
+   "call_id": "hard-hono-callers-21.baseline.r1",
+   "task_id": "hard-hono-callers-21",
+   "arm": "baseline",
+   "repeat": 1,
+   "stage": "all arms"
+  }
+ ]
+}
