@@ -14,6 +14,7 @@ import hashlib
 import json
 import random
 import sys
+from datetime import date
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -165,7 +166,7 @@ def write_preregistration(amendment=None):
     amendments = old.get("amendments", [])
     if amendment:
         changed = {n: old["files"][n] for n in files if n in old.get("files", {}) and old["files"][n] != hashes[n]}
-        amendments.append({"number": len(amendments) + 1, "date": "2026-12-21", "reason": amendment,
+        amendments.append({"number": len(amendments) + 1, "date": date.today().isoformat(), "reason": amendment,
                            "hashes_before_the_change": changed})
     path.write_text(json.dumps({"written": "2026-12-21", "before_any_call": True, "seed": SEED, "files": hashes,
                                 "amendments": amendments}, indent=1), encoding="utf-8", newline="\n")

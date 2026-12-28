@@ -63,6 +63,20 @@ def test_the_first_pilot_task_is_the_case_that_led_to_amendment_1():
     assert got["runtime"]["success"] is True
 
 
+def test_top_level_callers_are_read_as_track_a_reads_them():
+    """Amendment 3: a module the key lists is neither right nor wrong; one it does not list is wrong."""
+    task = next(t for t in TASKS if t["task_id"] == "h3-callers-33")
+    symbols, keys = loaded(task)
+    right = sorted(make_tasks.expected_for(task, keys["static"]))
+    listed = sorted(keys["static"].answer("callers", task["symbol"], "module"))
+    assert listed and all(m.endswith("::<module>") for m in listed)
+    got = grade.grade(task, "baseline", reply(right + listed), symbols, keys)["by_key"]["static"]
+    assert (got["precision"], got["recall"]) == (1.0, 1.0)
+    for wrong in ("src/h3.ts::<module>", "src/nowhere.ts::<module>"):
+        got = grade.grade(task, "baseline", reply(right + [wrong]), symbols, keys)["by_key"]["static"]
+        assert got["precision"] < 1.0, wrong
+
+
 def test_no_answer_block_is_a_failure_and_not_a_crash():
     task = TASKS[0]
     symbols, keys = loaded(task)

@@ -22,6 +22,11 @@ terminal tool by mistake): any tool outside the arm's allowed set is "forbidden_
 Bash, subagents, the web and other code-graph tools. Outcomes are still graded; the page counts
 forbidden-tool calls apart.
 
+Amendment 3 (2026-12-28, after the h3 callers-33 task): `path::<module>`, which the prompt tells agents
+to write for top-level code, was read as an unknown name and counted wrong. It is now matched when the
+file exists, so the Track A rule named above decides: neither right nor wrong if the key has that
+module-level call, wrong if not. The grades from before are kept (regrade.py).
+
 Tool use is the subagent's own report. Adherence:
   baseline: "ok" if only Read, Grep, Glob are named; else "forbidden_tool"
   a tool arm: "forbidden_tool" if Bash/Agent/web or another code-graph tool is named; "tool_not_used" if
@@ -88,8 +93,8 @@ def adherence(arm, names):
 
 def score_reply(task, items, symbols, key):
     """precision, recall and success of a reply's items against one key."""
+    clone = Path(make_tasks.CORPUS_ROOT) / task["language"] / make_tasks.CORPUS[task["language"]][task["repo"]]
     if task["question"] == "tests":
-        clone = Path(make_tasks.CORPUS_ROOT) / task["language"] / make_tasks.CORPUS[task["language"]][task["repo"]]
         exists = {i for i in items if (clone / i).is_file()}  # a file of the repository, in the key or not
         matched = exists
         unmapped = [i for i in items if i not in exists]
@@ -97,6 +102,7 @@ def score_reply(task, items, symbols, key):
         answer = matched - {task["symbol"].split("::")[0]}
     else:
         known = {s["id"] for s in symbols}
+        known |= {i for i in items if i.endswith("::<module>") and (clone / i.split("::")[0]).is_file()}
         matched = [i for i in items if i in known]
         unmapped = [i for i in items if i not in known]
         record = {"question": task["question"], "symbol": task["symbol"], "answer": matched, "unmapped": unmapped}

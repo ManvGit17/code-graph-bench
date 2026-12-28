@@ -8,8 +8,8 @@
   "tools_rule_tool.txt": "d20132ef1478fddd1eefd3ecb171a5bc43f71bad3463aa137feb0822b205bf51",
   "tasks.jsonl": "393452a46761dbd0d6ddf30e4dea76dce3ffd0110be322f197d09dd702b071af",
   "run_order.json": "6d2c3ddaf0c4281701b0466937ced9a84b67d643276c0c9d8596425bc630ec81",
-  "make_tasks.py": "bd09dbc80bf8505daccec55909dca16c9e948b76f1c16dfa3fcbaa17819d99e3",
-  "grade.py": "81bc0ab98a3afeac4751e9fe53b5b817133ed69ed5936ed5055a2686ec5c6386",
+  "make_tasks.py": "86e962822fb033757e47c73bc12c3c0cd9cd7d05c4f035167569d47da244d622",
+  "grade.py": "141fbab014f0928adbf8be9d3fe9e35654b87166b59c98a57b33ac91657e386a",
   "render.py": "749d19f41187765f5c52be00a7518f12c374116885d89e6e55ddae7343a967ef"
  },
  "amendments": [
@@ -28,6 +28,15 @@
    "reason": "After the callees-09 task: any tool outside an arm's allowed set (Read, Grep, Glob, its own tool, ToolSearch in tool arms) is recorded as forbidden_tool; a codegraph-arm agent reported a terminal tool it used by mistake. Outcomes are still graded.",
    "hashes_before_the_change": {
     "grade.py": "7d394c0401670b278430d9ac931dcf10dcf0be4a6af2884bbb27c28734a6c7fe"
+   }
+  },
+  {
+   "number": 3,
+   "date": "2026-12-28",
+   "reason": "After the h3 callers-33 task: a reply line path::<module>, which the prompt tells agents to write for top-level code, was read as an unknown name and counted wrong. It is now matched when the file exists, so the Track A rule grade.py already named decides (set aside if the key lists that module-level call, wrong if not). Applied to every arm and both batches; earlier grades are kept in before-amendment-3. make_tasks.py changed only to write this amendment's real date.",
+   "hashes_before_the_change": {
+    "make_tasks.py": "bd09dbc80bf8505daccec55909dca16c9e948b76f1c16dfa3fcbaa17819d99e3",
+    "grade.py": "81bc0ab98a3afeac4751e9fe53b5b817133ed69ed5936ed5055a2686ec5c6386"
    }
   }
  ]
