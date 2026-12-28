@@ -83,5 +83,9 @@ class CodebaseMemory(Adapter):
                     qualified = f"{group['qn_prefix']}.{name}" if group.get("qn_prefix") else name
                     if not qualified.startswith(prefix):
                         continue  # outside the repository (builtins.str): the keys leave those out
+                    if name == "__file__":  # code outside any function: `src.a.Lib.java.__file__`
+                        folder, _, extension = group["qn_prefix"].removeprefix(prefix).rpartition(".")
+                        refs.append(Ref(f"{folder.replace('.', '/')}.{extension}", "<module>", text=qualified))
+                        continue
                     refs.append(Ref(name=qualified.removeprefix(prefix), text=qualified))
         return Parsed("ok", refs)

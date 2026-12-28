@@ -325,3 +325,15 @@ def test_java_constructors_and_implicit_members():
     assert index.node(base.Ref("a/Plain.java", "Plain.Plain")) == "a/Plain.java::Plain"  # no constructor written
     assert index.outside(base.Ref("a/Point.java", "Point.x")) and index.outside(base.Ref(name="a.Point.y"))
     assert not index.outside(base.Ref("a/Lib.java", "Lib.over"))
+
+
+def test_java_overloads_are_asked_and_read_exactly():
+    import gitnexus
+    from repowise import Repowise
+    assert gitnexus.ref("Method:L.java:L.f#2~int,Supplier<T[]>").name == "L.f#2(int,Supplier<T[]>)"
+    assert gitnexus.ref("Method:L.java:L.f#1").name == "L.f#1"
+    assert gitnexus.ref("Method:l.py:L.f#1").name == "L.f"  # Python has no overloads
+    symbol = {"path": "L.java", "qualname": "Out.L.f", "symbol": "L.java::Out.L.f(int,Supplier)"}
+    listed = ["L.java::L::f#1", "L.java::L::f#2(int,Supplier[])"]
+    assert Repowise.overload_ids(symbol, listed) == [
+        "L.java::L::f#2(int,Supplier)", "L.java::L::f#2", "L.java::L::f", "L.java::L::f#2(int,Supplier[])"]

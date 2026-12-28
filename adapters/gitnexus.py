@@ -6,7 +6,7 @@ from base import Adapter, McpServer, Parsed, Ref, TOOLS, holds, run
 
 EXE = TOOLS / "gitnexus/1.6.12/node_modules/.bin/gitnexus.cmd"
 TEST_DEPTH = 32
-UID = re.compile(r"^(\w+):(.+?\.\w+)(?::(.+?))?(?:#\d+(?:~.*)?)?$")
+UID = re.compile(r"^(\w+):(.+?\.\w+)(?::(.+?))?(#\d+(?:~.*)?)?$")
 
 
 def body(text):
@@ -21,12 +21,15 @@ def ref(uid):
     match = UID.match(uid)
     if not match:
         return Ref(name=uid, text=uid)
-    kind, path, qualified = match.groups()
+    kind, path, qualified, overload = match.groups()
     # Nested functions carry their position; an anonymous one (`fn@175:58`) is no name at all.
     named = [p for p in (qualified or "").split(".") if not re.fullmatch(r"fn@\d+:\d+", p)]
     at = re.search(r"@(\d+):\d+", named[-1]) if named else None
     line = int(at.group(1)) if at else 0
     qualified = re.sub(r"@\d+:\d+", "", ".".join(named))
+    if qualified and overload and path.endswith(".java"):  # `#2~int,String` tells overloads apart
+        count, _, types = overload.partition("~")
+        qualified += f"{count}({types})" if types else count
     return Ref(path, qualified or path.rsplit("/", 1)[-1], line, uid)
 
 

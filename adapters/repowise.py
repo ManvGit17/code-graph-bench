@@ -1,4 +1,7 @@
-"""repowise: get_context with include=callers or callees."""
+"""repowise: get_context with include=callers or callees.
+
+A name with several Java overloads is answered for one of them, and the reply lists the exact ids
+of others (`Lib.java::Lib::over#1(int)`). The adapter then asks for the overload it wants by id."""
 import json
 
 from base import Adapter, McpServer, Parsed, Ref, TOOLS, run
@@ -18,10 +21,40 @@ class Repowise(Adapter):
 
     def ask(self, question, symbol):
         raw = {"calls": [], "target": f"{symbol['path']}::{symbol['qualname']}"}
-        self.mcp(raw, "get_context", {"targets": [raw["target"]], "include": [question]})
+        reply = self.mcp(raw, "get_context", {"targets": [raw["target"]], "include": [question]})
+        others = self.card(reply, raw["target"]).get("docs", {}).get("candidates", [])
+        if symbol["path"].endswith(".java") and symbol["symbol"].endswith(")") and others:
+            for target in self.overload_ids(symbol, [c["symbol_id"] for c in others]):
+                reply = self.mcp(raw, "get_context", {"targets": [target], "include": [question]})
+                card = self.card(reply, target)
+                if card.get("type") == "symbol" and "candidates" not in card.get("docs", {}):
+                    raw["target"] = target
+                    return raw
+            raw["wrong_overload"] = True
         return raw
 
+    @staticmethod
+    def card(reply, target):
+        try:
+            return json.loads(reply)["targets"][target]
+        except (ValueError, KeyError):
+            return {}
+
+    @staticmethod
+    def overload_ids(symbol, listed):
+        """Ways repowise may write this overload: count and types, the count alone when that is
+        enough, or the plain name when the class has no other. It writes `Supplier<T[]>` as `Supplier[]`, so listed ids also match without `[]`."""
+        types = symbol["symbol"][symbol["symbol"].index("(") + 1:-1]
+        owner, name = symbol["qualname"].split(".")[-2:]
+        plain = f"{symbol['path']}::{owner}::{name}"
+        count = f"{plain}#{len(types.split(',')) if types else 0}"
+        exact = [f"{count}({types})", count, plain]
+        return exact + [i for i in listed if i not in exact
+                        and i.replace("[]", "") == exact[0].replace("[]", "")]
+
     def parse(self, question, symbol, raw):
+        if raw.get("wrong_overload"):
+            return Parsed("not_found", note="no definition for this overload")
         call = raw["calls"][-1]
         try:
             card = json.loads(call["reply"])["targets"][raw["target"]]

@@ -30,8 +30,10 @@ class Prism(Adapter):
 
     def ask(self, question, symbol):
         raw = {"calls": []}
-        done = self.cli(raw, question, f"{module_name(symbol['path'])}.{symbol['qualname']}")
-        if done["exit"] == 1:  # no match: try the qualified name alone
+        # The path gives Python's module name but not Java's package, so that try would only miss.
+        python = symbol["path"].endswith(".py")
+        done = self.cli(raw, question, f"{module_name(symbol['path'])}.{symbol['qualname']}") if python else None
+        if not done or done["exit"] == 1:  # no match: try the qualified name alone
             done = self.cli(raw, question, symbol["qualname"])
         if done["exit"] == 2:  # ambiguous: take the candidate in this file and line range
             for line in (done["stdout"] + done["stderr"]).splitlines():
