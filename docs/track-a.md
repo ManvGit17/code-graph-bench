@@ -41,13 +41,15 @@ make track-a LANG=python
 
 Working files are under `D:\cgb-data\track_a\`; answers and raw output are copied to `results/track_a/python/` while raw output stays under 50 MB in total.
 
-## Not built yet
+## Not built
 
-Timing (10, step 5).
+Timing: left out by decision on 2026-12-31. Index times in the `meta.json` files come from a machine in use, so they are not a comparison.
 
 ## TypeScript (Phase 3a)
 
-Same rules, with the differences written in [truth-typescript.md](truth-typescript.md#queries-and-scoring): one static key, tests answered by test file, implementations of an expected method neutral, answers in JavaScript files and callees finer than the key's symbols set aside, and anonymous callbacks read as the code around them. Tools read each repository without `node_modules`. prism does not support TypeScript; Serena is not scored.
+Same rules, with the differences written in [truth-typescript.md](truth-typescript.md#queries-and-scoring): tests answered by test file, implementations of an expected method neutral, answers in JavaScript files and callees finer than the key's symbols set aside, and anonymous callbacks read as the code around them. Tools read each repository without `node_modules`. prism does not support TypeScript. Serena is scored against the runtime key only ([its settings](adapters/serena.md), [what is behind its scores](results/track-a-serena.md)).
+
+Since Phase 3b Part 3 there are two keys: static (the language server) and runtime (the projects' own tests, recorded). Under the runtime key, naming the declared method instead of the implementation that ran is neutral, and a symbol with no body is not judged, as in Java. The questions were drawn before that key existed and did not change.
 
 ```powershell
 track_a\run.ps1 -Lang typescript -Repo zustand -Tool all      # the pilot
@@ -67,7 +69,7 @@ Same rules, with the differences written in [truth-java.md](truth-java.md#querie
 - lambdas, anonymous and local classes are read as the method around them;
 - answers naming a method Java writes itself (a record accessor, an enum's `values()`) are set aside.
 
-Tools read each repository, or gson's `gson/` module, without `target/`. Serena has not been run on Java yet (Phase 3b Part 4); it will be scored against the runtime key only.
+Tools read each repository, or gson's `gson/` module, without `target/`. Serena is scored against the runtime key only. Its settings are in [adapters/serena.md](adapters/serena.md); a race that affects its Java answers is measured in [track-a-serena.md](results/track-a-serena.md) (`python track_a/serena_notes.py`).
 
 ```powershell
 track_a\run.ps1 -Lang java -Repo commons-cli -Tool all     # the pilot
@@ -76,6 +78,8 @@ track_a\run.ps1 -Lang java -Repo spring-petclinic -Tool all -Rerun     # the sma
 python track_a/calibrate_petclinic.py                                  # after petclinic has answers
 make track-a LANG=java
 ```
+
+**Determinism:** petclinic was asked twice, and all 8 tools gave the same answers. In the second run the laptop went to sleep during four of prism's questions, so they passed the 60 s limit (Windows' log shows the times). Those four were asked again. No scored answer was affected.
 
 A tool that does not support a language has no cell: it is listed as "not supported" on the page, never as 0.
 
@@ -111,3 +115,30 @@ A cell (tool x repository) whose first 50 questions all pass the 60 s limit is n
 TypeScript and Java use `track_a/classify_lines.py`, which reads the source line of each call instead of a syntax tree, and the static key only. The categories are nearly the same, but the methods differ, so compare across languages with care. One known limit: TypeScript functions that share a name in one test file share an id, so a few wrong answers by such a caller may get the wrong category. Scores are not affected.
 
 In Python, the hand check found one bug: an answer naming `C.__init__` was not recognised as the call `C()`. It was fixed afterwards, so the agreement figure is for the rules as they were when checked. The other two disagreements were mistakes in the hand labels.
+
+### TypeScript and Java (Phase 3b Part 6)
+
+The same question, with copies made by the projects' own language servers (`track_a/mutate_lines.py`).
+
+```powershell
+track_a\mutate.ps1 -Lang typescript -Repo zustand            # make the copies, compile them, run their tests
+track_a\run.ps1 -Lang typescript -Repo zustand -Tool all -Mutants
+python track_a/mutate_lines.py check zustand move            # extract the key again from one copy and compare
+python track_a/invariance.py typescript
+```
+
+- **What can be renamed:** the name is defined once in the project, is not in a string, template or config file (for a Java getter, neither is its property), and no framework annotation or library parent calls it. After the rename no code file may still use the old name.
+- **Rename to a taken name:** the other name belongs to a function in a file the rename does not touch. In Java its class must not be related to the renamed method's class, or the rename would create an override.
+- **Move, TypeScript:** a top-level function that uses no private name of its file goes to `_moved_<name>.ts`, and the old file re-exports it.
+- **Move, Java:** a class goes to a package `moved` beside its own. Classes are moved one after another, and a move that does not compile or changes a test is undone.
+- **A copy counts only if** it has the same test counts as the untouched copy and, in TypeScript, the same number of type errors. TypeScript symbols in files that the project's compiler settings do not read are left out.
+- **Style rules do not count as breaking a copy** (`NO_STYLE_CHECKS`): petclinic's formatting and checkstyle checks, gson's rule that a warning is an error, TypeScript's unused-import check, and `isolatedDeclarations`, which wants a written return type on every exported function. They are off for the untouched copy too.
+- **petclinic's MySQL and Postgres tests are left out.** They start databases when Docker is running, and skip themselves when it is not.
+- **Unlike Python,** a symbol can be in more than one of the three copies. There are too few usable symbols otherwise.
+- A tool with no result on the untouched project is not asked.
+- **What the run showed** (Claude read the changed answers; no second person checked them):
+  - Rename to a new name: only one answer changed, one of Serena's on commons-cli, where its answers are already wrong because it asks too early.
+  - Rename to a taken name, TypeScript: codebase-memory-mcp, and once each Graphify, code-review-graph and repowise, add callers of the other function. Codegraph loses one true caller.
+  - Rename to a taken name, Java: codebase-memory-mcp loses true callers of four methods, GitNexus and prism of one each, all in commons-cli.
+  - Move, TypeScript: GitNexus and code-review-graph lose callers in files that import the function through its old file. The two callers repowise drops were wrong ones.
+  - Move, Java: only codebase-memory-mcp changed. For one gson method (`LinkedTreeMap.entrySet`) it found two true callers that it had not found before the move.

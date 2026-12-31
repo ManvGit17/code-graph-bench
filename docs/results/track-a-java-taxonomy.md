@@ -25,33 +25,33 @@ Static key only. Callers and callees only, all edge kinds. Each failure has the 
 
 **Hand check:** on 30 failures drawn with a fixed seed, the script and a reading of the source agreed on 26. The reader was Claude, who also wrote the rules; no second person has checked them (`track_a/taxonomy_handcheck_java.csv`). The rules were corrected afterwards where the reading showed them wrong, so that agreement is from before the correction.
 
-Not included (not run, or flagged): spring-petclinic/prism, gson/codebase-memory-mcp, gson/prism. A tool's counts cover only the questions it supports and answered, so compare shares, not totals.
+Not included (not run, or flagged): none. A tool's counts cover only the questions it supports and answered, so compare shares, not totals.
 
 ## Missed right answers / right answers
 
 | category | graphify | codegraph | codebase-memory-mcp | gitnexus | code-review-graph | repowise | prism (author's own, extra row) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| module-level | 24/33 | 7/33 | 4/9 | 10/33 | 14/33 | 15/33 | 3/8 |
-| reference | 0/7 | 1/7 | 5/5 | 1/7 | 1/7 | 0/7 | 0/2 |
-| ctor | 207/285 | 8/285 | 98/149 | 80/295 | 18/295 | 227/295 | 0/100 |
-| overload | 299/804 | 399/800 | 11/56 | 618/804 | 796/804 | 484/804 | 20/153 |
-| self-member | 2/245 | 2/245 | 8/107 | 2/245 | 24/245 | 2/245 | 0/78 |
-| inherited | 0/19 | 0/19 | 0/19 | 0/19 | 11/19 | 0/19 | 0/11 |
-| common-name | 36/375 | 260/375 | 37/61 | 270/375 | 290/375 | 235/377 | 25/61 |
-| typed-member | 46/861 | 24/861 | 9/421 | 185/861 | 115/861 | 113/861 | 8/207 |
-| untyped-member | 121/182 | 94/169 | 7/136 | 66/182 | 146/182 | 47/182 | 20/117 |
-| direct | 1/4 | 1/3 | 0/1 | 3/4 | 1/4 | 1/4 | 0/0 |
+| module-level | 24/33 | 7/33 | 18/26 | 10/33 | 14/33 | 15/33 | 10/33 |
+| reference | 0/7 | 1/7 | 7/7 | 1/7 | 1/7 | 0/7 | 0/7 |
+| ctor | 207/285 | 8/285 | 211/285 | 80/295 | 18/295 | 227/295 | 0/283 |
+| overload | 299/804 | 399/800 | 29/105 | 618/804 | 796/804 | 484/804 | 25/804 |
+| self-member | 2/245 | 2/245 | 10/237 | 2/245 | 24/245 | 2/245 | 0/245 |
+| inherited | 0/19 | 0/19 | 0/19 | 0/19 | 11/19 | 0/19 | 0/19 |
+| common-name | 36/375 | 260/375 | 268/373 | 270/375 | 290/375 | 235/377 | 263/375 |
+| typed-member | 46/861 | 24/861 | 77/851 | 185/861 | 115/861 | 113/861 | 31/861 |
+| untyped-member | 121/182 | 94/169 | 27/180 | 66/182 | 146/182 | 47/182 | 36/182 |
+| direct | 1/4 | 1/3 | 0/4 | 3/4 | 1/4 | 1/4 | 1/2 |
 
 ## Wrong answers
 
 | category | graphify | codegraph | codebase-memory-mcp | gitnexus | code-review-graph | repowise | prism (author's own, extra row) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| module-level | 0 | 5 | 2 | 0 | 0 | 0 | 0 |
-| ctor | 0 | 0 | 1 | 0 | 0 | 0 | 0 |
-| overload | 232 | 1045 | 134 | 10 | 58 | 59 | 94 |
-| common-name | 0 | 31 | 91 | 9 | 3 | 4 | 0 |
-| typed-member | 0 | 0 | 3 | 17 | 9 | 13 | 0 |
-| untyped-member | 0 | 7 | 8 | 1 | 6 | 1 | 0 |
+| module-level | 0 | 5 | 18 | 0 | 0 | 0 | 0 |
+| ctor | 0 | 0 | 2 | 0 | 0 | 0 | 0 |
+| overload | 232 | 1045 | 681 | 10 | 58 | 59 | 961 |
+| common-name | 0 | 31 | 94 | 9 | 3 | 4 | 0 |
+| typed-member | 0 | 0 | 16 | 17 | 9 | 13 | 2 |
+| untyped-member | 0 | 7 | 11 | 1 | 6 | 1 | 3 |
 | direct | 0 | 0 | 0 | 0 | 8 | 2 | 0 |
-| other | 0 | 39 | 0 | 21 | 0 | 76 | 4 |
+| other | 0 | 39 | 3 | 21 | 0 | 76 | 4 |
 | unmapped | 0 | 0 | 0 | 6 | 0 | 0 | 0 |

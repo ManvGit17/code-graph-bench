@@ -16,7 +16,7 @@ Track A asks each tool four questions about a sample of functions, methods and c
 | tests covering X | tests that reach X through calls (functions in Python, test files in TypeScript, test methods in Java) |
 
 - **Python** has two keys: static truth (pyright) and runtime truth (what really ran under a tracer).
-- **TypeScript** has a static key only (the TypeScript language server). It is incomplete: it cannot see a call through a parameter or a hook returned by a factory, so precision figures there are a lower bound.
+- **TypeScript** has two keys: static truth (the TypeScript language server) and runtime truth (the call stack, read each time a function starts while the tests run). The static key cannot see a call through a parameter or a hook returned by a factory, so precision against it is a lower bound. How the two compare is in [typescript-keys](docs/results/typescript-keys.md).
 - **Java** has two keys as well: static truth (Eclipse JDT LS) and runtime truth (a small Java agent). How the two compare is in [java-keys](docs/results/java-keys.md). Overloads are separate symbols, so naming the wrong overload counts as wrong.
 - Serena is built on language servers, so it is never scored against a language-server key. A language a tool does not support is shown as "not supported", never as 0.
 - Every table shows answers emitted and recall beside precision.
@@ -32,14 +32,14 @@ The rules are in [docs/truth-python.md](docs/truth-python.md), [docs/truth-types
 | Python | click | `656c391b60c9` | 2057 | 2748 | 4421 | 602 |
 | Python | attrs | `89350d09c375` | 1824 | 1788 | 2654 | 590 |
 | Python | httpx | `e347fb5e93b9` | 1229 | 2228 | 3125 | 582 |
-| TypeScript | zustand | `e76346b36c1e` | 183 | 201 | not yet | 296 |
-| TypeScript | h3 | `238aa8ae9ec5` | 709 | 1425 | not yet | 390 |
-| TypeScript | hono | `97c6fe1f1229` | 1246 | 2339 | not yet | 406 |
+| TypeScript | zustand | `e76346b36c1e` | 183 | 201 | 239 | 296 |
+| TypeScript | h3 | `238aa8ae9ec5` | 709 | 1425 | 1367 | 390 |
+| TypeScript | hono | `97c6fe1f1229` | 1246 | 2339 | 2338 | 406 |
 | Java | spring-petclinic | `500158f73241` | 245 | 299 | 820 | 362 |
 | Java | commons-cli | `dd32fcc838cc` | 1165 | 3358 | 3411 | 398 |
 | Java | gson | `e44a74aa3147` | 3548 | 7787 | 8460 | 398 |
 
-Results pages (generated): [calibration-pipeshub-java](docs/results/calibration-pipeshub-java.md), [calibration-pipeshub](docs/results/calibration-pipeshub.md), [calibration-repowise-bench](docs/results/calibration-repowise-bench.md), [java-keys](docs/results/java-keys.md), [track-a-java-taxonomy](docs/results/track-a-java-taxonomy.md), [track-a-java](docs/results/track-a-java.md), [track-a-python-invariance](docs/results/track-a-python-invariance.md), [track-a-python-taxonomy](docs/results/track-a-python-taxonomy.md), [track-a-python](docs/results/track-a-python.md), [track-a-typescript-taxonomy](docs/results/track-a-typescript-taxonomy.md), [track-a-typescript](docs/results/track-a-typescript.md), [track-a](docs/results/track-a.md), [track-b-hard-gate](docs/results/track-b-hard-gate.md), [track-b-pilot-h3](docs/results/track-b-pilot-h3.md), [track-b-pilot-requests](docs/results/track-b-pilot-requests.md)
+Results pages (generated): [calibration-pipeshub-java](docs/results/calibration-pipeshub-java.md), [calibration-pipeshub](docs/results/calibration-pipeshub.md), [calibration-repowise-bench](docs/results/calibration-repowise-bench.md), [java-keys](docs/results/java-keys.md), [track-a-java-invariance](docs/results/track-a-java-invariance.md), [track-a-java-taxonomy](docs/results/track-a-java-taxonomy.md), [track-a-java](docs/results/track-a-java.md), [track-a-python-invariance](docs/results/track-a-python-invariance.md), [track-a-python-taxonomy](docs/results/track-a-python-taxonomy.md), [track-a-python](docs/results/track-a-python.md), [track-a-serena](docs/results/track-a-serena.md), [track-a-typescript-invariance](docs/results/track-a-typescript-invariance.md), [track-a-typescript-taxonomy](docs/results/track-a-typescript-taxonomy.md), [track-a-typescript](docs/results/track-a-typescript.md), [track-a](docs/results/track-a.md), [track-b-hard-gate](docs/results/track-b-hard-gate.md), [track-b-pilot-h3](docs/results/track-b-pilot-h3.md), [track-b-pilot-requests](docs/results/track-b-pilot-requests.md), [typescript-keys](docs/results/typescript-keys.md)
 <!-- generated:end -->
 
 ## Reading the results
@@ -65,9 +65,7 @@ Tools, caches and corpus clones live outside this folder, under `D:\cgb-data`. T
 
 ## What is not done yet
 
-- **Some Java cells.** The Java taxonomy page lists which tool and repository pairs have no result yet; pooled figures for those tools cover fewer repositories.
-- **Runtime truth for TypeScript**, the invariance mutations for TypeScript and Java, and Serena's scores in both. Planned as Phase 3b.
 - **Track B**, which asks whether the tools help a coding agent. A small pilot is partly run and is not enough to compare tools; the full run needs an approved budget.
-- **Timing and memory** of the tools on a quiet machine.
+- **Timing and memory** of the tools are not compared. It needs a quiet machine and was left out by decision.
 - **Second readers.** The hand-checked caller lists were written by the author's assistant; the author re-checked a fifth of each. An independent reader has not.
 - Hono's calibration against another benchmark is a sanity check with different tool versions, not a reproduction.

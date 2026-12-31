@@ -1,10 +1,6 @@
 {
  "queries_sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
- "skipped": [
-  "spring-petclinic/prism",
-  "gson/codebase-memory-mcp",
-  "gson/prism"
- ],
+ "skipped": [],
  "counts": [
   [
    "expected",
@@ -70,19 +66,19 @@
    "expected",
    "codebase-memory-mcp",
    "common-name",
-   61
+   373
   ],
   [
    "expected",
    "codebase-memory-mcp",
    "ctor",
-   149
+   285
   ],
   [
    "expected",
    "codebase-memory-mcp",
    "direct",
-   1
+   4
   ],
   [
    "expected",
@@ -94,37 +90,37 @@
    "expected",
    "codebase-memory-mcp",
    "module-level",
-   9
+   26
   ],
   [
    "expected",
    "codebase-memory-mcp",
    "overload",
-   56
+   105
   ],
   [
    "expected",
    "codebase-memory-mcp",
    "reference",
-   5
+   7
   ],
   [
    "expected",
    "codebase-memory-mcp",
    "self-member",
-   107
+   237
   ],
   [
    "expected",
    "codebase-memory-mcp",
    "typed-member",
-   421
+   851
   ],
   [
    "expected",
    "codebase-memory-mcp",
    "untyped-member",
-   136
+   180
   ],
   [
    "expected",
@@ -310,55 +306,61 @@
    "expected",
    "prism",
    "common-name",
-   61
+   375
   ],
   [
    "expected",
    "prism",
    "ctor",
-   100
+   283
   ],
   [
    "expected",
    "prism",
-   "inherited",
-   11
-  ],
-  [
-   "expected",
-   "prism",
-   "module-level",
-   8
-  ],
-  [
-   "expected",
-   "prism",
-   "overload",
-   153
-  ],
-  [
-   "expected",
-   "prism",
-   "reference",
+   "direct",
    2
   ],
   [
    "expected",
    "prism",
+   "inherited",
+   19
+  ],
+  [
+   "expected",
+   "prism",
+   "module-level",
+   33
+  ],
+  [
+   "expected",
+   "prism",
+   "overload",
+   804
+  ],
+  [
+   "expected",
+   "prism",
+   "reference",
+   7
+  ],
+  [
+   "expected",
+   "prism",
    "self-member",
-   78
+   245
   ],
   [
    "expected",
    "prism",
    "typed-member",
-   207
+   861
   ],
   [
    "expected",
    "prism",
    "untyped-member",
-   117
+   182
   ],
   [
    "expected",
@@ -484,49 +486,49 @@
    "miss",
    "codebase-memory-mcp",
    "common-name",
-   37
+   268
   ],
   [
    "miss",
    "codebase-memory-mcp",
    "ctor",
-   98
+   211
   ],
   [
    "miss",
    "codebase-memory-mcp",
    "module-level",
-   4
+   18
   ],
   [
    "miss",
    "codebase-memory-mcp",
    "overload",
-   11
+   29
   ],
   [
    "miss",
    "codebase-memory-mcp",
    "reference",
-   5
+   7
   ],
   [
    "miss",
    "codebase-memory-mcp",
    "self-member",
-   8
+   10
   ],
   [
    "miss",
    "codebase-memory-mcp",
    "typed-member",
-   9
+   77
   ],
   [
    "miss",
    "codebase-memory-mcp",
    "untyped-member",
-   7
+   27
   ],
   [
    "miss",
@@ -688,31 +690,37 @@
    "miss",
    "prism",
    "common-name",
-   25
+   263
+  ],
+  [
+   "miss",
+   "prism",
+   "direct",
+   1
   ],
   [
    "miss",
    "prism",
    "module-level",
-   3
+   10
   ],
   [
    "miss",
    "prism",
    "overload",
-   20
+   25
   ],
   [
    "miss",
    "prism",
    "typed-member",
-   8
+   31
   ],
   [
    "miss",
    "prism",
    "untyped-member",
-   20
+   36
   ],
   [
    "miss",
@@ -796,37 +804,43 @@
    "wrong",
    "codebase-memory-mcp",
    "common-name",
-   91
+   94
   ],
   [
    "wrong",
    "codebase-memory-mcp",
    "ctor",
-   1
-  ],
-  [
-   "wrong",
-   "codebase-memory-mcp",
-   "module-level",
    2
   ],
   [
    "wrong",
    "codebase-memory-mcp",
-   "overload",
-   134
+   "module-level",
+   18
   ],
   [
    "wrong",
    "codebase-memory-mcp",
-   "typed-member",
+   "other",
    3
   ],
   [
    "wrong",
    "codebase-memory-mcp",
+   "overload",
+   681
+  ],
+  [
+   "wrong",
+   "codebase-memory-mcp",
+   "typed-member",
+   16
+  ],
+  [
+   "wrong",
+   "codebase-memory-mcp",
    "untyped-member",
-   8
+   11
   ],
   [
    "wrong",
@@ -910,7 +924,19 @@
    "wrong",
    "prism",
    "overload",
-   94
+   961
+  ],
+  [
+   "wrong",
+   "prism",
+   "typed-member",
+   2
+  ],
+  [
+   "wrong",
+   "prism",
+   "untyped-member",
+   3
   ],
   [
    "wrong",
@@ -951,308 +977,309 @@
  ],
  "hand_check_sample": [
   [
+   "wrong",
+   "gson",
+   "src/test/java/com/google/gson/functional/Java17RecordTest.java::Java17RecordTest.testExposeAnnotation()",
+   "src/main/java/com/google/gson/Gson.java::Gson.toJson(Object,Type,JsonWriter)",
+   [
+    362
+   ],
+   "overload"
+  ],
+  [
+   "wrong",
+   "gson",
+   "src/test/java/com/google/gson/functional/CustomDeserializerTest.java::CustomDeserializerTest.testDefaultConstructorNotCalledOnField()",
+   "src/main/java/com/google/gson/Gson.java::Gson.fromJson(String,Type)",
+   [
+    68
+   ],
+   "overload"
+  ],
+  [
+   "wrong",
+   "spring-petclinic",
+   "src/main/java/org/springframework/samples/petclinic/owner/Owner.java::Owner.addVisit(Integer,Visit)",
+   "src/main/java/org/springframework/samples/petclinic/owner/Owner.java::Owner.getPet(String)",
+   [
+    181
+   ],
+   "overload"
+  ],
+  [
    "miss",
    "gson",
-   "src/test/java/com/google/gson/internal/LinkedTreeMapTest.java::LinkedTreeMapTest.testLargeSetOfRandomKeys()",
-   "src/main/java/com/google/gson/internal/LinkedTreeMap.java::LinkedTreeMap",
+   "src/test/java/com/google/gson/JsonArrayAsListTest.java::JsonArrayAsListTest.testClear()",
+   "src/main/java/com/google/gson/JsonArray.java::JsonArray",
    [
-    168
+    161
+   ],
+   "ctor"
+  ],
+  [
+   "wrong",
+   "gson",
+   "src/test/java/com/google/gson/functional/ReadersWritersTest.java::ReadersWritersTest.testWriterForSerialization()",
+   "src/main/java/com/google/gson/Gson.java::Gson.toJson(JsonElement,JsonWriter)",
+   [
+    59
+   ],
+   "overload"
+  ],
+  [
+   "wrong",
+   "gson",
+   "src/test/java/com/google/gson/functional/TypeAdapterPrecedenceTest.java::TypeAdapterPrecedenceTest.testStreamingFollowedByNonstreaming()",
+   "src/main/java/com/google/gson/Gson.java::Gson.toJson(JsonElement,JsonWriter)",
+   [
+    81
+   ],
+   "overload"
+  ],
+  [
+   "wrong",
+   "gson",
+   "src/test/java/com/google/gson/functional/PrimitiveTest.java::PrimitiveTest.testPrimitiveLongAutoboxedInASingleElementArraySerialization()",
+   "src/main/java/com/google/gson/Gson.java::Gson.toJson(JsonElement,JsonWriter)",
+   [
+    276,
+    277,
+    278
+   ],
+   "overload"
+  ],
+  [
+   "wrong",
+   "gson",
+   "src/test/java/com/google/gson/functional/JavaTimeTest.java::JavaTimeTest.testDayOfWeek()",
+   "src/main/java/com/google/gson/Gson.java::Gson.toJson(JsonElement,JsonWriter)",
+   [
+    92
+   ],
+   "overload"
+  ],
+  [
+   "miss",
+   "gson",
+   "src/test/java/com/google/gson/functional/InstanceCreatorTest.java::InstanceCreatorTest.testInstanceCreatorReturnsBaseType()",
+   "src/main/java/com/google/gson/Gson.java::Gson.fromJson(String,Class)",
+   [
+    50
+   ],
+   "overload"
+  ],
+  [
+   "miss",
+   "gson",
+   "src/test/java/com/google/gson/functional/JavaTimeTest.java::JavaTimeTest.testZoneRegionCustomAdapter()",
+   "src/main/java/com/google/gson/GsonBuilder.java::GsonBuilder.registerTypeAdapter(Type,Object)",
+   [
+    256
+   ],
+   "typed-member"
+  ],
+  [
+   "wrong",
+   "commons-cli",
+   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getParsedOptionValues(OptionGroup,T[])",
+   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getParsedOptionValues(Option,T[])",
+   [
+    886
+   ],
+   "overload"
+  ],
+  [
+   "miss",
+   "gson",
+   "src/test/java/com/google/gson/stream/JsonReaderTest.java::JsonReaderTest.testTopLevelValueTypes()",
+   "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.nextNull()",
+   [
+    1632
+   ],
+   "typed-member"
+  ],
+  [
+   "wrong",
+   "gson",
+   "src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java::JsonAdapterAnnotationOnClassesTest.testAdapterCreatedByInstanceCreator()",
+   "src/main/java/com/google/gson/Gson.java::Gson.toJson(JsonElement,JsonWriter)",
+   [
+    754
+   ],
+   "overload"
+  ],
+  [
+   "miss",
+   "gson",
+   "src/test/java/com/google/gson/stream/JsonReaderPathTest.java::JsonReaderPathTest.path()",
+   "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.nextNull()",
+   [
+    69
+   ],
+   "typed-member"
+  ],
+  [
+   "miss",
+   "commons-cli",
+   "src/test/java/org/apache/commons/cli/ValueTest.java::ValueTest.testShortWithArg()",
+   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getOptionValue(String)",
+   [
+    309,
+    310
+   ],
+   "overload"
+  ],
+  [
+   "miss",
+   "commons-cli",
+   "src/test/java/org/apache/commons/cli/CommandLineTest.java::CommandLineTest.testNoDeprecationHandler(String[],Option,OptionGroup,boolean,String,boolean,String,Option)",
+   "src/main/java/org/apache/commons/cli/OptionGroup.java::OptionGroup",
+   [
+    896
+   ],
+   "ctor"
+  ],
+  [
+   "wrong",
+   "commons-cli",
+   "src/main/java/org/apache/commons/cli/help/TextHelpAppendable.java::TextHelpAppendable.printWrapped(String,TextStyle)",
+   "src/main/java/org/apache/commons/cli/help/TextStyle.java::TextStyle.Builder.get()",
+   [],
+   "overload"
+  ],
+  [
+   "wrong",
+   "gson",
+   "src/test/java/com/google/gson/functional/ArrayTest.java::ArrayTest.testSingleStringArraySerialization()",
+   "src/main/java/com/google/gson/Gson.java::Gson.toJson(JsonElement,JsonWriter)",
+   [
+    144
+   ],
+   "overload"
+  ],
+  [
+   "wrong",
+   "commons-cli",
+   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getParsedOptionValue(OptionGroup,Supplier)",
+   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getParsedOptionValue(char,Supplier)",
+   [
+    675
+   ],
+   "overload"
+  ],
+  [
+   "miss",
+   "gson",
+   "src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java::DefaultTypeAdaptersTest.testJsonArrayDeserialization()",
+   "src/main/java/com/google/gson/JsonArray.java::JsonArray",
+   [
+    751
    ],
    "ctor"
   ],
   [
    "miss",
-   "gson",
-   "src/test/java/com/google/gson/functional/ReflectionAccessFilterTest.java::ReflectionAccessFilterTest.testInaccessibleNoArgsConstructor()",
-   "src/main/java/com/google/gson/Gson.java::Gson.fromJson(String,Class)",
-   [
-    323
-   ],
-   "overload"
-  ],
-  [
-   "wrong",
    "commons-cli",
-   "src/main/java/org/apache/commons/cli/help/AbstractHelpFormatter.java::AbstractHelpFormatter.printOptions(Options)",
-   "src/main/java/org/apache/commons/cli/help/AbstractHelpFormatter.java::AbstractHelpFormatter.getTableDefinition(Iterable)",
-   [],
-   "overload"
-  ],
-  [
-   "wrong",
-   "gson",
-   "src/main/java/com/google/gson/Gson.java::Gson.fromJson(String,Type)",
-   "src/main/java/com/google/gson/Gson.java::Gson.fromJson(Reader,TypeToken)",
-   [
-    880
-   ],
-   "overload"
-  ],
-  [
-   "miss",
-   "commons-cli",
-   "src/test/java/org/apache/commons/cli/ValueTest.java::ValueTest.testLongOptionalArgValues(CommandLineParser)",
-   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getOptionValue(String)",
-   [
-    95
-   ],
-   "overload"
-  ],
-  [
-   "wrong",
-   "gson",
-   "src/main/java/com/google/gson/internal/bind/ReflectiveTypeAdapterFactory.java::ReflectiveTypeAdapterFactory.createBoundField(Gson,Field,Method,String,TypeToken,boolean,boolean)",
-   "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java::ReflectionHelper.isStatic(Class)",
-   [
-    193
-   ],
-   "typed-member"
-  ],
-  [
-   "wrong",
-   "commons-cli",
+   "src/test/java/org/apache/commons/cli/CommandLineTest.java::CommandLineTest.testGetParsedOptionValues(String[],Option,OptionGroup,boolean,Integer[],boolean,Integer[],Option)",
    "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getParsedOptionValues(String,T[])",
-   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.get(Supplier)",
-   [],
-   "overload"
-  ],
-  [
-   "wrong",
-   "commons-cli",
-   "src/main/java/org/apache/commons/cli/DefaultParser.java::DefaultParser.parse(Options,String[],boolean)",
-   "src/main/java/org/apache/commons/cli/DefaultParser.java::DefaultParser.checkRequiredOptions()",
-   [],
-   "overload"
-  ],
-  [
-   "wrong",
-   "commons-cli",
-   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getParsedOptionValues(OptionGroup)",
-   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getParsedOptionValues(OptionGroup,T[])",
    [
-    853
+    658,
+    668,
+    718
    ],
    "overload"
   ],
   [
    "miss",
    "gson",
-   "src/test/java/com/google/gson/internal/bind/JsonElementTypeAdapterTest.java::JsonElementTypeAdapterTest.reusesObjectsFromTreeReader()",
-   "src/main/java/com/google/gson/internal/bind/JsonElementTypeAdapter.java::JsonElementTypeAdapter.read(JsonReader)",
-   [
-    31,
-    37,
-    41
-   ],
-   "common-name"
-  ],
-  [
-   "miss",
-   "gson",
-   "src/main/java/com/google/gson/JsonParser.java::JsonParser.parseReader(Reader)",
-   "src/main/java/com/google/gson/JsonParser.java::JsonParser.parseReader(JsonReader)",
-   [
-    110
-   ],
-   "overload"
-  ],
-  [
-   "miss",
-   "gson",
-   "src/main/java/com/google/gson/internal/bind/JavaTimeTypeAdapterFactory.java::JavaTimeTypeAdapterFactory.Impl.offsetDateTime(Gson)",
-   "src/main/java/com/google/gson/TypeAdapter.java::TypeAdapter.read(JsonReader)",
-   [
-    227,
-    230
-   ],
-   "common-name"
-  ],
-  [
-   "miss",
-   "gson",
-   "src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java::DefaultTypeAdaptersTest.testDefaultGregorianCalendarDeserialization()",
-   "src/main/java/com/google/gson/GsonBuilder.java::GsonBuilder.create()",
-   [
-    553
-   ],
-   "common-name"
-  ],
-  [
-   "wrong",
-   "gson",
-   "src/test/java/com/google/gson/functional/ExclusionStrategyFunctionalTest.java::ExclusionStrategyFunctionalTest.testExclusionStrategySerialization()",
-   "src/main/java/com/google/gson/Gson.java::Gson.toJson(Object,Type,Appendable)",
-   [
-    65
-   ],
-   "overload"
-  ],
-  [
-   "wrong",
-   "gson",
-   "src/test/java/com/google/gson/JsonArrayTest.java::JsonArrayTest.testStringPrimitiveAddition()",
-   "src/main/java/com/google/gson/JsonArray.java::JsonArray.add(JsonElement)",
-   [
-    187,
-    188,
-    189,
-    190,
-    191
-   ],
-   "overload"
-  ],
-  [
-   "miss",
-   "gson",
-   "src/test/java/com/google/gson/functional/CustomDeserializerTest.java::CustomDeserializerTest.setUp()",
-   "src/main/java/com/google/gson/GsonBuilder.java::GsonBuilder.create()",
-   [
-    51
-   ],
-   "common-name"
-  ],
-  [
-   "wrong",
-   "gson",
-   "src/test/java/com/google/gson/functional/JsonAdapterAnnotationOnClassesTest.java::JsonAdapterAnnotationOnClassesTest.WithNullReturningFactory.NullReturningFactory.create(Gson,TypeToken)",
-   "src/main/java/com/google/gson/Gson.java::Gson.getDelegateAdapter(TypeAdapterFactory,TypeToken)",
-   [],
-   "other"
-  ],
-  [
-   "miss",
-   "gson",
-   "src/test/java/com/google/gson/stream/JsonReaderTest.java::JsonReaderTest.testLenientMultipleTopLevelValues()",
-   "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.setStrictness(Strictness)",
-   [
-    1602
-   ],
-   "typed-member"
-  ],
-  [
-   "miss",
-   "gson",
-   "src/test/java/com/google/gson/functional/ArrayTest.java::ArrayTest.testMultidimensionalArraysDeserialization()",
+   "src/test/java/com/google/gson/functional/DefaultTypeAdaptersTest.java::DefaultTypeAdaptersTest.testDefaultDateDeserializationUsingBuilder()",
    "src/main/java/com/google/gson/Gson.java::Gson.fromJson(String,Class)",
    [
-    304
-   ],
-   "overload"
-  ],
-  [
-   "miss",
-   "commons-cli",
-   "src/test/java/org/apache/commons/cli/ApplicationTest.java::ApplicationTest.testNLT()",
-   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getOptionValue(String)",
-   [
-    334,
-    335,
-    336,
-    337,
-    338
-   ],
-   "overload"
-  ],
-  [
-   "wrong",
-   "gson",
-   "src/test/java/com/google/gson/functional/PrimitiveTest.java::PrimitiveTest.testQuotedStringSerializationAndDeserialization()",
-   "src/main/java/com/google/gson/Gson.java::Gson.toJson(Object,Type,Appendable)",
-   [
-    783
-   ],
-   "overload"
-  ],
-  [
-   "wrong",
-   "gson",
-   "src/main/java/com/google/gson/Gson.java::Gson.toJson(Object,Appendable)",
-   "src/main/java/com/google/gson/Gson.java::Gson.toJson(JsonElement,JsonWriter)",
-   [
-    614,
-    616
-   ],
-   "overload"
-  ],
-  [
-   "miss",
-   "commons-cli",
-   "src/main/java/org/apache/commons/cli/help/TextHelpAppendable.java::TextHelpAppendable.writeColumnQueues(List,List)",
-   "src/main/java/org/apache/commons/cli/help/TextStyle.java::TextStyle.Builder.get()",
-   [
-    447
-   ],
-   "common-name"
-  ],
-  [
-   "miss",
-   "gson",
-   "src/test/java/com/google/gson/functional/FieldExclusionTest.java::FieldExclusionTest.testInnerClassExclusion()",
-   "src/main/java/com/google/gson/GsonBuilder.java::GsonBuilder.create()",
-   [
-    58
-   ],
-   "common-name"
-  ],
-  [
-   "wrong",
-   "gson",
-   "src/test/java/com/google/gson/JsonArrayTest.java::JsonArrayTest.testDeepCopy()",
-   "src/main/java/com/google/gson/JsonArray.java::JsonArray.add(Number)",
-   [
-    107,
-    110,
-    113
-   ],
-   "overload"
-  ],
-  [
-   "wrong",
-   "gson",
-   "src/test/java/com/google/gson/functional/PrimitiveTest.java::PrimitiveTest.testStringsAsBooleans()",
-   "src/main/java/com/google/gson/Gson.java::Gson.fromJson(String,Class)",
-   [
-    1000
+    499
    ],
    "overload"
   ],
   [
    "miss",
    "gson",
-   "src/test/java/com/google/gson/functional/PrimitiveTest.java::PrimitiveTest.testReallyLongValuesDeserialization()",
-   "src/main/java/com/google/gson/Gson.java::Gson.fromJson(String,Class)",
+   "src/test/java/com/google/gson/internal/bind/JsonTreeWriterTest.java::JsonTreeWriterTest.testStrictNansAndInfinities()",
+   "src/main/java/com/google/gson/stream/JsonWriter.java::JsonWriter.setStrictness(Strictness)",
    [
-    253
-   ],
-   "overload"
-  ],
-  [
-   "miss",
-   "gson",
-   "src/test/java/com/google/gson/functional/CustomTypeAdaptersTest.java::CustomTypeAdaptersTest.testEnsureCustomSerializerNotInvokedForNullValues()",
-   "src/main/java/com/google/gson/GsonBuilder.java::GsonBuilder.registerTypeAdapter(Type,Object)",
-   [
-    436
+    240
    ],
    "typed-member"
   ],
   [
    "wrong",
    "commons-cli",
-   "src/test/java/org/apache/commons/cli/DefaultParserTest.java::DefaultParserTest.testBuilder()",
+   "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.getOptionValue(OptionGroup,Supplier)",
    "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.Builder.get()",
    [
-    173
+    453
    ],
-   "common-name"
+   "direct"
   ],
   [
    "miss",
    "gson",
-   "src/main/java/com/google/gson/Gson.java::Gson.getDelegateAdapter(TypeAdapterFactory,TypeToken)",
-   "src/main/java/com/google/gson/TypeAdapterFactory.java::TypeAdapterFactory.create(Gson,TypeToken)",
+   "src/test/java/com/google/gson/functional/MoreSpecificTypeSerializationTest.java::MoreSpecificTypeSerializationTest.testMapOfSubclassFields()",
+   "src/main/java/com/google/gson/JsonElement.java::JsonElement.getAsInt()",
    [
-    491
+    71,
+    73,
+    74
+   ],
+   "untyped-member"
+  ],
+  [
+   "wrong",
+   "gson",
+   "src/main/java/com/google/gson/internal/bind/ReflectiveTypeAdapterFactory.java::ReflectiveTypeAdapterFactory.getBoundFields(Gson,TypeToken,Class,boolean,boolean)",
+   "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java::ReflectionHelper.isStatic(Class)",
+   [
+    387
+   ],
+   "typed-member"
+  ],
+  [
+   "miss",
+   "commons-cli",
+   "src/test/java/org/apache/commons/cli/CommandLineTest.java::CommandLineTest.createParsedOptionValuesParameters()",
+   "src/main/java/org/apache/commons/cli/Option.java::Option.Builder.optionalArg(boolean)",
+   [
+    173,
+    174
+   ],
+   "untyped-member"
+  ],
+  [
+   "wrong",
+   "gson",
+   "src/test/java/com/google/gson/functional/JsonParserTest.java::JsonParserTest.testBadTypeForDeserializingCustomTree()",
+   "src/main/java/com/google/gson/JsonArray.java::JsonArray.add(Number)",
+   [
+    77
+   ],
+   "overload"
+  ],
+  [
+   "miss",
+   "gson",
+   "src/test/java/com/google/gson/functional/JsonAdapterSerializerDeserializerTest.java::JsonAdapterSerializerDeserializerTest.testJsonAdapterNullSafe()",
+   "src/main/java/com/google/gson/GsonBuilder.java::GsonBuilder.registerTypeAdapter(Type,Object)",
+   [
+    208
+   ],
+   "typed-member"
+  ],
+  [
+   "miss",
+   "gson",
+   "src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java::MapTypeAdapterFactory.Adapter.readEntry(JsonReader,Map)",
+   "src/main/java/com/google/gson/TypeAdapter.java::TypeAdapter.read(JsonReader)",
+   [
+    205,
+    220
    ],
    "common-name"
   ]
