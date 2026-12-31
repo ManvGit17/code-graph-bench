@@ -1,6 +1,6 @@
 # TypeScript ground truth: rules, method and limits
 
-Written on 2026-12-20, before any corpus repo was extracted. Phase 3a has **static truth only**: calls that TypeScript 5.9.3's language server can prove from the source. Runtime truth is Phase 3b. It is not "all calls": a call on a value with no known type is missing by design.
+Written on 2026-12-20, before any corpus repo was extracted. Phase 3a built the **static truth**: calls that TypeScript 5.9.3's language server can prove from the source. Phase 3b Part 3 added the runtime truth (see "How runtime truth is recorded"). The static key is not "all calls": a call on a value with no known type is missing by design.
 
 ## What counts as an edge
 
@@ -47,7 +47,7 @@ Decided before any tool was run on a corpus repo. Where not said, the rules are 
 - **Implementations are neutral** (approved with the plan): where the key expects an interface or base-class method, an implementation of it in a callees answer is neither right nor wrong. The other way round follows the same idea, added when scoring was written: asked about the implementation, an answer the key gives for the declared method is neither. The pairs come from the type checker (`truth/typescript/list_overrides.js`), not from the key.
 - **`C.constructor`** is treated as Python's `C.__init__`.
 - **Tools get the source without `node_modules`**, as the Python copies had no installed packages. The static key was extracted with them.
-- prism does not support TypeScript. Serena is not scored against a language-server key.
+- prism does not support TypeScript. Serena is scored against the runtime key only: the static one is made with the same language server.
 
 ## How static truth is extracted
 
@@ -59,11 +59,43 @@ Decided before any tool was run on a corpus repo. Where not said, the rules are 
 
 **Change from the plan:** the plan said "call hierarchy for calls inside functions, go to definition for the rest", as in Python. TypeScript's call hierarchy also counts a method that is only referenced as a call, so its answers would have to be filtered by our own list of call sites anyway. Every site is therefore resolved with "go to definition", and the call hierarchy is used only for the reverse check.
 
+## How runtime truth is recorded (Part 3)
+
+`truth/typescript/ts_runtime.py`, one repo at a time:
+
+1. The repo is copied to `D:\cgb-data\work\truth-runtime`. Its `node_modules` is a new folder of links to the clone's packages. h3 has a package link to itself; in the copy it points to the copy.
+2. Vitest runs the tests in the copy, with coverage and type checking off, 2 workers and low priority.
+3. `instrument.js` adds one statement to the start of every named function, on the same line. Which functions, and their ids, come from `list_symbols.js`, so both keys use the same names.
+4. The tests run again. `hook.mjs` reads the call stack at each start. The nearest repo function on it is the caller. The two runs' results are compared, test by test.
+
+Rules:
+
+- **Unnamed callbacks and methods in object literals** count as the named function around them, or `<module>`, as in the static key.
+- **`via_external`:** library code or a built-in was between caller and callee every time, as in `items.map(format)`.
+- **After an `await`** the function is back on the real stack, so its calls are its own. Functions still waiting for it are marked async on the stack and are not callers.
+- **`new C()`** points at `C`. A class with no written constructor gets the hook in a private field. `super()` counts only when it is written and the base class has a constructor.
+- **Generators** are recorded at their first `next()`, not when they are created.
+- **`<Component />`** is run by the renderer: the caller is the nearest repo code below the renderer.
+- **A symbol with no code** (an interface method, `declare`) never runs. They are listed in `no_body.json` and not judged.
+- **Tests covering X:** the test files during which X started.
+- **While an error's stack text is being written,** no second stack can be read. Only a getter such as an error's `name` can run then, asked for by whoever writes the text. No caller is recorded for it; `meta_runtime.json` counts these under `problems`.
+- **A single test may take 120 seconds** in both runs, instead of Vitest's 5. Recording makes a few very large tests slow; without this they fail on time alone.
+- **One test file is left out of both runs:** h3's `test/unit/cli.test.ts`. On Windows it either opens ten pages in the real browser or, with the protection it sets, Node cannot start. It holds one call, which no question asks about.
+
+As a check on the positions, each function's own place on the stack must fall inside that function. Any that does not is listed as `misplaced` in `meta_runtime.json`. It means that the test process has lost that file's line numbers, so no caller in that file is taken from that process. This happened once: h3's `encoding.test.ts` mocks a file and keeps the original. Four wrong calls were removed; all four are recorded rightly by other tests.
+
+**Scoring with the runtime key** (written in the plan before any tool was scored with it): naming the declared method instead of the implementation that ran is neither right nor wrong, and a symbol in `no_body.json` is not judged, as a callee or as the symbol asked about.
+
+Runs kept their recordings, so `python truth/typescript/retranslate.py` can work the key out again after a change in the naming rules, without running a test. `python truth/typescript/compare_ts_keys.py` compares the two keys and writes `docs/results/typescript-keys.md`.
+
+The peak memory in h3's `meta_runtime.json` is not usable: Windows reported an impossible number. No page uses it.
+
 ## Known misses
 
 - A class or function built by any other call is not followed. Where h3's `H3` is typed as `typeof import(...).H3` (its `dist.test.ts`), `new H3()` still has no edge.
 - A folder with its own `tsconfig.json` can fail to resolve an import that the rest of the repo resolves. Seen in hono's `benchmarks/routers`, whose `NodeNext` setting cannot follow an import without a file extension.
-- A call through a parameter or a destructured name (`const { setState } = store`) has no edge to the method behind it.
+- A call through a parameter or a destructured name (`const { setState } = store`) has no edge to the method behind it. The runtime key has these.
+- **Five wrong edges in the static key**, found with the runtime key on 2026-12-29. A call to a parameter that is declared on the first line of its function was credited to that function. In most cases this is a function that seems to call itself, which scoring ignores. In five the caller is a nested function; they are listed in `docs/results/typescript-keys.md`. The key was final and is unchanged, as with Java's five misses in gson.
 
 ## Dependencies
 
@@ -121,6 +153,7 @@ The heavy steps are started by the user, in this order:
 corpus\fetch.ps1 -Lang typescript
 truth\setup_envs.ps1 -Lang typescript
 truth\static.ps1 -Lang typescript
+truth\runtime.ps1 -Lang typescript -Repo 'zustand,h3,hono'
 ```
 
 Working files are under `D:\cgb-data\truth\typescript\`. Gzipped copies for publishing go to `truth/data/typescript/`; the process list is left out of those copies.

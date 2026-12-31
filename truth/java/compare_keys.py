@@ -104,11 +104,11 @@ class Keys:
         return {e: self.why_static_only(e) for e in sorted(self.static.keys() - self.runtime.keys())}
 
 
-def hand_check(repos, keys):
+def hand_check(repos, keys, listed_by_hand=HERE / "handcheck.csv"):
     """The runtime key against the callers listed by hand. The list has the calls written in the
     source, so calls made by library code are counted apart, and the misses get a reason."""
-    with open(HERE / "handcheck.csv", newline="", encoding="utf-8-sig") as f:
-        rows = [r for r in csv.DictReader(f) if r["repo"] in repos]
+    with open(listed_by_hand, newline="", encoding="utf-8-sig") as f:
+        rows = [r for r in csv.DictReader(f) if r["repo"] in repos and r["caller"] != "(open)"]
     listed = collections.defaultdict(set)
     for r in rows:
         listed[r["repo"], r["symbol"]] |= set() if r["caller"].startswith("(") else {r["caller"]}
