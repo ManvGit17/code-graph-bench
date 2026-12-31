@@ -1,0 +1,25 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "code": "s.lsp.find_referencing_symbols('clamp', 'src/util.ts')"
+    },
+    "reply": "{\"src\\\\checkout.ts\": {\"File\": [{\"name_path\": \"checkout\", \"body_location\": {\"start_line\": 0, \"end_line\": 15}, \"content_around_reference\": \"...   2:import type { Item } from \\\"./pricing.ts\\\";\\n  >   3:import { clamp as limit } from \\\"./util.ts\\\";\\n...   4:\"}, {\"name_path\": \"checkout\", \"body_location\": {\"start_line\": 0, \"end_line\": 15}, \"content_around_reference\": \"...   2:import type { Item } from \\\"./pricing.ts\\\";\\n  >   3:import { clamp as limit } from \\\"./util.ts\\\";\\n...   4:\"}], \"Function\": [{\"name_path\": \"checkout\", \"body_location\": {\"start_line\": 9, \"end_line\": 13}, \"content_around_reference\": \"...  11:  total = discount.apply(total);\\n  >  12:  return formatReceipt(limit(total));\\n...  13:}\"}]}, \"src\\\\discounts.ts\": {\"File\": [{\"name_path\": \"discounts\", \"body_location\": {\"start_line\": 0, \"end_line\": 14}, \"content_around_reference\": \"  >   0:import { clamp } from \\\"./util.ts\\\";\\n...   1:\"}], \"Method\": [{\"name_path\": \"HalfOff/apply\", \"body_location\": {\"start_line\": 9, \"end_line\": 11}, \"content_around_reference\": \"...   9:  override apply(total: number): number {\\n  >  10:    return clamp(total / 2);\\n...  11:  }\"}]}}",
+    "tool": "serena_repl"
+   }
+  ],
+  "import_lines": {
+   "src/checkout.ts": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "src/discounts.ts": [
+    1
+   ]
+  }
+ },
+ "symbol": "src/util.ts::clamp"
+}

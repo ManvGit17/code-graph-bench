@@ -1,0 +1,23 @@
+{
+ "raw": {
+  "calls": [
+   {
+    "args": {
+     "code": "s.lsp.find_referencing_symbols('Util/clamp', 'src/main/java/shop/Util.java')"
+    },
+    "reply": "{\"src\\\\main\\\\java\\\\shop\\\\Checkout.java\": {\"Method\": [{\"name_path\": \"Checkout/checkout\", \"body_location\": {\"start_line\": 10, \"end_line\": 14}, \"content_around_reference\": \"...  12:        total = discount.apply(total);\\n  >  13:        return formatReceipt(Util.clamp(total));\\n...  14:    }\"}]}, \"src\\\\main\\\\java\\\\shop\\\\HalfOff.java\": {\"File\": [{\"name_path\": \"HalfOff\", \"body_location\": {\"start_line\": 0, \"end_line\": 11}, \"content_around_reference\": \"...   1:\\n  >   2:import static shop.Util.clamp;\\n...   3:\"}], \"Method\": [{\"name_path\": \"HalfOff/apply\", \"body_location\": {\"start_line\": 5, \"end_line\": 8}, \"content_around_reference\": \"...   6:    public double apply(double total) {\\n  >   7:        return clamp(total / 2);\\n...   8:    }\"}]}}",
+    "tool": "serena_repl"
+   }
+  ],
+  "import_lines": {
+   "src/main/java/shop/Checkout.java": [
+    3,
+    4
+   ],
+   "src/main/java/shop/HalfOff.java": [
+    3
+   ]
+  }
+ },
+ "symbol": "src/main/java/shop/Util.java::Util.clamp(double)"
+}

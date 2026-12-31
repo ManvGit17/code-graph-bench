@@ -17,7 +17,8 @@ class LspError(RuntimeError):
 
 
 class LanguageServer:
-    def __init__(self, command, root, settings, timeout=600, options=None, configuration=None):
+    def __init__(self, command, root, settings, timeout=600, options=None, configuration=None,
+                 workspace=None):
         self.root = Path(root).resolve()
         self.settings = settings  # answers to workspace/configuration, keyed by section
         self.timeout = timeout
@@ -35,7 +36,7 @@ class LanguageServer:
             "rootUri": uri,
             "workspaceFolders": [{"uri": uri, "name": self.root.name}],
             "capabilities": {
-                "workspace": {"configuration": True, "workspaceFolders": True},
+                "workspace": {"configuration": True, "workspaceFolders": True, **(workspace or {})},
                 "textDocument": {"callHierarchy": {"dynamicRegistration": False}},
             },
             **extra,

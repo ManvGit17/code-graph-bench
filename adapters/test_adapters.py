@@ -210,6 +210,7 @@ TS_EXPECTED = {
     "code-review-graph": {"callers": CLAMP_CALLERS, "callees": ALL_CALLEES,
                           # its anonymous `test(...)` nodes and the test file both mean module code
                           "tests": {TS_T_HALF, TS_T_SUB, TS_MODULE}},
+    "serena": {"callers": CLAMP_CALLERS},  # the import lines dropped
     "repowise": {"callers": CLAMP_CALLERS, "callees": NO_REEXPORT},
 }
 TS_CASES = [(tool, question) for tool, questions in TS_EXPECTED.items() for question in questions]
@@ -268,6 +269,7 @@ J_EXPECTED = {
     "gitnexus": {"callers": J_CALLERS, "callees": J_CALLEES, "impact2": J_IMPACT, "tests": {J_T_HALF}},
     "code-review-graph": {"callers": J_CALLERS, "callees": J_CALLEES,
                           "tests": {J_T_HALF, J_T_SUB}},    # testSubtotal is its own "indirect" guess
+    "serena": {"callers": J_CALLERS},  # the static import dropped
     "repowise": {"callers": J_CALLERS, "callees": J_CALLEES},
     "prism": {"callers": J_CALLERS, "callees": J_CALLEES, "tests": {J_T_HALF}},
 }
@@ -337,3 +339,88 @@ def test_java_overloads_are_asked_and_read_exactly():
     listed = ["L.java::L::f#1", "L.java::L::f#2(int,Supplier[])"]
     assert Repowise.overload_ids(symbol, listed) == [
         "L.java::L::f#2(int,Supplier)", "L.java::L::f#2", "L.java::L::f", "L.java::L::f#2(int,Supplier[])"]
+
+
+# Serena, TypeScript and Java (Phase 3b Part 4)
+def test_serena_import_and_reexport_lines():
+    from serena import import_lines
+    ts = (b"import { a } from './a'\nimport {\n  b,\n  c,\n} from './b'\nimport './side'\n"
+          b"export { d } from './d'\nexport type { E } from './e'\nconst x = 1\nexport {\n  x,\n}\n"
+          b"export default a\nexport const f = () => a(b)\nconst lazy = import('./a')\n")
+    assert import_lines("m.ts", ts) == [1, 2, 3, 4, 5, 7, 8, 10, 11, 12]
+    java = b"package p;\n\nimport static p.Util.clamp;\nimport p.Item;\n\nclass A { int important = clamp(1); }\n"
+    assert import_lines("A.java", java) == [3, 4]
+    assert import_lines("m.py", b"import a\nfrom b import (\n    c,\n)\nc()\n") == [1, 2, 3, 4]
+
+
+def test_serena_mentions_in_comments_are_no_callers():
+    around = "...   3:x\n  >   4:%s\n...   5:y"
+    entries = [{"name_path": "A/f", "content_around_reference": around % line}
+               for line in ("     * {@link Lib#over(int)}", "    // see over", "    int n = over(2); // over")]
+    text = json.dumps({"a\\A.java": {"Method": entries}})
+    raw = {"calls": [{"reply": text}], "import_lines": {}}
+    parsed = ADAPTERS["serena"](HERE, HERE, language="java").parse("callers", SYMBOL, raw)
+    assert [(r.path, r.line) for r in parsed.refs] == [("a/A.java", 5)]
+    assert parsed.note == "2 mentions in comments dropped"
+
+
+def test_serena_asks_again_with_the_number_of_the_overload():
+    listed = json.dumps([
+        {"name_path": "Lib/over[0]", "body_location": {"start_line": 6, "end_line": 8}},
+        {"name_path": "Lib/over[1]", "body_location": {"start_line": 10, "end_line": 12}}])
+    asked = []
+
+    class Fake(ADAPTERS["serena"]):
+        def repl(self, raw, code):
+            asked.append(code)
+            raw["calls"].append({"reply": "{}"})
+            return listed if "find_symbol" in code else (
+                "{}" if "[1]" in code else "ValueError: Found multiple 2 symbols matching 'Lib/over'.")
+
+    adapter = Fake(HERE, HERE, language="java")
+    adapter.server = type("Server", (), {"process": 1})
+    adapter.ask("callers", {"path": "a/Lib.java", "qualname": "Lib.over", "name": "over", "line": 11})
+    assert asked == ["s.lsp.find_referencing_symbols('Lib/over', 'a/Lib.java')",
+                     "s.lsp.find_symbol('over', relative_path='a/Lib.java')",
+                     "s.lsp.find_referencing_symbols('Lib/over[1]', 'a/Lib.java')"]
+
+
+def test_serena_a_look_up_that_finds_nothing_leaves_not_found():
+    raw = {"import_lines": {}, "calls": [
+        {"args": {"code": "s.lsp.find_referencing_symbols('A/b', 'a.ts')"},
+         "reply": "ValueError: No symbol matching 'A/b' found"},
+        {"args": {"code": "s.lsp.find_symbol('b', relative_path='a.ts')"}, "reply": "[]"}]}
+    assert ADAPTERS["serena"].holding("[]", {"name": "b", "line": 3}) is None
+    assert ADAPTERS["serena"](HERE, HERE).parse("callers", SYMBOL, raw).status == "not_found"
+
+
+def test_serena_reads_the_short_form_of_a_long_answer(tmp_path):
+    (tmp_path / "A.java").write_bytes(b"import p.Lib;\nclass A {\n  /** See {@link Lib}. */\n  int n = Lib.n;\n}\n")
+    entries = [{"name_path": "A", "reference_line": line} for line in (0, 2, 3)]
+    text = ("The answer is too long (288776 characters). You can adjust your query or raise the "
+            "max_answer_chars parameter.\nReferences without surrounding lines:\n"
+            + json.dumps({"A.java": {"Class": entries}}))
+
+    class Fake(ADAPTERS["serena"]):
+        def repl(self, raw, code):
+            raw["calls"].append({"args": {"code": code}, "reply": text})
+            return text
+
+    adapter = Fake(tmp_path, tmp_path, language="java")
+    adapter.server = type("Server", (), {"process": 1})
+    raw = adapter.ask("callers", {"path": "Lib.java", "qualname": "Lib", "name": "Lib", "line": 1})
+    parsed = adapter.parse("callers", SYMBOL, raw)
+    assert [(r.path, r.line) for r in parsed.refs] == [("A.java", 4)]  # not the import, not the comment
+    assert parsed.note == "1 mentions in comments dropped"
+
+
+def test_serena_generic_names_and_constructors_are_told_apart():
+    def at(path, start, end):
+        return {"name_path": path, "body_location": {"start_line": start, "end_line": end}}
+
+    listed = json.dumps([at("Tree<K, V>", 9, 90), at("Tree<K, V>/Tree[0]", 20, 22), at("Tree<K, V>/Tree[1]", 30, 33),
+                         at("Tree<K, V>/Node<K, V>", 40, 60), at("Tree<K, V>/Node<K, V>/firstNode", 41, 41)])
+    pick = ADAPTERS["serena"].holding
+    assert pick(listed, {"name": "Tree", "line": 12}) == "Tree<K, V>"
+    assert pick(listed, {"name": "Tree", "line": 31}) == "Tree<K, V>/Tree[1]"
+    assert pick(listed, {"name": "Node", "line": 42}) == "Tree<K, V>/Node<K, V>"
