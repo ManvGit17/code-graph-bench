@@ -9,19 +9,31 @@
   },
   "truth_files": {
     "h3": {
+      "no_body.json.gz": "ad21bd93c521efe7fd7917f9cb406aec318e79a8132b60491ab039f2f3770d1c",
       "overrides.jsonl.gz": "f076d592b2f18776d1e9de608f6e5012ea18188469c2e7b614b4678bd7f5ea4f",
+      "runtime.jsonl.gz": "d733de3837700a10a9855eb2c0d7fa33174fc9cd1292a95b19297c7d54df3045",
       "static.jsonl.gz": "16a26e6e901e8e6c4c5f38016a50e0b05ea3557cf7e95cff674f7914533a2f03",
-      "symbols.jsonl.gz": "b25ce2a92d5b98dd82e6ce0cb8c5e980eb500c2fd16c430246846f467906e5eb"
+      "symbols.jsonl.gz": "b25ce2a92d5b98dd82e6ce0cb8c5e980eb500c2fd16c430246846f467906e5eb",
+      "tests-summary.json.gz": "0a8e1510c5f7bfbebe5e53a1cf45ebd8be01dd3e5f6fd33d47195141b2db56c1",
+      "tests_covering.jsonl.gz": "7bfcdd8708105a85ac1120680fa548451b04b753f671f5e878bed0bbe89011fd"
     },
     "hono": {
+      "no_body.json.gz": "617d9ff6572b6c6886ea3a9f460a2bbb683b1efee5a4c2736b2cdb7bef1117dd",
       "overrides.jsonl.gz": "95e8a40dc41094a3a47bf364371a041b5187816b6f37918d693f03e86c578f1a",
+      "runtime.jsonl.gz": "8a2e52e690446bb3901f3fd5f982ff7562ead8a745cac80658ca844c3fc785f9",
       "static.jsonl.gz": "cc5c2155a9b128871ee893984584dd594e14a813815394a3db90c7617ae1a871",
-      "symbols.jsonl.gz": "27d8e7f4c5a4f0d0dcb8de649a720418ddb504d53fd3fd9f0975fb429672f0a1"
+      "symbols.jsonl.gz": "27d8e7f4c5a4f0d0dcb8de649a720418ddb504d53fd3fd9f0975fb429672f0a1",
+      "tests-summary.json.gz": "9f70aba1de47d5df4a42f02eb630944e38b93166c4ad21dfe4dff09920260289",
+      "tests_covering.jsonl.gz": "1f4f980eac481b6b731a639bb6f8142c0ad218fec55ee558976cea5b97664147"
     },
     "zustand": {
+      "no_body.json.gz": "5ed91986faef11b71dc09a5a37b9e0a980e42cfbbb2656832f729fabfb97fd7d",
       "overrides.jsonl.gz": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+      "runtime.jsonl.gz": "4fd802e7049605d87d162fb6c06e741aeeedd15f27fb48f61c8b6870594b9508",
       "static.jsonl.gz": "12dd8d52310888cb5ed14f9b568bd2417d1f3d3c53b0bd2ccbd144bae880521f",
-      "symbols.jsonl.gz": "6709f3b2c3c512d51619e598b0e835d6d2c0550e7e561eef83be82e5e872e291"
+      "symbols.jsonl.gz": "6709f3b2c3c512d51619e598b0e835d6d2c0550e7e561eef83be82e5e872e291",
+      "tests-summary.json.gz": "fa1b972a3c0b7b090e63274bbd15940296162fd7c0b15df623a786449780bc0b",
+      "tests_covering.jsonl.gz": "0fde42e59d2c848f53a541d7675e5e00a9a627cd0463d72a09d0d4958dfd6a19"
     }
   }
 }

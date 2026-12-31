@@ -22,7 +22,7 @@ REPOS_OF = {"python": ("requests", "click", "attrs", "httpx"), "typescript": ("z
             "java": ("spring-petclinic", "commons-cli", "gson")}
 TITLES = {"python": "Python", "typescript": "TypeScript", "java": "Java"}
 KEY_LINES = {
-    "typescript": "- Key: static only (TypeScript's language server, `docs/truth-typescript.md`); runtime truth is Phase 3b",
+    "typescript": "- Keys: static (TypeScript's language server) and runtime (the repositories' own tests, recorded): `docs/truth-typescript.md`",
     "java": "- Keys: static (Eclipse JDT LS) and runtime (the repositories' own tests under a tracer): `docs/truth-java.md`"}
 
 
@@ -48,12 +48,6 @@ def keys_for(tool):
     """Serena is LSP-backed: circular against a static key made with a language server."""
     keys = truth.KEYS_OF[LANGUAGE]
     return tuple(k for k in keys if k != "static") if tool == "serena" else keys
-
-
-def unsupported(tool):
-    """Serena does read Java and TypeScript; it has not been run on them yet."""
-    waits = tool == "serena" and LANGUAGE not in ADAPTERS[tool].languages
-    return "not run yet (Phase 3b Part 4)" if waits else "not supported"
 
 
 def load_cells(query_hash):
@@ -125,7 +119,7 @@ TEST_NOTES = {"python": ("**Read before comparing tools.** The key counts every 
     "typescript": (
         "**Read before comparing tools.** TypeScript tests are scored by test file (`.test.` or `.spec.` in "
         "the name): the key lists the test files that reach X through calls, and an answer is reduced to "
-        "its test files. Python's figures count functions, so the two are not comparable. Most tests are "
+        "its test files. The runtime key lists the test files during which X ran. Python's figures count functions, so the two are not comparable. Most tests are "
         "unnamed callbacks, so a tool can only say which file. CodeGraph's test-file entries are kept for this "
         "question, though its reply cannot tell a call from an import, which costs it precision. "
         "code-review-graph's query returns direct tests only."),
@@ -157,7 +151,7 @@ def render(result, cells, header, outside=None):
                     rows.append([label(tool)] + [why] + [""] * 8)
                     continue
                 if question not in cls.supports_in(LANGUAGE):
-                    rows.append([label(tool)] + [unsupported(tool)] + [""] * 8)
+                    rows.append([label(tool)] + ["not supported"] + [""] * 8)
                     continue
                 found = [s for s in result["scores"] if (s["tool"], s["question"], s["key"], s["repo"])
                          == (tool, question, key, "all")]
@@ -213,15 +207,20 @@ def provenance():
 
 
 TYPESCRIPT_READING = [
-    "- **The key is incomplete**, so precision is a lower bound: a call the key cannot see (a hook handed "
+    "- **The static key is incomplete**, so its precision is a lower bound: a call it cannot see (a hook handed "
     "back by a factory, a call through a parameter) makes a correct tool answer count as wrong. On the "
     "hand-checked symbols the key found 137 of 145 true callers (`docs/truth-typescript.md`).",
     "- An implementation of an expected method is neither right nor wrong, and neither is an answer the "
     "key gives for the method an implementation overrides.",
+    "- **The runtime key knows only what the tests ran.** A correct answer about a call no test makes counts "
+    "as wrong, so its precision is a lower bound too. It has the calls through parameters and factories that "
+    "the static key misses (`docs/results/typescript-keys.md`). It names the method that ran, and does not "
+    "judge a symbol with no body, such as an interface method.",
     "- A tool's node finer than the key's symbols is read as the function that holds its line; as a callee "
     "it is set aside. Answers in JavaScript files are set aside.",
     "- Tools read each repository without `node_modules`. prism does not support TypeScript. Serena is "
-    "not scored: it uses the same language server as the key."]
+    "never scored against the static key: it uses the same language server. It lists references, not "
+    "calls, so passing a function as a value counts; imports, re-exports and comments are left out."]
 
 
 JAVA_READING = [
@@ -236,7 +235,8 @@ JAVA_READING = [
     "as wrong, so its precision is a lower bound. It names the override that ran: naming the parent's method "
     "is neither right nor wrong. It does not judge a method with no body.",
     "- Tools read each repository (gson: its `gson/` module) without build output. Serena is never scored "
-    "against the static key, which is made with the same kind of language server."]
+    "against the static key, which is made with the same kind of language server. It lists references, not "
+    "calls; imports and mentions in comments are left out."]
 READING = {"typescript": TYPESCRIPT_READING, "java": JAVA_READING}
 
 
@@ -287,7 +287,7 @@ def main():
     for repo in sorted({r for r, _ in cells}):
         if truth.file_hashes(repo, language=language) != query_meta["truth_files"][repo]:
             raise SystemExit(f"the truth files of {repo} changed since the queries were drawn")
-        keys[repo] = truth.load(repo, language=language)[1]
+        keys[repo] = truth.load(repo, language=language, typescript_runtime=True)[1]
     result = build(cells, keys, stopped)
     result["queries_sha256"] = query_meta["sha256"]
     (RESULTS / "scores.json").write_bytes((json.dumps(result, indent=1, sort_keys=True) + "\n").encode())

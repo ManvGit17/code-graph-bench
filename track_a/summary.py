@@ -19,8 +19,8 @@ from registry import ADAPTERS  # noqa: E402
 
 OUT = truth.PROJECT / "docs" / "results" / "track-a.md"
 # (language, key) columns, in order. A language with no scores yet says why in its column.
-ALL_COLUMNS = [("python", "static"), ("python", "runtime"), ("typescript", "static"), ("java", "static"),
-               ("java", "runtime")]
+ALL_COLUMNS = [("python", "static"), ("python", "runtime"), ("typescript", "static"),
+               ("typescript", "runtime"), ("java", "static"), ("java", "runtime")]
 PENDING = {"java": "Phase 3b: no stored answers yet"}  # said in place of a language with no scores
 
 
@@ -39,7 +39,7 @@ def cell(scores, tool, question, key, language):
     if key not in table.keys_for(tool):
         return "not scored: LSP-backed" + ("; runtime truth in 3b" if key_missing(language) else "")
     if question not in cls.supports_in(language):
-        return table.unsupported(tool)
+        return "not supported"
     found = [s for s in scores[language] if (s["tool"], s["question"], s["key"], s["repo"])
              == (tool, question, key, "all")]
     if not found:
@@ -59,7 +59,7 @@ def main():
            f"**Conflict of interest.** {table.EXTRA_ROW} was written by the author of this benchmark. It is a "
            "labelled extra row, asked and scored like the others.", "",
            "Read before comparing columns: the keys differ. Python's static key and TypeScript's are both made "
-           "with a language server; the TypeScript key is incomplete, so TypeScript precision is a lower bound. "
+           "with a language server; the TypeScript static key is incomplete, so precision against it is a lower bound. "
            "A runtime key knows only the calls the tests made, so its precision is a lower bound too. "
            "TypeScript 'tests' counts test files, Python's and Java's count test functions. A cell is never 0 when a tool "
            "does not support a language: it says so.", ""]

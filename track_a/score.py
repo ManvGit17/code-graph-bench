@@ -21,11 +21,12 @@ Rules (also in the generated table):
   - Java: tools name field initialisers and `static {}` blocks after the class or the file. A
     caller given as the class `C` or as the file is read as `C`'s initialiser when the key has a
     call from there: scored apart as module code, like Python's. Otherwise it is wrong.
-  - Java's runtime key names the method that ran. A call written against a parent's method is the
+  - Java's and TypeScript's runtime keys name the method that ran. A call written against a parent's method is the
     same call, so naming that method instead of the override is neither right nor wrong; so are
     the callers of an override when the parent's method was asked about. A method with no body
     never runs (a lambda, proxy or mock does): the runtime key does not judge it, as a callee or
-    as the symbol asked about. These two rules were fixed before any Java runtime score was seen.
+    as the symbol asked about. These two rules were fixed before any runtime score of either
+    language was seen.
   - No answers: no precision. Empty key: no recall. Both are counted, not hidden.
   - not_found and error answers are left out of precision and recall; "recall, all asked"
     counts them as answering nothing.

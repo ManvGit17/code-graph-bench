@@ -272,8 +272,8 @@ def collect(language):
         edges = {(e["from"], e["to"]): e for e in truth.read_jsonl(truth.data_dir(language) / repo / "static.jsonl.gz")}
         source = Source(language, run.source_of(repo), symbols)
         for tool, cls in table.ADAPTERS.items():
-            if not table.keys_for(tool) or not cls.supports_in(language):
-                continue
+            if "static" not in table.keys_for(tool) or not cls.supports_in(language):
+                continue  # Serena: failures are read from the static key, which would be circular
             records = cells.get((repo, tool))
             if records is None or f"{repo}/{tool}" in stopped or score.flag_reason(records, {repo: keys}):
                 skipped.append(f"{repo}/{tool}")

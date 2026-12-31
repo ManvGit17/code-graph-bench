@@ -329,11 +329,20 @@ def test_java_overload_written_with_its_parameter_count():
     assert index.node(Ref("L.java", "L.f#1")) == "L.java::L.f(*)"
 
 
-@pytest.mark.parametrize("repo", ["spring-petclinic", "commons-cli", "gson"])
-def test_gate_on_the_real_java_keys(repo):
+def test_typescript_has_its_runtime_key_only_when_asked():
+    """Track B was registered with one TypeScript key, and must keep grading with it."""
+    assert set(truth.load("zustand", language="typescript")[1]) == {"static"}
+    keys = truth.load("zustand", language="typescript", typescript_runtime=True)[1]
+    assert set(keys) == set(truth.KEYS_OF["typescript"]) == {"static", "runtime"}
+    assert "src/vanilla.ts::StoreApi.getState" in keys["runtime"].no_body  # an interface method
+
+
+@pytest.mark.parametrize("language, repo", [("java", r) for r in ("spring-petclinic", "commons-cli", "gson")]
+                         + [("typescript", r) for r in ("zustand", "h3", "hono")])
+def test_gate_on_the_real_keys(language, repo):
     """Every drawn query, both keys: the key's own answer scores 1, a made-up one 0."""
-    keys = truth.load(repo, language="java")[1]
-    queries = [q for q in truth.read_jsonl(truth.PROJECT / "track_a" / "queries" / "java.jsonl") if q["repo"] == repo]
+    keys = truth.load(repo, language=language, typescript_runtime=language == "typescript")[1]
+    queries = [q for q in truth.read_jsonl(truth.PROJECT / "track_a" / "queries" / f"{language}.jsonl") if q["repo"] == repo]
     for name, key in keys.items():
         for question in score.QUESTIONS:
             asked = [(q["symbol"], key.answer(question, q["symbol"])) for q in queries if question in q["questions"]]
