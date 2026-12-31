@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "h3__move",
+    "--tool",
+    "repowise",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T12:00:01+00:00",
+  "index": {
+    "output": "ndexed                 290 files \u00b7 987 symbols \u00b7 typescript 70%, markdown 14%, javascript 8%,    \n                          yaml 4% +2 more                                                           \n  Documentation           158 pages built from code, not written by a model                         \n  Search                  full-text only                                                            \n  Elapsed                 40.9s                                                                     \n\n  What stood out                                                                                    \n  Hotspot       src/handler.ts, changed in 96 commits  \n                Also in the dashboard: health and dead code.                                        \n\n  Connected         Claude Code, VS Code  \n  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         \n  Also installed    OpenCode, GitHub Copilot CLI                         \n                    repowise agents add --target=opencode,copilot --yes  \n\n  Next              Ask your agent                                                                  \n                    \"Before I change src/handler.ts, use Repowise to tell me what depends on it,    \n                    who knows it best, and what tends to break with it.\"                            \n  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           \n  Repo report  .repowise/reports/repo-report.html  (template, free)                                 \n  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        \n  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   \n\n  Health check: 16/20 lowest-health files had a bug fix in the last 6 months, 4.76x the 17% \nbaseline.\n\nWarning: 2 pages were longer than the 16,000-character embedding input and were embedded from their start. Run with -v to list them.\n"
+  },
+  "index_seconds": 47.0,
+  "peak_memory_mb": 1041,
+  "queries_sha256": "675ac72774020a9319be56e0e6069c5133cf4643c27d0193e85800834f421b9a",
+  "raw_published": true,
+  "raw_sha256": "458ceca0baa23b156eb48134658a29e3d84a1a53ce18d78c26ec7e1078f5344a",
+  "repo": "h3__move",
+  "started": "2026-12-30T11:59:06+00:00",
+  "tool": "repowise",
+  "wall_seconds": 55.2
+}

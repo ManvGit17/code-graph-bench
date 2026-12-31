@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "h3__rename-collision",
+    "--tool",
+    "codebase-memory-mcp",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T12:00:49+00:00",
+  "index": {
+    "output": "{\"project\":\"D-cgb-data-work-track_a-codebase-memory-mcp-h3__rename-collision-h3__rename-collision\",\"excluded\":{\"dirs\":[\".git\"],\"count\":1,\"truncated\":false},\"not_indexed_files_count\":4,\"not_indexed_files\":{\"files\":[{\"path\":\"docs/.docs/public/favicon.ico\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/.docs/public/icon.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"docs/.docs/public/icon.svg\",\"reason\":\"ignored-suffix\"},{\"path\":\".github/banner.svg\",\"reason\":\"ignored-suffix\"}],\"count\":4,\"truncated\":false,\"note\":\"Excluded by design (gitignore/.cbmignore/skip-lists); examples only \u2014 full list in 'logfile'.\"},\"skipped_count\":0,\"unresolved_calls_count\":93,\"logfile\":\"D:/cgb-data/cbm-private/cache/logs/D-cgb-data-work-track_a-codebase-memory-mcp-h3__rename-collision-h3__rename-collision-1798632042.log\",\"parse_partial_count\":2,\"parse_partial\":{\"files\":[{\"path\":\"test/rules/encoding.test.ts\",\"error_ranges\":\"35-35\"},{\"path\":\"test/unit/cookie-perf.test.ts\",\"error_ranges\":\"7-7\"}],\"count\":2,\"truncated\":false,\"note\":\"Indexed, but constructs in these line ranges may be missing (best-effort signal); examples only \u2014 full list via index_status or 'logfile'.\"},\"parse_unusable_count\":0,\"files_indexed\":282,\"parse_partial_pct\":0.7,\"nodes\":3464,\"edges\":9313,\"expected_nodes\":3464,\"expected_edges\":9313,\"adr_present\":false,\"adr_hint\":\"Project indexed. Consider creating an Architecture Decision Record: explore the codebase with get_architecture(aspects=['all']), then use manage_adr(mode='update') to persist architectural insights across sessions.\",\"artifact_present\":false,\"status\":\"indexed\"}"
+  },
+  "index_seconds": 18.8,
+  "peak_memory_mb": 59,
+  "queries_sha256": "fc8941a1d63fc3a11c52e92d1c0e436c3a24a900edc2d18afa55cf0f52a00f36",
+  "raw_published": true,
+  "raw_sha256": "c3424d0d06a9ba87ce8a6e568c0c3d6d6d46858241a33bdba49a63cdb6ee997e",
+  "repo": "h3__rename-collision",
+  "started": "2026-12-30T12:00:29+00:00",
+  "tool": "codebase-memory-mcp",
+  "wall_seconds": 19.9
+}

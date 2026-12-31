@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "hono__rename-collision",
+    "--tool",
+    "codegraph",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T12:11:14+00:00",
+  "index": {
+    "output": "\u250c  Initializing CodeGraph\n\u2502\n\u25c6  Initialized in D:\\cgb-data\\work\\track_a\\codegraph\\hono__rename-collision\\hono__rename-collision\n\u2502\nScanning files...\nParsing code...\nResolving refs...\nLinking dynamic dispatch...\n\u2502\n\u25c6  Indexed 401 files\n\u2502\n\u25cf  6,279 nodes, 18,032 edges in 4.7s\n\u2502\n\u2514  Done\n\n"
+  },
+  "index_seconds": 5.6,
+  "peak_memory_mb": 860,
+  "queries_sha256": "91992cc96ea9ee06406fb76bbe5254b177bf0ba92a04ebe5c2cf820013c74d1b",
+  "raw_published": true,
+  "raw_sha256": "47276760496b0949b4cf7cc63d6e3172cc897fdfc0fd3207c158e2be1b8ea2e5",
+  "repo": "hono__rename-collision",
+  "started": "2026-12-30T12:11:07+00:00",
+  "tool": "codegraph",
+  "wall_seconds": 7.6
+}

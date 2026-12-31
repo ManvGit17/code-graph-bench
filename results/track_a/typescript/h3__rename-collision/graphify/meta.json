@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "h3__rename-collision",
+    "--tool",
+    "graphify",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T12:00:16+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\h3__rename-collision\\h3__rename-collision (no LLM needed)...\n[graphify watch] 6 file(s) not classified (no supported extension or shebang), skipped: .gitignore, CODEOWNERS, LICENSE, favicon.ico, typos.toml\n  AST cache: 0/275 files served from cache (0%); 275 to extract\n  AST extraction: 100/275 uncached files (36%) [5 workers]\n  AST extraction: 200/275 uncached files (72%) [5 workers]\n  AST extraction: 275/275 uncached files (100%) [5 workers]\n[graphify watch] Rebuilt: 2658 nodes, 5392 edges, 209 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\h3__rename-collision\\h3__rename-collision\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n[graphify] WARNING: PDF text extraction skipped: 'pypdf' is not installed. Install the pdf extra: uv tool install 'graphifyy[pdf]'\n  warning: 37 code file(s) yielded no symbols (0.27 MB) \u2014 a data file, or source this extractor models no symbols for: bin/h3.mjs, src/rules/compiler.ts, src/rules/index.ts, src/utils/internal/obj.ts, test/bench/bench.test.ts (+32 more)\n"
+  },
+  "index_seconds": 9.6,
+  "peak_memory_mb": 825,
+  "queries_sha256": "fc8941a1d63fc3a11c52e92d1c0e436c3a24a900edc2d18afa55cf0f52a00f36",
+  "raw_published": true,
+  "raw_sha256": "9016841291d4e95d7276ca5cf9cb00dde004ab2acaf84e8188b16739f1ccf476",
+  "repo": "h3__rename-collision",
+  "started": "2026-12-30T12:00:04+00:00",
+  "tool": "graphify",
+  "wall_seconds": 12.5
+}

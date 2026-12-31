@@ -1,0 +1,416 @@
+{
+  "broke_tests": [],
+  "candidates": 50,
+  "changes": [
+    {
+      "new": "src/router/reg-exp-router/node.ts::Node.buildRegExpStr_zq0",
+      "old": "src/router/reg-exp-router/node.ts::Node.buildRegExpStr"
+    },
+    {
+      "new": "src/context.ts::Context.setLayout_zq1",
+      "old": "src/context.ts::Context.setLayout"
+    },
+    {
+      "new": "src/middleware/csrf/index.ts::csrf.isAllowedSecFetchSite_zq2",
+      "old": "src/middleware/csrf/index.ts::csrf.isAllowedSecFetchSite"
+    },
+    {
+      "new": "src/middleware/combine/index.ts::some.wrappedNext_zq3",
+      "old": "src/middleware/combine/index.ts::some.wrappedNext"
+    },
+    {
+      "new": "src/helper/streaming/sse.ts::SSEStreamingApi.writeSSE_zq4",
+      "old": "src/helper/streaming/sse.ts::SSEStreamingApi.writeSSE"
+    },
+    {
+      "new": "src/utils/ipaddr.ts::parseIPv6HexCode_zq5",
+      "old": "src/utils/ipaddr.ts::parseIPv6HexCode"
+    },
+    {
+      "new": "src/helper/adapter/index.ts::checkUserAgentEquals_zq6",
+      "old": "src/helper/adapter/index.ts::checkUserAgentEquals"
+    },
+    {
+      "new": "src/helper/cookie/index.ts::getSignedCookie_zq7",
+      "old": "src/helper/cookie/index.ts::getSignedCookie"
+    },
+    {
+      "new": "src/jsx/context.ts::getContextValuesIn_zq8",
+      "old": "src/jsx/context.ts::getContextValuesIn"
+    },
+    {
+      "new": "src/middleware/timing/timing.ts::setMetric_zq9",
+      "old": "src/middleware/timing/timing.ts::setMetric"
+    },
+    {
+      "new": "src/middleware/secure-headers/secure-headers.ts::getReportToOptions_zq10",
+      "old": "src/middleware/secure-headers/secure-headers.ts::getReportToOptions"
+    },
+    {
+      "new": "src/utils/cookie.ts::makeSignature_zq11",
+      "old": "src/utils/cookie.ts::makeSignature"
+    },
+    {
+      "new": "src/utils/url.ts::tryDecodeURI_zq12",
+      "old": "src/utils/url.ts::tryDecodeURI"
+    },
+    {
+      "new": "src/helper/ssg/plugins.ts::generateRedirectHtml_zq13",
+      "old": "src/helper/ssg/plugins.ts::generateRedirectHtml"
+    },
+    {
+      "new": "src/middleware/language/language.ts::parseAcceptLanguage_zq14",
+      "old": "src/middleware/language/language.ts::parseAcceptLanguage"
+    },
+    {
+      "new": "src/client/client.ts::createProxy_zq15",
+      "old": "src/client/client.ts::createProxy"
+    },
+    {
+      "new": "src/middleware/serve-static/index.ts::ServeStaticOptions.onFound_zq16",
+      "old": "src/middleware/serve-static/index.ts::ServeStaticOptions.onFound"
+    },
+    {
+      "new": "src/middleware/jsx-renderer/index.ts::useRequestContext_zq17",
+      "old": "src/middleware/jsx-renderer/index.ts::useRequestContext"
+    },
+    {
+      "new": "src/jsx/dom/render.ts::getNextChildren_zq18",
+      "old": "src/jsx/dom/render.ts::getNextChildren"
+    },
+    {
+      "new": "src/helper/css/common.ts::cxCommon_zq19",
+      "old": "src/helper/css/common.ts::cxCommon"
+    }
+  ],
+  "commit": "97c6fe1f12298c715eb7b2da65b4b6e0d81682bb",
+  "kept": true,
+  "key_check": {
+    "edges": 2339,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "rename-unique",
+  "queries": [
+    {
+      "end": 161,
+      "kind": "method",
+      "line": 135,
+      "name": "buildRegExpStr_zq0",
+      "path": "src/router/reg-exp-router/node.ts",
+      "qualname": "Node.buildRegExpStr_zq0",
+      "query_id": "hono-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 135,
+      "symbol": "src/router/reg-exp-router/node.ts::Node.buildRegExpStr_zq0"
+    },
+    {
+      "end": 465,
+      "kind": "method",
+      "line": 459,
+      "name": "setLayout_zq1",
+      "path": "src/context.ts",
+      "qualname": "Context.setLayout_zq1",
+      "query_id": "hono-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 459,
+      "symbol": "src/context.ts::Context.setLayout_zq1"
+    },
+    {
+      "end": 136,
+      "kind": "function",
+      "line": 126,
+      "name": "isAllowedSecFetchSite_zq2",
+      "path": "src/middleware/csrf/index.ts",
+      "qualname": "csrf.isAllowedSecFetchSite_zq2",
+      "query_id": "hono-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 126,
+      "symbol": "src/middleware/csrf/index.ts::csrf.isAllowedSecFetchSite_zq2"
+    },
+    {
+      "end": 44,
+      "kind": "function",
+      "line": 41,
+      "name": "wrappedNext_zq3",
+      "path": "src/middleware/combine/index.ts",
+      "qualname": "some.wrappedNext_zq3",
+      "query_id": "hono-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 41,
+      "symbol": "src/middleware/combine/index.ts::some.wrappedNext_zq3"
+    },
+    {
+      "end": 44,
+      "kind": "method",
+      "line": 18,
+      "name": "writeSSE_zq4",
+      "path": "src/helper/streaming/sse.ts",
+      "qualname": "SSEStreamingApi.writeSSE_zq4",
+      "query_id": "hono-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 18,
+      "symbol": "src/helper/streaming/sse.ts::SSEStreamingApi.writeSSE_zq4"
+    },
+    {
+      "end": 139,
+      "kind": "function",
+      "line": 128,
+      "name": "parseIPv6HexCode_zq5",
+      "path": "src/utils/ipaddr.ts",
+      "qualname": "parseIPv6HexCode_zq5",
+      "query_id": "hono-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 128,
+      "symbol": "src/utils/ipaddr.ts::parseIPv6HexCode_zq5"
+    },
+    {
+      "end": 90,
+      "kind": "function",
+      "line": 86,
+      "name": "checkUserAgentEquals_zq6",
+      "path": "src/helper/adapter/index.ts",
+      "qualname": "checkUserAgentEquals_zq6",
+      "query_id": "hono-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 86,
+      "symbol": "src/helper/adapter/index.ts::checkUserAgentEquals_zq6"
+    },
+    {
+      "end": 76,
+      "kind": "function",
+      "line": 50,
+      "name": "getSignedCookie_zq7",
+      "path": "src/helper/cookie/index.ts",
+      "qualname": "getSignedCookie_zq7",
+      "query_id": "hono-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 50,
+      "symbol": "src/helper/cookie/index.ts::getSignedCookie_zq7"
+    },
+    {
+      "end": 96,
+      "kind": "function",
+      "line": 84,
+      "name": "getContextValuesIn_zq8",
+      "path": "src/jsx/context.ts",
+      "qualname": "getContextValuesIn_zq8",
+      "query_id": "hono-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 84,
+      "symbol": "src/jsx/context.ts::getContextValuesIn_zq8"
+    },
+    {
+      "end": 173,
+      "kind": "function",
+      "line": 149,
+      "name": "setMetric_zq9",
+      "path": "src/middleware/timing/timing.ts",
+      "qualname": "setMetric_zq9",
+      "query_id": "hono-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 149,
+      "symbol": "src/middleware/timing/timing.ts::setMetric_zq9"
+    },
+    {
+      "end": 328,
+      "kind": "function",
+      "line": 326,
+      "name": "getReportToOptions_zq10",
+      "path": "src/middleware/secure-headers/secure-headers.ts",
+      "qualname": "getReportToOptions_zq10",
+      "query_id": "hono-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 326,
+      "symbol": "src/middleware/secure-headers/secure-headers.ts::getReportToOptions_zq10"
+    },
+    {
+      "end": 49,
+      "kind": "function",
+      "line": 44,
+      "name": "makeSignature_zq11",
+      "path": "src/utils/cookie.ts",
+      "qualname": "makeSignature_zq11",
+      "query_id": "hono-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 44,
+      "symbol": "src/utils/cookie.ts::makeSignature_zq11"
+    },
+    {
+      "end": 104,
+      "kind": "function",
+      "line": 104,
+      "name": "tryDecodeURI_zq12",
+      "path": "src/utils/url.ts",
+      "qualname": "tryDecodeURI_zq12",
+      "query_id": "hono-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 104,
+      "symbol": "src/utils/url.ts::tryDecodeURI_zq12"
+    },
+    {
+      "end": 36,
+      "kind": "function",
+      "line": 24,
+      "name": "generateRedirectHtml_zq13",
+      "path": "src/helper/ssg/plugins.ts",
+      "qualname": "generateRedirectHtml_zq13",
+      "query_id": "hono-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 24,
+      "symbol": "src/helper/ssg/plugins.ts::generateRedirectHtml_zq13"
+    },
+    {
+      "end": 76,
+      "kind": "function",
+      "line": 74,
+      "name": "parseAcceptLanguage_zq14",
+      "path": "src/middleware/language/language.ts",
+      "qualname": "parseAcceptLanguage_zq14",
+      "query_id": "hono-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 74,
+      "symbol": "src/middleware/language/language.ts::parseAcceptLanguage_zq14"
+    },
+    {
+      "end": 31,
+      "kind": "function",
+      "line": 15,
+      "name": "createProxy_zq15",
+      "path": "src/client/client.ts",
+      "qualname": "createProxy_zq15",
+      "query_id": "hono-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 15,
+      "symbol": "src/client/client.ts::createProxy_zq15"
+    },
+    {
+      "end": 19,
+      "kind": "method",
+      "line": 19,
+      "name": "onFound_zq16",
+      "path": "src/middleware/serve-static/index.ts",
+      "qualname": "ServeStaticOptions.onFound_zq16",
+      "query_id": "hono-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 19,
+      "symbol": "src/middleware/serve-static/index.ts::ServeStaticOptions.onFound_zq16"
+    },
+    {
+      "end": 165,
+      "kind": "function",
+      "line": 155,
+      "name": "useRequestContext_zq17",
+      "path": "src/middleware/jsx-renderer/index.ts",
+      "qualname": "useRequestContext_zq17",
+      "query_id": "hono-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 155,
+      "symbol": "src/middleware/jsx-renderer/index.ts::useRequestContext_zq17"
+    },
+    {
+      "end": 332,
+      "kind": "function",
+      "line": 293,
+      "name": "getNextChildren_zq18",
+      "path": "src/jsx/dom/render.ts",
+      "qualname": "getNextChildren_zq18",
+      "query_id": "hono-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 293,
+      "symbol": "src/jsx/dom/render.ts::getNextChildren_zq18"
+    },
+    {
+      "end": 258,
+      "kind": "function",
+      "line": 240,
+      "name": "cxCommon_zq19",
+      "path": "src/helper/css/common.ts",
+      "qualname": "cxCommon_zq19",
+      "query_id": "hono-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 240,
+      "symbol": "src/helper/css/common.ts::cxCommon_zq19"
+    }
+  ],
+  "refused": {
+    "a constructor": 2,
+    "its name is defined in more than one place": 12,
+    "its name is in a string or a config file": 13,
+    "its name is not a plain word": 3
+  },
+  "repo": "hono",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 4571,
+    "skipped": 33,
+    "type_errors": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 4571,
+    "skipped": 33,
+    "type_errors": 0
+  }
+}

@@ -1,0 +1,416 @@
+{
+  "broke_tests": [],
+  "candidates": 50,
+  "changes": [
+    {
+      "new": "src/utils/url.ts::findMiddleware",
+      "old": "src/utils/url.ts::tryDecodeURI"
+    },
+    {
+      "new": "src/router/reg-exp-router/node.ts::Node.isIPv6LinkLocal",
+      "old": "src/router/reg-exp-router/node.ts::Node.buildRegExpStr"
+    },
+    {
+      "new": "src/middleware/combine/index.ts::some.checkUserAgentEquals",
+      "old": "src/middleware/combine/index.ts::some.wrappedNext"
+    },
+    {
+      "new": "src/jsx/context.ts::shouldTransform",
+      "old": "src/jsx/context.ts::getContextValuesIn"
+    },
+    {
+      "new": "src/middleware/timing/timing.ts::addHeader",
+      "old": "src/middleware/timing/timing.ts::setMetric"
+    },
+    {
+      "new": "src/helper/adapter/index.ts::getSignedCookie",
+      "old": "src/helper/adapter/index.ts::checkUserAgentEquals"
+    },
+    {
+      "new": "src/helper/cookie/index.ts::createResponseInstance",
+      "old": "src/helper/cookie/index.ts::getSignedCookie"
+    },
+    {
+      "new": "src/utils/cookie.ts::fetchRoutesContent",
+      "old": "src/utils/cookie.ts::makeSignature"
+    },
+    {
+      "new": "src/client/client.ts::verify",
+      "old": "src/client/client.ts::createProxy"
+    },
+    {
+      "new": "src/jsx/dom/render.ts::isOldBunVersion",
+      "old": "src/jsx/dom/render.ts::getNextChildren"
+    },
+    {
+      "new": "src/helper/ssg/plugins.ts::handleParsingAllValues",
+      "old": "src/helper/ssg/plugins.ts::generateRedirectHtml"
+    },
+    {
+      "new": "src/context.ts::Context.build",
+      "old": "src/context.ts::Context.setLayout"
+    },
+    {
+      "new": "src/helper/css/common.ts::inspectRoutes",
+      "old": "src/helper/css/common.ts::cxCommon"
+    },
+    {
+      "new": "src/middleware/serve-static/index.ts::ServeStaticOptions.getTime",
+      "old": "src/middleware/serve-static/index.ts::ServeStaticOptions.onFound"
+    },
+    {
+      "new": "src/middleware/secure-headers/secure-headers.ts::warnIfStorelessAccess",
+      "old": "src/middleware/secure-headers/secure-headers.ts::getReportToOptions"
+    },
+    {
+      "new": "src/middleware/language/language.ts::createPool",
+      "old": "src/middleware/language/language.ts::parseAcceptLanguage"
+    },
+    {
+      "new": "src/middleware/csrf/index.ts::csrf.useContext",
+      "old": "src/middleware/csrf/index.ts::csrf.isAllowedSecFetchSite"
+    },
+    {
+      "new": "src/utils/ipaddr.ts::isDepsChanged",
+      "old": "src/utils/ipaddr.ts::parseIPv6HexCode"
+    },
+    {
+      "new": "src/helper/streaming/sse.ts::SSEStreamingApi.keyframesCommon",
+      "old": "src/helper/streaming/sse.ts::SSEStreamingApi.writeSSE"
+    },
+    {
+      "new": "src/middleware/jsx-renderer/index.ts::normalizeIntrinsicElementKey",
+      "old": "src/middleware/jsx-renderer/index.ts::useRequestContext"
+    }
+  ],
+  "commit": "97c6fe1f12298c715eb7b2da65b4b6e0d81682bb",
+  "kept": true,
+  "key_check": {
+    "edges": 2339,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "rename-collision",
+  "queries": [
+    {
+      "end": 104,
+      "kind": "function",
+      "line": 104,
+      "name": "findMiddleware",
+      "path": "src/utils/url.ts",
+      "qualname": "findMiddleware",
+      "query_id": "hono-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 104,
+      "symbol": "src/utils/url.ts::findMiddleware"
+    },
+    {
+      "end": 161,
+      "kind": "method",
+      "line": 135,
+      "name": "isIPv6LinkLocal",
+      "path": "src/router/reg-exp-router/node.ts",
+      "qualname": "Node.isIPv6LinkLocal",
+      "query_id": "hono-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 135,
+      "symbol": "src/router/reg-exp-router/node.ts::Node.isIPv6LinkLocal"
+    },
+    {
+      "end": 44,
+      "kind": "function",
+      "line": 41,
+      "name": "checkUserAgentEquals",
+      "path": "src/middleware/combine/index.ts",
+      "qualname": "some.checkUserAgentEquals",
+      "query_id": "hono-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 41,
+      "symbol": "src/middleware/combine/index.ts::some.checkUserAgentEquals"
+    },
+    {
+      "end": 96,
+      "kind": "function",
+      "line": 84,
+      "name": "shouldTransform",
+      "path": "src/jsx/context.ts",
+      "qualname": "shouldTransform",
+      "query_id": "hono-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 84,
+      "symbol": "src/jsx/context.ts::shouldTransform"
+    },
+    {
+      "end": 173,
+      "kind": "function",
+      "line": 149,
+      "name": "addHeader",
+      "path": "src/middleware/timing/timing.ts",
+      "qualname": "addHeader",
+      "query_id": "hono-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 149,
+      "symbol": "src/middleware/timing/timing.ts::addHeader"
+    },
+    {
+      "end": 90,
+      "kind": "function",
+      "line": 86,
+      "name": "getSignedCookie",
+      "path": "src/helper/adapter/index.ts",
+      "qualname": "getSignedCookie",
+      "query_id": "hono-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 86,
+      "symbol": "src/helper/adapter/index.ts::getSignedCookie"
+    },
+    {
+      "end": 76,
+      "kind": "function",
+      "line": 50,
+      "name": "createResponseInstance",
+      "path": "src/helper/cookie/index.ts",
+      "qualname": "createResponseInstance",
+      "query_id": "hono-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 50,
+      "symbol": "src/helper/cookie/index.ts::createResponseInstance"
+    },
+    {
+      "end": 49,
+      "kind": "function",
+      "line": 44,
+      "name": "fetchRoutesContent",
+      "path": "src/utils/cookie.ts",
+      "qualname": "fetchRoutesContent",
+      "query_id": "hono-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 44,
+      "symbol": "src/utils/cookie.ts::fetchRoutesContent"
+    },
+    {
+      "end": 31,
+      "kind": "function",
+      "line": 15,
+      "name": "verify",
+      "path": "src/client/client.ts",
+      "qualname": "verify",
+      "query_id": "hono-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 15,
+      "symbol": "src/client/client.ts::verify"
+    },
+    {
+      "end": 332,
+      "kind": "function",
+      "line": 293,
+      "name": "isOldBunVersion",
+      "path": "src/jsx/dom/render.ts",
+      "qualname": "isOldBunVersion",
+      "query_id": "hono-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 293,
+      "symbol": "src/jsx/dom/render.ts::isOldBunVersion"
+    },
+    {
+      "end": 36,
+      "kind": "function",
+      "line": 24,
+      "name": "handleParsingAllValues",
+      "path": "src/helper/ssg/plugins.ts",
+      "qualname": "handleParsingAllValues",
+      "query_id": "hono-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 24,
+      "symbol": "src/helper/ssg/plugins.ts::handleParsingAllValues"
+    },
+    {
+      "end": 465,
+      "kind": "method",
+      "line": 459,
+      "name": "build",
+      "path": "src/context.ts",
+      "qualname": "Context.build",
+      "query_id": "hono-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 459,
+      "symbol": "src/context.ts::Context.build"
+    },
+    {
+      "end": 258,
+      "kind": "function",
+      "line": 240,
+      "name": "inspectRoutes",
+      "path": "src/helper/css/common.ts",
+      "qualname": "inspectRoutes",
+      "query_id": "hono-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 240,
+      "symbol": "src/helper/css/common.ts::inspectRoutes"
+    },
+    {
+      "end": 19,
+      "kind": "method",
+      "line": 19,
+      "name": "getTime",
+      "path": "src/middleware/serve-static/index.ts",
+      "qualname": "ServeStaticOptions.getTime",
+      "query_id": "hono-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 19,
+      "symbol": "src/middleware/serve-static/index.ts::ServeStaticOptions.getTime"
+    },
+    {
+      "end": 328,
+      "kind": "function",
+      "line": 326,
+      "name": "warnIfStorelessAccess",
+      "path": "src/middleware/secure-headers/secure-headers.ts",
+      "qualname": "warnIfStorelessAccess",
+      "query_id": "hono-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 326,
+      "symbol": "src/middleware/secure-headers/secure-headers.ts::warnIfStorelessAccess"
+    },
+    {
+      "end": 76,
+      "kind": "function",
+      "line": 74,
+      "name": "createPool",
+      "path": "src/middleware/language/language.ts",
+      "qualname": "createPool",
+      "query_id": "hono-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 74,
+      "symbol": "src/middleware/language/language.ts::createPool"
+    },
+    {
+      "end": 136,
+      "kind": "function",
+      "line": 126,
+      "name": "useContext",
+      "path": "src/middleware/csrf/index.ts",
+      "qualname": "csrf.useContext",
+      "query_id": "hono-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 126,
+      "symbol": "src/middleware/csrf/index.ts::csrf.useContext"
+    },
+    {
+      "end": 139,
+      "kind": "function",
+      "line": 128,
+      "name": "isDepsChanged",
+      "path": "src/utils/ipaddr.ts",
+      "qualname": "isDepsChanged",
+      "query_id": "hono-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 128,
+      "symbol": "src/utils/ipaddr.ts::isDepsChanged"
+    },
+    {
+      "end": 44,
+      "kind": "method",
+      "line": 18,
+      "name": "keyframesCommon",
+      "path": "src/helper/streaming/sse.ts",
+      "qualname": "SSEStreamingApi.keyframesCommon",
+      "query_id": "hono-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 18,
+      "symbol": "src/helper/streaming/sse.ts::SSEStreamingApi.keyframesCommon"
+    },
+    {
+      "end": 165,
+      "kind": "function",
+      "line": 155,
+      "name": "normalizeIntrinsicElementKey",
+      "path": "src/middleware/jsx-renderer/index.ts",
+      "qualname": "normalizeIntrinsicElementKey",
+      "query_id": "hono-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 155,
+      "symbol": "src/middleware/jsx-renderer/index.ts::normalizeIntrinsicElementKey"
+    }
+  ],
+  "refused": {
+    "a constructor": 2,
+    "its name is defined in more than one place": 12,
+    "its name is in a string or a config file": 13,
+    "its name is not a plain word": 3
+  },
+  "repo": "hono",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 4571,
+    "skipped": 33,
+    "type_errors": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 4571,
+    "skipped": 33,
+    "type_errors": 0
+  }
+}

@@ -1,0 +1,415 @@
+{
+  "broke_tests": [],
+  "candidates": 61,
+  "changes": [
+    {
+      "new": "src/response.ts::base64Encode",
+      "old": "src/response.ts::prepareResponse"
+    },
+    {
+      "new": "src/utils/internal/route.ts::getRequestHeaders",
+      "old": "src/utils/internal/route.ts::trimTrailingSlash"
+    },
+    {
+      "new": "src/utils/internal/dispose.ts::applyForwardedHost",
+      "old": "src/utils/internal/dispose.ts::abortError"
+    },
+    {
+      "new": "src/utils/internal/dispose.ts::DisposeState.createSubRequest",
+      "old": "src/utils/internal/dispose.ts::DisposeState.observe"
+    },
+    {
+      "new": "src/utils/internal/cache.ts::appendAcceptQuery",
+      "old": "src/utils/internal/cache.ts::isPreconditionFailed"
+    },
+    {
+      "new": "src/rules/handlers/_splat.ts::layerRank",
+      "old": "src/rules/handlers/_splat.ts::isHostPositionSplat"
+    },
+    {
+      "new": "src/utils/static.ts::ServeStaticOptions._sanitizeSingleLine",
+      "old": "src/utils/static.ts::ServeStaticOptions.getContents"
+    },
+    {
+      "new": "src/rules/handlers/_at-target.ts::validatedRequest",
+      "old": "src/rules/handlers/_at-target.ts::servedPath"
+    },
+    {
+      "new": "src/utils/event-stream.ts::EventStream.usedRuleHandlerNames",
+      "old": "src/utils/event-stream.ts::EventStream._sendEvents"
+    },
+    {
+      "new": "src/utils/internal/iron-crypto.ts::setRuleHeaders",
+      "old": "src/utils/internal/iron-crypto.ts::fixedTimeComparison"
+    },
+    {
+      "new": "src/utils/fingerprint.ts::mediaTypeMatches",
+      "old": "src/utils/fingerprint.ts::escapeComponent"
+    },
+    {
+      "new": "src/rules/handlers/_utils.ts::ignoreOptionalPeerImports",
+      "old": "src/rules/handlers/_utils.ts::prepareTailResolver"
+    },
+    {
+      "new": "src/utils/internal/event-stream.ts::getCookie",
+      "old": "src/utils/internal/event-stream.ts::formatEventStreamMessages"
+    },
+    {
+      "new": "src/rules/internal/scope.ts::safeHost",
+      "old": "src/rules/internal/scope.ts::flattenNesting"
+    },
+    {
+      "new": "src/rules/cache.ts::isWebSocketUpgrade",
+      "old": "src/rules/cache.ts::variableHeaderNames"
+    },
+    {
+      "new": "src/tracing.ts::tracingPlugin.joinURL",
+      "old": "src/tracing.ts::tracingPlugin.wrapEventHandler"
+    },
+    {
+      "new": "src/utils/event-stream.ts::EventStream.resolvePreMergedLayers",
+      "old": "src/utils/event-stream.ts::EventStream._sendEvent"
+    },
+    {
+      "new": "src/utils/internal/vary.ts::mergeChainRule",
+      "old": "src/utils/internal/vary.ts::varyNames"
+    },
+    {
+      "new": "src/utils/event-stream.ts::EventStream.assertAllowedOrigin",
+      "old": "src/utils/event-stream.ts::EventStream._close"
+    },
+    {
+      "new": "src/rules/cache.ts::splitCookieValue",
+      "old": "src/rules/cache.ts::withPreservedCacheControl"
+    }
+  ],
+  "commit": "238aa8ae9ec53ed0a70d37df9f0e525daaf62b1e",
+  "kept": true,
+  "key_check": {
+    "edges": 1425,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "rename-collision",
+  "queries": [
+    {
+      "end": 263,
+      "kind": "function",
+      "line": 140,
+      "name": "base64Encode",
+      "path": "src/response.ts",
+      "qualname": "base64Encode",
+      "query_id": "h3-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 140,
+      "symbol": "src/response.ts::base64Encode"
+    },
+    {
+      "end": 84,
+      "kind": "function",
+      "line": 82,
+      "name": "getRequestHeaders",
+      "path": "src/utils/internal/route.ts",
+      "qualname": "getRequestHeaders",
+      "query_id": "h3-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 82,
+      "symbol": "src/utils/internal/route.ts::getRequestHeaders"
+    },
+    {
+      "end": 171,
+      "kind": "function",
+      "line": 169,
+      "name": "applyForwardedHost",
+      "path": "src/utils/internal/dispose.ts",
+      "qualname": "applyForwardedHost",
+      "query_id": "h3-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 169,
+      "symbol": "src/utils/internal/dispose.ts::applyForwardedHost"
+    },
+    {
+      "end": 16,
+      "kind": "method",
+      "line": 16,
+      "name": "createSubRequest",
+      "path": "src/utils/internal/dispose.ts",
+      "qualname": "DisposeState.createSubRequest",
+      "query_id": "h3-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 16,
+      "symbol": "src/utils/internal/dispose.ts::DisposeState.createSubRequest"
+    },
+    {
+      "end": 84,
+      "kind": "function",
+      "line": 63,
+      "name": "appendAcceptQuery",
+      "path": "src/utils/internal/cache.ts",
+      "qualname": "appendAcceptQuery",
+      "query_id": "h3-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 63,
+      "symbol": "src/utils/internal/cache.ts::appendAcceptQuery"
+    },
+    {
+      "end": 61,
+      "kind": "function",
+      "line": 58,
+      "name": "layerRank",
+      "path": "src/rules/handlers/_splat.ts",
+      "qualname": "layerRank",
+      "query_id": "h3-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 58,
+      "symbol": "src/rules/handlers/_splat.ts::layerRank"
+    },
+    {
+      "end": 33,
+      "kind": "method",
+      "line": 33,
+      "name": "_sanitizeSingleLine",
+      "path": "src/utils/static.ts",
+      "qualname": "ServeStaticOptions._sanitizeSingleLine",
+      "query_id": "h3-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 33,
+      "symbol": "src/utils/static.ts::ServeStaticOptions._sanitizeSingleLine"
+    },
+    {
+      "end": 108,
+      "kind": "function",
+      "line": 106,
+      "name": "validatedRequest",
+      "path": "src/rules/handlers/_at-target.ts",
+      "qualname": "validatedRequest",
+      "query_id": "h3-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 106,
+      "symbol": "src/rules/handlers/_at-target.ts::validatedRequest"
+    },
+    {
+      "end": 192,
+      "kind": "method",
+      "line": 175,
+      "name": "usedRuleHandlerNames",
+      "path": "src/utils/event-stream.ts",
+      "qualname": "EventStream.usedRuleHandlerNames",
+      "query_id": "h3-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 175,
+      "symbol": "src/utils/event-stream.ts::EventStream.usedRuleHandlerNames"
+    },
+    {
+      "end": 301,
+      "kind": "function",
+      "line": 296,
+      "name": "setRuleHeaders",
+      "path": "src/utils/internal/iron-crypto.ts",
+      "qualname": "setRuleHeaders",
+      "query_id": "h3-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 296,
+      "symbol": "src/utils/internal/iron-crypto.ts::setRuleHeaders"
+    },
+    {
+      "end": 84,
+      "kind": "function",
+      "line": 82,
+      "name": "mediaTypeMatches",
+      "path": "src/utils/fingerprint.ts",
+      "qualname": "mediaTypeMatches",
+      "query_id": "h3-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 82,
+      "symbol": "src/utils/fingerprint.ts::mediaTypeMatches"
+    },
+    {
+      "end": 147,
+      "kind": "function",
+      "line": 97,
+      "name": "ignoreOptionalPeerImports",
+      "path": "src/rules/handlers/_utils.ts",
+      "qualname": "ignoreOptionalPeerImports",
+      "query_id": "h3-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 97,
+      "symbol": "src/rules/handlers/_utils.ts::ignoreOptionalPeerImports"
+    },
+    {
+      "end": 49,
+      "kind": "function",
+      "line": 43,
+      "name": "getCookie",
+      "path": "src/utils/internal/event-stream.ts",
+      "qualname": "getCookie",
+      "query_id": "h3-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 43,
+      "symbol": "src/utils/internal/event-stream.ts::getCookie"
+    },
+    {
+      "end": 262,
+      "kind": "function",
+      "line": 246,
+      "name": "safeHost",
+      "path": "src/rules/internal/scope.ts",
+      "qualname": "safeHost",
+      "query_id": "h3-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 246,
+      "symbol": "src/rules/internal/scope.ts::safeHost"
+    },
+    {
+      "end": 253,
+      "kind": "function",
+      "line": 245,
+      "name": "isWebSocketUpgrade",
+      "path": "src/rules/cache.ts",
+      "qualname": "isWebSocketUpgrade",
+      "query_id": "h3-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 245,
+      "symbol": "src/rules/cache.ts::isWebSocketUpgrade"
+    },
+    {
+      "end": 76,
+      "kind": "function",
+      "line": 62,
+      "name": "joinURL",
+      "path": "src/tracing.ts",
+      "qualname": "tracingPlugin.joinURL",
+      "query_id": "h3-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 62,
+      "symbol": "src/tracing.ts::tracingPlugin.joinURL"
+    },
+    {
+      "end": 173,
+      "kind": "method",
+      "line": 158,
+      "name": "resolvePreMergedLayers",
+      "path": "src/utils/event-stream.ts",
+      "qualname": "EventStream.resolvePreMergedLayers",
+      "query_id": "h3-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 158,
+      "symbol": "src/utils/event-stream.ts::EventStream.resolvePreMergedLayers"
+    },
+    {
+      "end": 7,
+      "kind": "function",
+      "line": 2,
+      "name": "mergeChainRule",
+      "path": "src/utils/internal/vary.ts",
+      "qualname": "mergeChainRule",
+      "query_id": "h3-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 2,
+      "symbol": "src/utils/internal/vary.ts::mergeChainRule"
+    },
+    {
+      "end": 249,
+      "kind": "method",
+      "line": 229,
+      "name": "assertAllowedOrigin",
+      "path": "src/utils/event-stream.ts",
+      "qualname": "EventStream.assertAllowedOrigin",
+      "query_id": "h3-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 229,
+      "symbol": "src/utils/event-stream.ts::EventStream.assertAllowedOrigin"
+    },
+    {
+      "end": 211,
+      "kind": "function",
+      "line": 192,
+      "name": "splitCookieValue",
+      "path": "src/rules/cache.ts",
+      "qualname": "splitCookieValue",
+      "query_id": "h3-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 192,
+      "symbol": "src/rules/cache.ts::splitCookieValue"
+    }
+  ],
+  "refused": {
+    "a constructor": 1,
+    "its name is defined in more than one place": 11,
+    "its name is in a string or a config file": 12
+  },
+  "repo": "h3",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 3530,
+    "skipped": 81,
+    "type_errors": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 3530,
+    "skipped": 81,
+    "type_errors": 0
+  }
+}

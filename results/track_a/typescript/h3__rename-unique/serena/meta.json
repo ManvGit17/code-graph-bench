@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "h3__rename-unique",
+    "--tool",
+    "serena",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T12:05:51+00:00",
+  "index": {
+    "output": "Generated project with language servers {typescript} at D:\\cgb-data\\work\\track_a\\serena\\h3__rename-unique\\h3__rename-unique\\.serena\\project.yml.\nIndexing project...\nIndexing symbols in Project[root='D:\\\\cgb-data\\\\work\\\\track_a\\\\serena\\\\h3__rename-unique\\\\h3__rename-unique', name=h3__rename-unique] \u2026\nIndexed files per language: typescript=212\n\nIndexing:   0%|          | 0/212 [00:00<?, ?it/s]\nIndexing:   0%|          | 1/212 [00:00<01:46,  1.98it/s]\nIndexing:   6%|\u258c         | 13/212 [00:00<00:07, 27.93it/s]\nIndexing:  13%|\u2588\u258e        | 27/212 [00:00<00:03, 53.36it/s]\nIndexing:  17%|\u2588\u258b        | 37/212 [00:00<00:03, 49.94it/s]\nIndexing:  22%|\u2588\u2588\u258f       | 46/212 [00:01<00:02, 57.38it/s]\nIndexing:  28%|\u2588\u2588\u258a       | 59/212 [00:01<00:02, 73.71it/s]\nIndexing:  33%|\u2588\u2588\u2588\u258e      | 70/212 [00:01<00:01, 82.38it/s]\nIndexing:  38%|\u2588\u2588\u2588\u258a      | 80/212 [00:01<00:01, 75.98it/s]\nIndexing:  42%|\u2588\u2588\u2588\u2588\u258f     | 89/212 [00:01<00:01, 67.85it/s]\nIndexing:  49%|\u2588\u2588\u2588\u2588\u258a     | 103/212 [00:01<00:01, 80.23it/s]\nIndexing:  54%|\u2588\u2588\u2588\u2588\u2588\u258d    | 114/212 [00:01<00:01, 86.28it/s]\nIndexing:  58%|\u2588\u2588\u2588\u2588\u2588\u258a    | 124/212 [00:02<00:01, 66.40it/s]\nIndexing:  62%|\u2588\u2588\u2588\u2588\u2588\u2588\u258f   | 132/212 [00:02<00:01, 63.75it/s]\nIndexing:  66%|\u2588\u2588\u2588\u2588\u2588\u2588\u258c   | 140/212 [00:02<00:01, 52.20it/s]\nIndexing:  69%|\u2588\u2588\u2588\u2588\u2588\u2588\u2589   | 147/212 [00:02<00:01, 50.07it/s]\nIndexing:  72%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258f  | 153/212 [00:02<00:01, 47.64it/s]\nIndexing:  78%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a  | 165/212 [00:02<00:00, 62.10it/s]\nIndexing:  82%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258f | 173/212 [00:03<00:00, 54.95it/s]\nIndexing:  85%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d | 180/212 [00:03<00:00, 44.59it/s]\nIndexing:  88%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a | 186/212 [00:03<00:00, 46.81it/s]\nIndexing:  91%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 | 193/212 [00:03<00:00, 51.44it/s]\nIndexing:  95%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c| 202/212 [00:03<00:00, 58.76it/s]\nIndexing:  99%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2589| 210/212 [00:03<00:00, 63.66it/s]\nIndexing: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 212/212 [00:03<00:00, 56.96it/s]\n"
+  },
+  "index_seconds": 11.6,
+  "peak_memory_mb": 963,
+  "queries_sha256": "fff1373f461a38cab960df7fd1dfbc89d1a0d351fa4527262745e16ee9f096e8",
+  "raw_published": true,
+  "raw_sha256": "3a7f7f29935685a9105580195d41cba7fe9a7a755b3ca1bb91e857e471c30d0a",
+  "repo": "h3__rename-unique",
+  "started": "2026-12-30T12:05:33+00:00",
+  "tool": "serena",
+  "wall_seconds": 17.6
+}

@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "hono__rename-unique",
+    "--tool",
+    "graphify",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T13:40:01+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\hono__rename-unique\\hono__rename-unique (no LLM needed)...\n[graphify watch] 25 file(s) not classified (no supported extension or shebang), skipped: .editorconfig, .gitignore, .gitkeep, .prettierrc, .tool-versions, LICENSE (+19 more)\n  AST cache: 0/443 files served from cache (0%); 443 to extract\n  AST extraction: 100/443 uncached files (22%) [6 workers]\n  AST extraction: 200/443 uncached files (45%) [6 workers]\n  AST extraction: 300/443 uncached files (67%) [6 workers]\n  AST extraction: 400/443 uncached files (90%) [6 workers]\n  AST extraction: 443/443 uncached files (100%) [6 workers]\n[graphify watch] Rebuilt: 3418 nodes, 6833 edges, 257 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\hono__rename-unique\\hono__rename-unique\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 6 file(s) had syntax errors and may be partially extracted: src/context.ts (error region at line 97, 51 symbol(s) extracted), src/helper/factory/index.ts (error region at line 26, 7 symbol(s) extracted), src/helper/ssg/middleware.ts (error region at line 33, 11 symbol(s) extracted), src/jsx/hooks/index.ts (error region at line 179, 35 symbol(s) extracted), src/types.ts (error region at line 1, 19 symbol(s) extracted) (+1 more)\n  warning: 100 code file(s) yielded no symbols (0.45 MB) \u2014 a data file, or source this extractor models no symbols for: benchmarks/query-param/src/bench.mts, benchmarks/query-param/src/hono.mts, runtime-tests/bun/color.test.ts, runtime-tests/deno-jsx/jsx.test.tsx, runtime-tests/deno/hono.test.ts (+95 more)\n"
+  },
+  "index_seconds": 18.1,
+  "peak_memory_mb": 848,
+  "queries_sha256": "5de34956cef4aceb5e958e2df108387875e6e142a21d5a8831ce777a6c2241ab",
+  "raw_published": true,
+  "raw_sha256": "74ad62c59332a9c365d84595fab4936aecb21c7376852d421c9ed98709ae223a",
+  "repo": "hono__rename-unique",
+  "started": "2026-12-30T13:39:37+00:00",
+  "tool": "graphify",
+  "wall_seconds": 24.2
+}

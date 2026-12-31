@@ -1,0 +1,415 @@
+{
+  "broke_tests": [],
+  "candidates": 61,
+  "changes": [
+    {
+      "new": "src/rules/merge.ts::orderedLayers_zq0",
+      "old": "src/rules/merge.ts::orderedLayers"
+    },
+    {
+      "new": "src/utils/internal/staged-headers.ts::getStagedHeader_zq1",
+      "old": "src/utils/internal/staged-headers.ts::getStagedHeader"
+    },
+    {
+      "new": "src/rules/internal/scope.ts::flattenNesting_zq2",
+      "old": "src/rules/internal/scope.ts::flattenNesting"
+    },
+    {
+      "new": "src/rules/handlers/_utils.ts::prepareTailResolver_zq3",
+      "old": "src/rules/handlers/_utils.ts::prepareTailResolver"
+    },
+    {
+      "new": "src/rules/cache.ts::variableHeaderNames_zq4",
+      "old": "src/rules/cache.ts::variableHeaderNames"
+    },
+    {
+      "new": "src/utils/internal/proxy.ts::rewriteLocationHeaders_zq5",
+      "old": "src/utils/internal/proxy.ts::rewriteLocationHeaders"
+    },
+    {
+      "new": "src/rules/handlers/_utils.ts::appendSearch_zq6",
+      "old": "src/rules/handlers/_utils.ts::appendSearch"
+    },
+    {
+      "new": "src/utils/internal/dispose.ts::DisposeState.observe_zq7",
+      "old": "src/utils/internal/dispose.ts::DisposeState.observe"
+    },
+    {
+      "new": "src/adapters.ts::callNodeHandler_zq8",
+      "old": "src/adapters.ts::callNodeHandler"
+    },
+    {
+      "new": "src/utils/internal/iron-crypto.ts::fixedTimeComparison_zq9",
+      "old": "src/utils/internal/iron-crypto.ts::fixedTimeComparison"
+    },
+    {
+      "new": "src/response.ts::prepareResponse_zq10",
+      "old": "src/response.ts::prepareResponse"
+    },
+    {
+      "new": "src/utils/internal/dispose.ts::abortError_zq11",
+      "old": "src/utils/internal/dispose.ts::abortError"
+    },
+    {
+      "new": "src/rules/cache.ts::withPreservedCacheControl_zq12",
+      "old": "src/rules/cache.ts::withPreservedCacheControl"
+    },
+    {
+      "new": "src/rules/handlers/_splat.ts::interpolateSplat_zq13",
+      "old": "src/rules/handlers/_splat.ts::interpolateSplat"
+    },
+    {
+      "new": "src/utils/internal/iron-crypto.ts::randomBits_zq14",
+      "old": "src/utils/internal/iron-crypto.ts::randomBits"
+    },
+    {
+      "new": "src/utils/event-stream.ts::EventStream._sendEvents_zq15",
+      "old": "src/utils/event-stream.ts::EventStream._sendEvents"
+    },
+    {
+      "new": "src/utils/internal/event-stream.ts::formatEventStreamMessages_zq16",
+      "old": "src/utils/internal/event-stream.ts::formatEventStreamMessages"
+    },
+    {
+      "new": "src/utils/fingerprint.ts::escapeComponent_zq17",
+      "old": "src/utils/fingerprint.ts::escapeComponent"
+    },
+    {
+      "new": "src/rules/handlers/_at-target.ts::servedPath_zq18",
+      "old": "src/rules/handlers/_at-target.ts::servedPath"
+    },
+    {
+      "new": "src/utils/event-stream.ts::EventStream._close_zq19",
+      "old": "src/utils/event-stream.ts::EventStream._close"
+    }
+  ],
+  "commit": "238aa8ae9ec53ed0a70d37df9f0e525daaf62b1e",
+  "kept": true,
+  "key_check": {
+    "edges": 1425,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "rename-unique",
+  "queries": [
+    {
+      "end": 160,
+      "kind": "function",
+      "line": 139,
+      "name": "orderedLayers_zq0",
+      "path": "src/rules/merge.ts",
+      "qualname": "orderedLayers_zq0",
+      "query_id": "h3-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 139,
+      "symbol": "src/rules/merge.ts::orderedLayers_zq0"
+    },
+    {
+      "end": 28,
+      "kind": "function",
+      "line": 26,
+      "name": "getStagedHeader_zq1",
+      "path": "src/utils/internal/staged-headers.ts",
+      "qualname": "getStagedHeader_zq1",
+      "query_id": "h3-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 26,
+      "symbol": "src/utils/internal/staged-headers.ts::getStagedHeader_zq1"
+    },
+    {
+      "end": 262,
+      "kind": "function",
+      "line": 246,
+      "name": "flattenNesting_zq2",
+      "path": "src/rules/internal/scope.ts",
+      "qualname": "flattenNesting_zq2",
+      "query_id": "h3-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 246,
+      "symbol": "src/rules/internal/scope.ts::flattenNesting_zq2"
+    },
+    {
+      "end": 147,
+      "kind": "function",
+      "line": 97,
+      "name": "prepareTailResolver_zq3",
+      "path": "src/rules/handlers/_utils.ts",
+      "qualname": "prepareTailResolver_zq3",
+      "query_id": "h3-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 97,
+      "symbol": "src/rules/handlers/_utils.ts::prepareTailResolver_zq3"
+    },
+    {
+      "end": 253,
+      "kind": "function",
+      "line": 245,
+      "name": "variableHeaderNames_zq4",
+      "path": "src/rules/cache.ts",
+      "qualname": "variableHeaderNames_zq4",
+      "query_id": "h3-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 245,
+      "symbol": "src/rules/cache.ts::variableHeaderNames_zq4"
+    },
+    {
+      "end": 172,
+      "kind": "function",
+      "line": 145,
+      "name": "rewriteLocationHeaders_zq5",
+      "path": "src/utils/internal/proxy.ts",
+      "qualname": "rewriteLocationHeaders_zq5",
+      "query_id": "h3-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 145,
+      "symbol": "src/utils/internal/proxy.ts::rewriteLocationHeaders_zq5"
+    },
+    {
+      "end": 170,
+      "kind": "function",
+      "line": 156,
+      "name": "appendSearch_zq6",
+      "path": "src/rules/handlers/_utils.ts",
+      "qualname": "appendSearch_zq6",
+      "query_id": "h3-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 156,
+      "symbol": "src/rules/handlers/_utils.ts::appendSearch_zq6"
+    },
+    {
+      "end": 16,
+      "kind": "method",
+      "line": 16,
+      "name": "observe_zq7",
+      "path": "src/utils/internal/dispose.ts",
+      "qualname": "DisposeState.observe_zq7",
+      "query_id": "h3-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 16,
+      "symbol": "src/utils/internal/dispose.ts::DisposeState.observe_zq7"
+    },
+    {
+      "end": 168,
+      "kind": "function",
+      "line": 78,
+      "name": "callNodeHandler_zq8",
+      "path": "src/adapters.ts",
+      "qualname": "callNodeHandler_zq8",
+      "query_id": "h3-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 78,
+      "symbol": "src/adapters.ts::callNodeHandler_zq8"
+    },
+    {
+      "end": 301,
+      "kind": "function",
+      "line": 296,
+      "name": "fixedTimeComparison_zq9",
+      "path": "src/utils/internal/iron-crypto.ts",
+      "qualname": "fixedTimeComparison_zq9",
+      "query_id": "h3-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 296,
+      "symbol": "src/utils/internal/iron-crypto.ts::fixedTimeComparison_zq9"
+    },
+    {
+      "end": 263,
+      "kind": "function",
+      "line": 140,
+      "name": "prepareResponse_zq10",
+      "path": "src/response.ts",
+      "qualname": "prepareResponse_zq10",
+      "query_id": "h3-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 140,
+      "symbol": "src/response.ts::prepareResponse_zq10"
+    },
+    {
+      "end": 171,
+      "kind": "function",
+      "line": 169,
+      "name": "abortError_zq11",
+      "path": "src/utils/internal/dispose.ts",
+      "qualname": "abortError_zq11",
+      "query_id": "h3-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 169,
+      "symbol": "src/utils/internal/dispose.ts::abortError_zq11"
+    },
+    {
+      "end": 211,
+      "kind": "function",
+      "line": 192,
+      "name": "withPreservedCacheControl_zq12",
+      "path": "src/rules/cache.ts",
+      "qualname": "withPreservedCacheControl_zq12",
+      "query_id": "h3-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 192,
+      "symbol": "src/rules/cache.ts::withPreservedCacheControl_zq12"
+    },
+    {
+      "end": 97,
+      "kind": "function",
+      "line": 90,
+      "name": "interpolateSplat_zq13",
+      "path": "src/rules/handlers/_splat.ts",
+      "qualname": "interpolateSplat_zq13",
+      "query_id": "h3-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 90,
+      "symbol": "src/rules/handlers/_splat.ts::interpolateSplat_zq13"
+    },
+    {
+      "end": 327,
+      "kind": "function",
+      "line": 323,
+      "name": "randomBits_zq14",
+      "path": "src/utils/internal/iron-crypto.ts",
+      "qualname": "randomBits_zq14",
+      "query_id": "h3-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 323,
+      "symbol": "src/utils/internal/iron-crypto.ts::randomBits_zq14"
+    },
+    {
+      "end": 192,
+      "kind": "method",
+      "line": 175,
+      "name": "_sendEvents_zq15",
+      "path": "src/utils/event-stream.ts",
+      "qualname": "EventStream._sendEvents_zq15",
+      "query_id": "h3-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 175,
+      "symbol": "src/utils/event-stream.ts::EventStream._sendEvents_zq15"
+    },
+    {
+      "end": 49,
+      "kind": "function",
+      "line": 43,
+      "name": "formatEventStreamMessages_zq16",
+      "path": "src/utils/internal/event-stream.ts",
+      "qualname": "formatEventStreamMessages_zq16",
+      "query_id": "h3-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 43,
+      "symbol": "src/utils/internal/event-stream.ts::formatEventStreamMessages_zq16"
+    },
+    {
+      "end": 84,
+      "kind": "function",
+      "line": 82,
+      "name": "escapeComponent_zq17",
+      "path": "src/utils/fingerprint.ts",
+      "qualname": "escapeComponent_zq17",
+      "query_id": "h3-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 82,
+      "symbol": "src/utils/fingerprint.ts::escapeComponent_zq17"
+    },
+    {
+      "end": 108,
+      "kind": "function",
+      "line": 106,
+      "name": "servedPath_zq18",
+      "path": "src/rules/handlers/_at-target.ts",
+      "qualname": "servedPath_zq18",
+      "query_id": "h3-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 106,
+      "symbol": "src/rules/handlers/_at-target.ts::servedPath_zq18"
+    },
+    {
+      "end": 249,
+      "kind": "method",
+      "line": 229,
+      "name": "_close_zq19",
+      "path": "src/utils/event-stream.ts",
+      "qualname": "EventStream._close_zq19",
+      "query_id": "h3-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 229,
+      "symbol": "src/utils/event-stream.ts::EventStream._close_zq19"
+    }
+  ],
+  "refused": {
+    "a constructor": 2,
+    "its name is defined in more than one place": 11,
+    "its name is in a string or a config file": 8
+  },
+  "repo": "h3",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 3530,
+    "skipped": 81,
+    "type_errors": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 3530,
+    "skipped": 81,
+    "type_errors": 0
+  }
+}

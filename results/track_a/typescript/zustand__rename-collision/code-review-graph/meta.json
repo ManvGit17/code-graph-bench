@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand__rename-collision",
+    "--tool",
+    "code-review-graph",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-29T16:30:17+00:00",
+  "index": {
+    "output": "Full build: 73 files, 1190 nodes, 10238 edges (postprocess=full)\nNext: code-review-graph detect-changes --brief, or ask your assistant \"Review my changes\".\nINFO: Created graph database (schema v15).\nINFO: Progress: 73/73 files parsed\nINFO: Resolved 305 evidence-backed bare CALLS targets\nINFO: Resolved 287 evidence-backed bare TESTED_BY sources\nINFO: FTS index rebuilt: 1190 rows indexed\nINFO: Tip: pip install \"code-review-graph[communities]\" for finer communities (grouping by file for now).\n"
+  },
+  "index_seconds": 3.7,
+  "peak_memory_mb": 163,
+  "queries_sha256": "add67a26316572843d5181a1ce85ec309120ef944a49cbc075336c8e814784b4",
+  "raw_published": true,
+  "raw_sha256": "e2e953af3329ad9a81ffad083b075ffa9a75f5ad863a2f81308756a04d30af07",
+  "repo": "zustand__rename-collision",
+  "started": "2026-12-29T16:30:09+00:00",
+  "tool": "code-review-graph",
+  "wall_seconds": 8.0
+}

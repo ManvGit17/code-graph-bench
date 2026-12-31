@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "hono__move",
+    "--tool",
+    "codegraph",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T12:07:21+00:00",
+  "index": {
+    "output": "\u250c  Initializing CodeGraph\n\u2502\n\u25c6  Initialized in D:\\cgb-data\\work\\track_a\\codegraph\\hono__move\\hono__move\n\u2502\nScanning files...\nParsing code...\nResolving refs...\nLinking dynamic dispatch...\n\u2502\n\u25c6  Indexed 412 files\n\u2502\n\u25cf  6,316 nodes, 18,113 edges in 4.8s\n\u2502\n\u2514  Done\n\n"
+  },
+  "index_seconds": 5.8,
+  "peak_memory_mb": 891,
+  "queries_sha256": "c180d7b0f804221a09667b5e2a18398caa698a6ccc1397e9f61046ad82ec993f",
+  "raw_published": true,
+  "raw_sha256": "16662e7f69626138fe6ea06d3bf66adfc50d3d1408fba8e93997a8fad1c1a397",
+  "repo": "hono__move",
+  "started": "2026-12-30T12:07:14+00:00",
+  "tool": "codegraph",
+  "wall_seconds": 7.7
+}

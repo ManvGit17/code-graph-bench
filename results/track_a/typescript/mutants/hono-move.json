@@ -1,0 +1,243 @@
+{
+  "broke_tests": [],
+  "candidates": 50,
+  "changes": [
+    {
+      "new": "src/helper/adapter/_moved_checkUserAgentEquals.ts::checkUserAgentEquals",
+      "old": "src/helper/adapter/index.ts::checkUserAgentEquals"
+    },
+    {
+      "new": "src/adapter/cloudflare-workers/_moved_serveStatic.ts::serveStatic",
+      "old": "src/adapter/cloudflare-workers/serve-static.ts::serveStatic"
+    },
+    {
+      "new": "src/middleware/language/_moved_parseAcceptLanguage.ts::parseAcceptLanguage",
+      "old": "src/middleware/language/language.ts::parseAcceptLanguage"
+    },
+    {
+      "new": "src/jsx/_moved_jsx.ts::jsx",
+      "old": "src/jsx/base.ts::jsx"
+    },
+    {
+      "new": "src/client/_moved_createProxy.ts::createProxy",
+      "old": "src/client/client.ts::createProxy"
+    },
+    {
+      "new": "src/jsx/dom/intrinsic-element/_moved_composeRef.ts::composeRef",
+      "old": "src/jsx/dom/intrinsic-element/components.ts::composeRef"
+    },
+    {
+      "new": "src/middleware/jsx-renderer/_moved_useRequestContext.ts::useRequestContext",
+      "old": "src/middleware/jsx-renderer/index.ts::useRequestContext"
+    },
+    {
+      "new": "src/utils/_moved_tryDecodeURI.ts::tryDecodeURI",
+      "old": "src/utils/url.ts::tryDecodeURI"
+    },
+    {
+      "new": "src/utils/_moved_getColorEnabled.ts::getColorEnabled",
+      "old": "src/utils/color.ts::getColorEnabled"
+    },
+    {
+      "new": "src/helper/ssg/_moved_generateRedirectHtml.ts::generateRedirectHtml",
+      "old": "src/helper/ssg/plugins.ts::generateRedirectHtml"
+    },
+    {
+      "new": "src/utils/_moved_bufferToFormData.ts::bufferToFormData",
+      "old": "src/utils/buffer.ts::bufferToFormData"
+    }
+  ],
+  "commit": "97c6fe1f12298c715eb7b2da65b4b6e0d81682bb",
+  "kept": true,
+  "key_check": {
+    "edges": 2339,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "move",
+  "queries": [
+    {
+      "end": 5,
+      "kind": "function",
+      "line": 1,
+      "name": "checkUserAgentEquals",
+      "path": "src/helper/adapter/_moved_checkUserAgentEquals.ts",
+      "qualname": "checkUserAgentEquals",
+      "query_id": "hono-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 1,
+      "symbol": "src/helper/adapter/_moved_checkUserAgentEquals.ts::checkUserAgentEquals"
+    },
+    {
+      "end": 36,
+      "kind": "function",
+      "line": 15,
+      "name": "serveStatic",
+      "path": "src/adapter/cloudflare-workers/_moved_serveStatic.ts",
+      "qualname": "serveStatic",
+      "query_id": "hono-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 15,
+      "symbol": "src/adapter/cloudflare-workers/_moved_serveStatic.ts::serveStatic"
+    },
+    {
+      "end": 10,
+      "kind": "function",
+      "line": 8,
+      "name": "parseAcceptLanguage",
+      "path": "src/middleware/language/_moved_parseAcceptLanguage.ts",
+      "qualname": "parseAcceptLanguage",
+      "query_id": "hono-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 8,
+      "symbol": "src/middleware/language/_moved_parseAcceptLanguage.ts::parseAcceptLanguage"
+    },
+    {
+      "end": 15,
+      "kind": "function",
+      "line": 3,
+      "name": "jsx",
+      "path": "src/jsx/_moved_jsx.ts",
+      "qualname": "jsx",
+      "query_id": "hono-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 3,
+      "symbol": "src/jsx/_moved_jsx.ts::jsx"
+    },
+    {
+      "end": 19,
+      "kind": "function",
+      "line": 3,
+      "name": "createProxy",
+      "path": "src/client/_moved_createProxy.ts",
+      "qualname": "createProxy",
+      "query_id": "hono-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 3,
+      "symbol": "src/client/_moved_createProxy.ts::createProxy"
+    },
+    {
+      "end": 34,
+      "kind": "function",
+      "line": 4,
+      "name": "composeRef",
+      "path": "src/jsx/dom/intrinsic-element/_moved_composeRef.ts",
+      "qualname": "composeRef",
+      "query_id": "hono-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 4,
+      "symbol": "src/jsx/dom/intrinsic-element/_moved_composeRef.ts::composeRef"
+    },
+    {
+      "end": 40,
+      "kind": "function",
+      "line": 30,
+      "name": "useRequestContext",
+      "path": "src/middleware/jsx-renderer/_moved_useRequestContext.ts",
+      "qualname": "useRequestContext",
+      "query_id": "hono-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 30,
+      "symbol": "src/middleware/jsx-renderer/_moved_useRequestContext.ts::useRequestContext"
+    },
+    {
+      "end": 12,
+      "kind": "function",
+      "line": 12,
+      "name": "tryDecodeURI",
+      "path": "src/utils/_moved_tryDecodeURI.ts",
+      "qualname": "tryDecodeURI",
+      "query_id": "hono-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 12,
+      "symbol": "src/utils/_moved_tryDecodeURI.ts::tryDecodeURI"
+    },
+    {
+      "end": 27,
+      "kind": "function",
+      "line": 14,
+      "name": "getColorEnabled",
+      "path": "src/utils/_moved_getColorEnabled.ts",
+      "qualname": "getColorEnabled",
+      "query_id": "hono-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 14,
+      "symbol": "src/utils/_moved_getColorEnabled.ts::getColorEnabled"
+    },
+    {
+      "end": 15,
+      "kind": "function",
+      "line": 3,
+      "name": "generateRedirectHtml",
+      "path": "src/helper/ssg/_moved_generateRedirectHtml.ts",
+      "qualname": "generateRedirectHtml",
+      "query_id": "hono-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 3,
+      "symbol": "src/helper/ssg/_moved_generateRedirectHtml.ts::generateRedirectHtml"
+    },
+    {
+      "end": 11,
+      "kind": "function",
+      "line": 1,
+      "name": "bufferToFormData",
+      "path": "src/utils/_moved_bufferToFormData.ts",
+      "qualname": "bufferToFormData",
+      "query_id": "hono-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "hono",
+      "start": 1,
+      "symbol": "src/utils/_moved_bufferToFormData.ts::bufferToFormData"
+    }
+  ],
+  "refused": {
+    "not a top-level function": 24,
+    "uses private names of its module": 15
+  },
+  "repo": "hono",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 4571,
+    "skipped": 33,
+    "type_errors": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 4571,
+    "skipped": 33,
+    "type_errors": 0
+  }
+}

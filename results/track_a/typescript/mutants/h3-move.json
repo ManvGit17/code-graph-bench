@@ -1,0 +1,300 @@
+{
+  "broke_tests": [],
+  "candidates": 61,
+  "changes": [
+    {
+      "new": "src/rules/handlers/_moved_appendSearch.ts::appendSearch",
+      "old": "src/rules/handlers/_utils.ts::appendSearch"
+    },
+    {
+      "new": "src/utils/internal/_moved_trimTrailingSlash.ts::trimTrailingSlash",
+      "old": "src/utils/internal/route.ts::trimTrailingSlash"
+    },
+    {
+      "new": "src/utils/internal/_moved_getStagedHeader.ts::getStagedHeader",
+      "old": "src/utils/internal/staged-headers.ts::getStagedHeader"
+    },
+    {
+      "new": "src/utils/internal/_moved_varyNames.ts::varyNames",
+      "old": "src/utils/internal/vary.ts::varyNames"
+    },
+    {
+      "new": "src/utils/internal/_moved_fixedTimeComparison.ts::fixedTimeComparison",
+      "old": "src/utils/internal/iron-crypto.ts::fixedTimeComparison"
+    },
+    {
+      "new": "src/_moved_callNodeHandler.ts::callNodeHandler",
+      "old": "src/adapters.ts::callNodeHandler"
+    },
+    {
+      "new": "src/utils/_moved_escapeComponent.ts::escapeComponent",
+      "old": "src/utils/fingerprint.ts::escapeComponent"
+    },
+    {
+      "new": "src/utils/internal/_moved_createCredentialsHeaders.ts::createCredentialsHeaders",
+      "old": "src/utils/internal/cors.ts::createCredentialsHeaders"
+    },
+    {
+      "new": "src/utils/internal/_moved_formatEventStreamMessages.ts::formatEventStreamMessages",
+      "old": "src/utils/internal/event-stream.ts::formatEventStreamMessages"
+    },
+    {
+      "new": "src/utils/_moved_getRequestIP.ts::getRequestIP",
+      "old": "src/utils/request.ts::getRequestIP"
+    },
+    {
+      "new": "src/utils/internal/_moved_abortError.ts::abortError",
+      "old": "src/utils/internal/dispose.ts::abortError"
+    },
+    {
+      "new": "src/rules/handlers/_moved_interpolateSplat.ts::interpolateSplat",
+      "old": "src/rules/handlers/_splat.ts::interpolateSplat"
+    },
+    {
+      "new": "src/rules/handlers/_moved_servedPath.ts::servedPath",
+      "old": "src/rules/handlers/_at-target.ts::servedPath"
+    },
+    {
+      "new": "src/utils/internal/_moved_createAllowHeaderHeaders.ts::createAllowHeaderHeaders",
+      "old": "src/utils/internal/cors.ts::createAllowHeaderHeaders"
+    }
+  ],
+  "commit": "238aa8ae9ec53ed0a70d37df9f0e525daaf62b1e",
+  "kept": true,
+  "key_check": {
+    "edges": 1425,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "move",
+  "queries": [
+    {
+      "end": 16,
+      "kind": "function",
+      "line": 2,
+      "name": "appendSearch",
+      "path": "src/rules/handlers/_moved_appendSearch.ts",
+      "qualname": "appendSearch",
+      "query_id": "h3-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 2,
+      "symbol": "src/rules/handlers/_moved_appendSearch.ts::appendSearch"
+    },
+    {
+      "end": 7,
+      "kind": "function",
+      "line": 5,
+      "name": "trimTrailingSlash",
+      "path": "src/utils/internal/_moved_trimTrailingSlash.ts",
+      "qualname": "trimTrailingSlash",
+      "query_id": "h3-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 5,
+      "symbol": "src/utils/internal/_moved_trimTrailingSlash.ts::trimTrailingSlash"
+    },
+    {
+      "end": 7,
+      "kind": "function",
+      "line": 5,
+      "name": "getStagedHeader",
+      "path": "src/utils/internal/_moved_getStagedHeader.ts",
+      "qualname": "getStagedHeader",
+      "query_id": "h3-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 5,
+      "symbol": "src/utils/internal/_moved_getStagedHeader.ts::getStagedHeader"
+    },
+    {
+      "end": 7,
+      "kind": "function",
+      "line": 2,
+      "name": "varyNames",
+      "path": "src/utils/internal/_moved_varyNames.ts",
+      "qualname": "varyNames",
+      "query_id": "h3-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 2,
+      "symbol": "src/utils/internal/_moved_varyNames.ts::varyNames"
+    },
+    {
+      "end": 7,
+      "kind": "function",
+      "line": 2,
+      "name": "fixedTimeComparison",
+      "path": "src/utils/internal/_moved_fixedTimeComparison.ts",
+      "qualname": "fixedTimeComparison",
+      "query_id": "h3-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 2,
+      "symbol": "src/utils/internal/_moved_fixedTimeComparison.ts::fixedTimeComparison"
+    },
+    {
+      "end": 97,
+      "kind": "function",
+      "line": 7,
+      "name": "callNodeHandler",
+      "path": "src/_moved_callNodeHandler.ts",
+      "qualname": "callNodeHandler",
+      "query_id": "h3-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 7,
+      "symbol": "src/_moved_callNodeHandler.ts::callNodeHandler"
+    },
+    {
+      "end": 3,
+      "kind": "function",
+      "line": 1,
+      "name": "escapeComponent",
+      "path": "src/utils/_moved_escapeComponent.ts",
+      "qualname": "escapeComponent",
+      "query_id": "h3-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 1,
+      "symbol": "src/utils/_moved_escapeComponent.ts::escapeComponent"
+    },
+    {
+      "end": 14,
+      "kind": "function",
+      "line": 6,
+      "name": "createCredentialsHeaders",
+      "path": "src/utils/internal/_moved_createCredentialsHeaders.ts",
+      "qualname": "createCredentialsHeaders",
+      "query_id": "h3-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 6,
+      "symbol": "src/utils/internal/_moved_createCredentialsHeaders.ts::createCredentialsHeaders"
+    },
+    {
+      "end": 10,
+      "kind": "function",
+      "line": 4,
+      "name": "formatEventStreamMessages",
+      "path": "src/utils/internal/_moved_formatEventStreamMessages.ts",
+      "qualname": "formatEventStreamMessages",
+      "query_id": "h3-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 4,
+      "symbol": "src/utils/internal/_moved_formatEventStreamMessages.ts::formatEventStreamMessages"
+    },
+    {
+      "end": 58,
+      "kind": "function",
+      "line": 32,
+      "name": "getRequestIP",
+      "path": "src/utils/_moved_getRequestIP.ts",
+      "qualname": "getRequestIP",
+      "query_id": "h3-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 32,
+      "symbol": "src/utils/_moved_getRequestIP.ts::getRequestIP"
+    },
+    {
+      "end": 3,
+      "kind": "function",
+      "line": 1,
+      "name": "abortError",
+      "path": "src/utils/internal/_moved_abortError.ts",
+      "qualname": "abortError",
+      "query_id": "h3-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 1,
+      "symbol": "src/utils/internal/_moved_abortError.ts::abortError"
+    },
+    {
+      "end": 11,
+      "kind": "function",
+      "line": 4,
+      "name": "interpolateSplat",
+      "path": "src/rules/handlers/_moved_interpolateSplat.ts",
+      "qualname": "interpolateSplat",
+      "query_id": "h3-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 4,
+      "symbol": "src/rules/handlers/_moved_interpolateSplat.ts::interpolateSplat"
+    },
+    {
+      "end": 9,
+      "kind": "function",
+      "line": 7,
+      "name": "servedPath",
+      "path": "src/rules/handlers/_moved_servedPath.ts",
+      "qualname": "servedPath",
+      "query_id": "h3-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 7,
+      "symbol": "src/rules/handlers/_moved_servedPath.ts::servedPath"
+    },
+    {
+      "end": 30,
+      "kind": "function",
+      "line": 7,
+      "name": "createAllowHeaderHeaders",
+      "path": "src/utils/internal/_moved_createAllowHeaderHeaders.ts",
+      "qualname": "createAllowHeaderHeaders",
+      "query_id": "h3-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "h3",
+      "start": 7,
+      "symbol": "src/utils/internal/_moved_createAllowHeaderHeaders.ts::createAllowHeaderHeaders"
+    }
+  ],
+  "refused": {
+    "not a top-level function": 25,
+    "uses private names of its module": 22
+  },
+  "repo": "h3",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 3530,
+    "skipped": 81,
+    "type_errors": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 3530,
+    "skipped": 81,
+    "type_errors": 0
+  }
+}

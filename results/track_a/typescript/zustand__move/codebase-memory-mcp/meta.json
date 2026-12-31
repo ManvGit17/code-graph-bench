@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand__move",
+    "--tool",
+    "codebase-memory-mcp",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T11:54:07+00:00",
+  "index": {
+    "output": "{\"project\":\"D-cgb-data-work-track_a-codebase-memory-mcp-zustand__move-zustand__move\",\"excluded\":{\"dirs\":[\".git\"],\"count\":1,\"truncated\":false},\"not_indexed_files_count\":13,\"not_indexed_files\":{\"files\":[{\"path\":\"examples/starter/src/assets/zustand-mascot.svg\",\"reason\":\"ignored-suffix\"},{\"path\":\"examples/demo/src/resources/bear.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"examples/demo/src/resources/bg.jpg\",\"reason\":\"ignored-suffix\"},{\"path\":\"examples/demo/src/resources/ground.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"examples/demo/src/resources/leaves1.png\",\"reason\":\"ignored-suffix\"}],\"count\":13,\"truncated\":true,\"note\":\"Excluded by design (gitignore/.cbmignore/skip-lists); examples only \u2014 full list in 'logfile'.\"},\"skipped_count\":0,\"unresolved_calls_count\":23,\"logfile\":\"D:/cgb-data/cbm-private/cache/logs/D-cgb-data-work-track_a-codebase-memory-mcp-zustand__move-zustand__move-1798631640.log\",\"parse_partial_count\":5,\"parse_partial\":{\"files\":[{\"path\":\"src/middleware/subscribeWithSelector.ts\",\"error_ranges\":\"30-30,38-38\"},{\"path\":\"src/react.ts\",\"error_ranges\":\"40-41,47-48\"},{\"path\":\"src/traditional.ts\",\"error_ranges\":\"48-52,59-60\"},{\"path\":\"src/vanilla.ts\",\"error_ranges\":\"46-48\"},{\"path\":\"tests/ssr.test.tsx\",\"error_ranges\":\"38-38,72-72\"}],\"count\":5,\"truncated\":false,\"note\":\"Indexed, but constructs in these line ranges may be missing (best-effort signal); examples only \u2014 full list via index_status or 'logfile'.\"},\"parse_unusable_count\":0,\"files_indexed\":98,\"parse_partial_pct\":5.1,\"nodes\":690,\"edges\":1517,\"expected_nodes\":690,\"expected_edges\":1517,\"adr_present\":false,\"adr_hint\":\"Project indexed. Consider creating an Architecture Decision Record: explore the codebase with get_architecture(aspects=['all']), then use manage_adr(mode='update') to persist architectural insights across sessions.\",\"artifact_present\":false,\"status\":\"indexed\"}"
+  },
+  "index_seconds": 18.1,
+  "peak_memory_mb": 51,
+  "queries_sha256": "c6a37cb6efafc738b2102cf19618aee3016ffb2e780f946d5b494f0f466a6fcf",
+  "raw_published": true,
+  "raw_sha256": "8ac3e723a5e2f38daf7a1378534a43c77637f1fdc14d6696f0fb73607592713b",
+  "repo": "zustand__move",
+  "started": "2026-12-30T11:53:48+00:00",
+  "tool": "codebase-memory-mcp",
+  "wall_seconds": 18.6
+}

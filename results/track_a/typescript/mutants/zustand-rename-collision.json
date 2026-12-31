@@ -1,0 +1,416 @@
+{
+  "broke_tests": [],
+  "candidates": 51,
+  "changes": [
+    {
+      "new": "src/middleware/persist.ts::ssrSafe",
+      "old": "src/middleware/persist.ts::toSyncThenable"
+    },
+    {
+      "new": "src/vanilla/shallow.ts::isReplacedMap",
+      "old": "src/vanilla/shallow.ts::compareEntries"
+    },
+    {
+      "new": "src/middleware/devtools.ts::toThenable",
+      "old": "src/middleware/devtools.ts::devtoolsImpl"
+    },
+    {
+      "new": "src/middleware/devtools.ts::isPromiseLike",
+      "old": "src/middleware/devtools.ts::removeStoreFromTrackedConnections"
+    },
+    {
+      "new": "src/middleware/devtools.ts::createWithEqualityFn",
+      "old": "src/middleware/devtools.ts::getActionCreatorObjects"
+    },
+    {
+      "new": "src/traditional.ts::setState",
+      "old": "src/traditional.ts::useStoreWithEqualityFn"
+    },
+    {
+      "new": "src/middleware/devtools.ts::reduxImpl",
+      "old": "src/middleware/devtools.ts::getTrackedConnectionState"
+    },
+    {
+      "new": "src/middleware/devtools.ts::createImpl",
+      "old": "src/middleware/devtools.ts::parseJsonThen"
+    },
+    {
+      "new": "src/vanilla/shallow.ts::getTrackedConnectionState",
+      "old": "src/vanilla/shallow.ts::isIterable"
+    },
+    {
+      "new": "src/middleware/persist.ts::immerImpl",
+      "old": "src/middleware/persist.ts::persistImpl"
+    },
+    {
+      "new": "src/vanilla/shallow.ts::persistImpl",
+      "old": "src/vanilla/shallow.ts::hasIterableEntries"
+    },
+    {
+      "new": "src/middleware/persist.ts::parseDropdownArgs",
+      "old": "src/middleware/persist.ts::toThenable"
+    },
+    {
+      "new": "src/middleware/devtools.ts::subscribeWithSelectorImpl",
+      "old": "src/middleware/devtools.ts::parseDropdownArgs"
+    },
+    {
+      "new": "src/middleware/persist.ts::setStateFromDevtools",
+      "old": "src/middleware/persist.ts::isPromiseLike"
+    },
+    {
+      "new": "src/middleware/devtools.ts::shallow",
+      "old": "src/middleware/devtools.ts::shouldDispatchFromDevtools"
+    },
+    {
+      "new": "src/vanilla.ts::hydrate",
+      "old": "src/vanilla.ts::createStoreImpl"
+    },
+    {
+      "new": "src/middleware/devtools.ts::useShallow",
+      "old": "src/middleware/devtools.ts::maskToRegex"
+    },
+    {
+      "new": "src/middleware/devtools.ts::useBoundStore",
+      "old": "src/middleware/devtools.ts::findCallerName"
+    },
+    {
+      "new": "src/middleware/devtools.ts::combine",
+      "old": "src/middleware/devtools.ts::getParamNames"
+    },
+    {
+      "new": "src/vanilla/shallow.ts::sleep",
+      "old": "src/vanilla/shallow.ts::compareIterables"
+    }
+  ],
+  "commit": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+  "kept": true,
+  "key_check": {
+    "edges": 201,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "rename-collision",
+  "queries": [
+    {
+      "end": 157,
+      "kind": "function",
+      "line": 151,
+      "name": "ssrSafe",
+      "path": "src/middleware/persist.ts",
+      "qualname": "ssrSafe",
+      "query_id": "zustand-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 151,
+      "symbol": "src/middleware/persist.ts::ssrSafe"
+    },
+    {
+      "end": 27,
+      "kind": "function",
+      "line": 12,
+      "name": "isReplacedMap",
+      "path": "src/vanilla/shallow.ts",
+      "qualname": "isReplacedMap",
+      "query_id": "zustand-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 12,
+      "symbol": "src/vanilla/shallow.ts::isReplacedMap"
+    },
+    {
+      "end": 561,
+      "kind": "function",
+      "line": 237,
+      "name": "toThenable",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "toThenable",
+      "query_id": "zustand-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 237,
+      "symbol": "src/middleware/devtools.ts::toThenable"
+    },
+    {
+      "end": 216,
+      "kind": "function",
+      "line": 204,
+      "name": "isPromiseLike",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "isPromiseLike",
+      "query_id": "zustand-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 204,
+      "symbol": "src/middleware/devtools.ts::isPromiseLike"
+    },
+    {
+      "end": 718,
+      "kind": "function",
+      "line": 668,
+      "name": "createWithEqualityFn",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "createWithEqualityFn",
+      "query_id": "zustand-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 668,
+      "symbol": "src/middleware/devtools.ts::createWithEqualityFn"
+    },
+    {
+      "end": 45,
+      "kind": "function",
+      "line": 21,
+      "name": "setState",
+      "path": "src/traditional.ts",
+      "qualname": "setState",
+      "query_id": "zustand-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 21,
+      "symbol": "src/traditional.ts::setState"
+    },
+    {
+      "end": 174,
+      "kind": "function",
+      "line": 166,
+      "name": "reduxImpl",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "reduxImpl",
+      "query_id": "zustand-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 166,
+      "symbol": "src/middleware/devtools.ts::reduxImpl"
+    },
+    {
+      "end": 579,
+      "kind": "function",
+      "line": 564,
+      "name": "createImpl",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "createImpl",
+      "query_id": "zustand-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 564,
+      "symbol": "src/middleware/devtools.ts::createImpl"
+    },
+    {
+      "end": 2,
+      "kind": "function",
+      "line": 1,
+      "name": "getTrackedConnectionState",
+      "path": "src/vanilla/shallow.ts",
+      "qualname": "getTrackedConnectionState",
+      "query_id": "zustand-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 1,
+      "symbol": "src/vanilla/shallow.ts::getTrackedConnectionState"
+    },
+    {
+      "end": 374,
+      "kind": "function",
+      "line": 176,
+      "name": "immerImpl",
+      "path": "src/middleware/persist.ts",
+      "qualname": "immerImpl",
+      "query_id": "zustand-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 176,
+      "symbol": "src/middleware/persist.ts::immerImpl"
+    },
+    {
+      "end": 10,
+      "kind": "function",
+      "line": 4,
+      "name": "persistImpl",
+      "path": "src/vanilla/shallow.ts",
+      "qualname": "persistImpl",
+      "query_id": "zustand-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 4,
+      "symbol": "src/vanilla/shallow.ts::persistImpl"
+    },
+    {
+      "end": 174,
+      "kind": "function",
+      "line": 159,
+      "name": "parseDropdownArgs",
+      "path": "src/middleware/persist.ts",
+      "qualname": "parseDropdownArgs",
+      "query_id": "zustand-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 159,
+      "symbol": "src/middleware/persist.ts::parseDropdownArgs"
+    },
+    {
+      "end": 740,
+      "kind": "function",
+      "line": 722,
+      "name": "subscribeWithSelectorImpl",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "subscribeWithSelectorImpl",
+      "query_id": "zustand-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 722,
+      "symbol": "src/middleware/devtools.ts::subscribeWithSelectorImpl"
+    },
+    {
+      "end": 149,
+      "kind": "function",
+      "line": 148,
+      "name": "setStateFromDevtools",
+      "path": "src/middleware/persist.ts",
+      "qualname": "setStateFromDevtools",
+      "query_id": "zustand-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 148,
+      "symbol": "src/middleware/persist.ts::setStateFromDevtools"
+    },
+    {
+      "end": 35,
+      "kind": "function",
+      "line": 33,
+      "name": "shallow",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "shallow",
+      "query_id": "zustand-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 33,
+      "symbol": "src/middleware/devtools.ts::shallow"
+    },
+    {
+      "end": 97,
+      "kind": "function",
+      "line": 60,
+      "name": "hydrate",
+      "path": "src/vanilla.ts",
+      "qualname": "hydrate",
+      "query_id": "zustand-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 60,
+      "symbol": "src/vanilla.ts::hydrate"
+    },
+    {
+      "end": 588,
+      "kind": "function",
+      "line": 581,
+      "name": "useShallow",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "useShallow",
+      "query_id": "zustand-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 581,
+      "symbol": "src/middleware/devtools.ts::useShallow"
+    },
+    {
+      "end": 235,
+      "kind": "function",
+      "line": 223,
+      "name": "useBoundStore",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "useBoundStore",
+      "query_id": "zustand-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 223,
+      "symbol": "src/middleware/devtools.ts::useBoundStore"
+    },
+    {
+      "end": 661,
+      "kind": "function",
+      "line": 631,
+      "name": "combine",
+      "path": "src/middleware/devtools.ts",
+      "qualname": "combine",
+      "query_id": "zustand-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 631,
+      "symbol": "src/middleware/devtools.ts::combine"
+    },
+    {
+      "end": 46,
+      "kind": "function",
+      "line": 30,
+      "name": "sleep",
+      "path": "src/vanilla/shallow.ts",
+      "qualname": "sleep",
+      "query_id": "zustand-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 30,
+      "symbol": "src/vanilla/shallow.ts::sleep"
+    }
+  ],
+  "refused": {
+    "its name is defined in more than one place": 13,
+    "its name is in a string or a config file": 6,
+    "nested in, or around, a chosen function": 1,
+    "the old name is still used in": 1
+  },
+  "repo": "zustand",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 289,
+    "skipped": 0,
+    "type_errors": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 289,
+    "skipped": 0,
+    "type_errors": 0
+  }
+}

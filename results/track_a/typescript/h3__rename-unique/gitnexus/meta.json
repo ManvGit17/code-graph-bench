@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "h3__rename-unique",
+    "--tool",
+    "gitnexus",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T12:05:14+00:00",
+  "index": {
+    "output": "ed, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n{\"level\":40,\"time\":1798632304319,\"name\":\"gitnexus\",\"msg\":\"[scope-resolution] 39 property read/write site(s) name a field that IS defined in this workspace, but only in another language, so per-language inference declined to link them. Queries for these fields return an empty result that does NOT mean \\\"unused\\\" \u2014 it means the definition anchor is in a different language. Affected: text (javascript), basicAuth (typescript), config (typescript), context (typescript), debug (typescript), foo (typescript), headers (typescript), message (typescript), method (typescript), name (typescript), \u2026\"}\n{\"level\":40,\"time\":1798632304407,\"name\":\"gitnexus\",\"truncation\":{\"truncated\":true,\"entryPointCandidatesDropped\":107,\"entryPointsUnexplored\":0,\"walksCutByBudget\":23,\"tracesDepthCapped\":0,\"calleesDropped\":393,\"processesDropped\":0},\"msg\":\"[processes] 301 flows reported, but whole flows are MISSING: 107 of 307 candidate entry point(s) never ranked in, 0 ranked entry point(s) never traced, 0 deduplicated flow(s) dropped at maxProcesses, 0 trace(s) cut at maxTraceDepth, 393 callee(s) skipped at maxBranching, 23 walk(s) cut by the per-entry trace budget. An absent flow does NOT mean the code path does not exist.\"}\n{\"level\":40,\"time\":1798632309206,\"name\":\"gitnexus\",\"msg\":\"GitNexus: FTS extension unavailable; continuing without FTS features. extension install for fts failed with exit code 1: Error: IO exception: HTTP Returns: 404, Failed to download extension: \\\"fts\\\" from https://extension.ladybugdb.com/v0.18.1/win_amd64/fts/libfts.lbug_extension.; LOAD fts had failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts.\"}\n{\"level\":30,\"time\":1798632309307,\"name\":\"gitnexus\",\"msg\":\"name-fallback resolution: 0 call sites (0 distinct caller-file/name pairs), 2 refused as impossible (guessed/refused by language: javascript 0/2)\"}\n"
+  },
+  "index_seconds": 54.5,
+  "peak_memory_mb": 1347,
+  "queries_sha256": "fff1373f461a38cab960df7fd1dfbc89d1a0d351fa4527262745e16ee9f096e8",
+  "raw_published": true,
+  "raw_sha256": "a2a0c5585ccd3b73a914c42dfd3613dc33dd8d9fc4bd8307173ef5a1ad30d3fb",
+  "repo": "h3__rename-unique",
+  "started": "2026-12-30T12:04:15+00:00",
+  "tool": "gitnexus",
+  "wall_seconds": 58.5
+}

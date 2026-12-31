@@ -1,0 +1,244 @@
+{
+  "broke_tests": [],
+  "candidates": 51,
+  "changes": [
+    {
+      "new": "src/vanilla/_moved_compareIterables.ts::compareIterables",
+      "old": "src/vanilla/shallow.ts::compareIterables"
+    },
+    {
+      "new": "src/vanilla/_moved_isIterable.ts::isIterable",
+      "old": "src/vanilla/shallow.ts::isIterable"
+    },
+    {
+      "new": "src/_moved_createWithEqualityFnImpl.ts::createWithEqualityFnImpl",
+      "old": "src/traditional.ts::createWithEqualityFnImpl"
+    },
+    {
+      "new": "src/middleware/_moved_isPromiseLike.ts::isPromiseLike",
+      "old": "src/middleware/persist.ts::isPromiseLike"
+    },
+    {
+      "new": "src/vanilla/_moved_hasIterableEntries.ts::hasIterableEntries",
+      "old": "src/vanilla/shallow.ts::hasIterableEntries"
+    },
+    {
+      "new": "src/react/_moved_useShallow.ts::useShallow",
+      "old": "src/react/shallow.ts::useShallow"
+    },
+    {
+      "new": "src/middleware/_moved_maskToRegex.ts::maskToRegex",
+      "old": "src/middleware/devtools.ts::maskToRegex"
+    },
+    {
+      "new": "src/vanilla/_moved_compareEntries.ts::compareEntries",
+      "old": "src/vanilla/shallow.ts::compareEntries"
+    },
+    {
+      "new": "src/middleware/_moved_isPlainObject.ts::isPlainObject",
+      "old": "src/middleware/devtools.ts::isPlainObject"
+    },
+    {
+      "new": "src/_moved_createImpl.ts::createImpl",
+      "old": "src/react.ts::createImpl"
+    },
+    {
+      "new": "src/middleware/_moved_parseJsonThen.ts::parseJsonThen",
+      "old": "src/middleware/devtools.ts::parseJsonThen"
+    }
+  ],
+  "commit": "e76346b36c1e29e4de747996748fda3b22cda6d9",
+  "kept": true,
+  "key_check": {
+    "edges": 201,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "move",
+  "queries": [
+    {
+      "end": 17,
+      "kind": "function",
+      "line": 1,
+      "name": "compareIterables",
+      "path": "src/vanilla/_moved_compareIterables.ts",
+      "qualname": "compareIterables",
+      "query_id": "zustand-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 1,
+      "symbol": "src/vanilla/_moved_compareIterables.ts::compareIterables"
+    },
+    {
+      "end": 2,
+      "kind": "function",
+      "line": 1,
+      "name": "isIterable",
+      "path": "src/vanilla/_moved_isIterable.ts",
+      "qualname": "isIterable",
+      "query_id": "zustand-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 1,
+      "symbol": "src/vanilla/_moved_isIterable.ts::isIterable"
+    },
+    {
+      "end": 19,
+      "kind": "function",
+      "line": 5,
+      "name": "createWithEqualityFnImpl",
+      "path": "src/_moved_createWithEqualityFnImpl.ts",
+      "qualname": "createWithEqualityFnImpl",
+      "query_id": "zustand-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 5,
+      "symbol": "src/_moved_createWithEqualityFnImpl.ts::createWithEqualityFnImpl"
+    },
+    {
+      "end": 2,
+      "kind": "function",
+      "line": 1,
+      "name": "isPromiseLike",
+      "path": "src/middleware/_moved_isPromiseLike.ts",
+      "qualname": "isPromiseLike",
+      "query_id": "zustand-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 1,
+      "symbol": "src/middleware/_moved_isPromiseLike.ts::isPromiseLike"
+    },
+    {
+      "end": 7,
+      "kind": "function",
+      "line": 1,
+      "name": "hasIterableEntries",
+      "path": "src/vanilla/_moved_hasIterableEntries.ts",
+      "qualname": "hasIterableEntries",
+      "query_id": "zustand-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 1,
+      "symbol": "src/vanilla/_moved_hasIterableEntries.ts::hasIterableEntries"
+    },
+    {
+      "end": 12,
+      "kind": "function",
+      "line": 4,
+      "name": "useShallow",
+      "path": "src/react/_moved_useShallow.ts",
+      "qualname": "useShallow",
+      "query_id": "zustand-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 4,
+      "symbol": "src/react/_moved_useShallow.ts::useShallow"
+    },
+    {
+      "end": 8,
+      "kind": "function",
+      "line": 1,
+      "name": "maskToRegex",
+      "path": "src/middleware/_moved_maskToRegex.ts",
+      "qualname": "maskToRegex",
+      "query_id": "zustand-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 1,
+      "symbol": "src/middleware/_moved_maskToRegex.ts::maskToRegex"
+    },
+    {
+      "end": 16,
+      "kind": "function",
+      "line": 1,
+      "name": "compareEntries",
+      "path": "src/vanilla/_moved_compareEntries.ts",
+      "qualname": "compareEntries",
+      "query_id": "zustand-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 1,
+      "symbol": "src/vanilla/_moved_compareEntries.ts::compareEntries"
+    },
+    {
+      "end": 4,
+      "kind": "function",
+      "line": 1,
+      "name": "isPlainObject",
+      "path": "src/middleware/_moved_isPlainObject.ts",
+      "qualname": "isPlainObject",
+      "query_id": "zustand-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 1,
+      "symbol": "src/middleware/_moved_isPlainObject.ts::isPlainObject"
+    },
+    {
+      "end": 13,
+      "kind": "function",
+      "line": 5,
+      "name": "createImpl",
+      "path": "src/_moved_createImpl.ts",
+      "qualname": "createImpl",
+      "query_id": "zustand-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 5,
+      "symbol": "src/_moved_createImpl.ts::createImpl"
+    },
+    {
+      "end": 16,
+      "kind": "function",
+      "line": 1,
+      "name": "parseJsonThen",
+      "path": "src/middleware/_moved_parseJsonThen.ts",
+      "qualname": "parseJsonThen",
+      "query_id": "zustand-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "zustand",
+      "start": 1,
+      "symbol": "src/middleware/_moved_parseJsonThen.ts::parseJsonThen"
+    }
+  ],
+  "refused": {
+    "it shares its statement, or has overloads": 2,
+    "not a top-level function": 19,
+    "uses private names of its module": 19
+  },
+  "repo": "zustand",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 289,
+    "skipped": 0,
+    "type_errors": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 289,
+    "skipped": 0,
+    "type_errors": 0
+  }
+}

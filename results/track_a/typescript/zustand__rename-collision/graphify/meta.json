@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand__rename-collision",
+    "--tool",
+    "graphify",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-29T16:28:57+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\zustand__rename-collision\\zustand__rename-collision (no LLM needed)...\n[graphify watch] 5 file(s) not classified (no supported extension or shebang), skipped: .gitignore, .prettierignore, LICENSE, favicon.ico\n  AST cache: 0/80 files served from cache (0%); 80 to extract\n[graphify watch] Rebuilt: 899 nodes, 1231 edges, 78 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\zustand__rename-collision\\zustand__rename-collision\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 3 file(s) had syntax errors and may be partially extracted: src/react.ts (error region at line 40, 8 symbol(s) extracted), src/traditional.ts (error region at line 48, 8 symbol(s) extracted), src/vanilla.ts (error region at line 46, 17 symbol(s) extracted)\n  warning: 17 code file(s) yielded no symbols (0.02 MB) \u2014 a data file, or source this extractor models no symbols for: eslint.config.mjs, examples/demo/eslint.config.js, examples/demo/src/main.jsx, examples/demo/src/resources/javascript-code.js, examples/demo/src/resources/typescript-code.js (+12 more)\n"
+  },
+  "index_seconds": 5.1,
+  "peak_memory_mb": 802,
+  "queries_sha256": "add67a26316572843d5181a1ce85ec309120ef944a49cbc075336c8e814784b4",
+  "raw_published": true,
+  "raw_sha256": "7bb00314d213abc4c65e306927df683e52440943266ee37c6d25c790b098b9a3",
+  "repo": "zustand__rename-collision",
+  "started": "2026-12-29T16:28:49+00:00",
+  "tool": "graphify",
+  "wall_seconds": 7.6
+}

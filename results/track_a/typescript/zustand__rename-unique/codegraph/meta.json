@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand__rename-unique",
+    "--tool",
+    "codegraph",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-29T16:31:20+00:00",
+  "index": {
+    "output": "\u250c  Initializing CodeGraph\n\u2502\n\u25c6  Initialized in D:\\cgb-data\\work\\track_a\\codegraph\\zustand__rename-unique\\zustand__rename-unique\n\u2502\nScanning files...\nParsing code...\nResolving refs...\nLinking dynamic dispatch...\n\u2502\n\u25c6  Indexed 65 files\n\u2502\n\u25cf  843 nodes, 2,369 edges in 2.2s\n\u2502\n\u2514  Done\n\n"
+  },
+  "index_seconds": 3.2,
+  "peak_memory_mb": 507,
+  "queries_sha256": "15003f19bbe021ea3cef3d09bad4db1b49b730f4d5864558219e98c39dc4ccb0",
+  "raw_published": true,
+  "raw_sha256": "b3d805f407e5dd5fb0e1985ce9593039c1901cd6d1ba5adec490e505783e655d",
+  "repo": "zustand__rename-unique",
+  "started": "2026-12-29T16:31:15+00:00",
+  "tool": "codegraph",
+  "wall_seconds": 5.2
+}

@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "hono__rename-unique",
+    "--tool",
+    "gitnexus",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T13:42:02+00:00",
+  "index": {
+    "output": "search indexes. Run `gitnexus doctor` for details.\n\n\n  GitNexus Analyzer (1.6.12)\n\n  GitNexus Analyzer (1.6.12)\n(node:38536) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n{\"level\":40,\"time\":1798638111620,\"name\":\"gitnexus\",\"msg\":\"[scope-resolution] 56 property read/write site(s) name a field that IS defined in this workspace, but only in another language, so per-language inference declined to link them. Queries for these fields return an empty result that does NOT mean \\\"unused\\\" \u2014 it means the definition anchor is in a different language. Affected: body (typescript), params (typescript), request (typescript), response (typescript), target (typescript), username (typescript)\"}\n{\"level\":40,\"time\":1798638111762,\"name\":\"gitnexus\",\"truncation\":{\"truncated\":true,\"entryPointCandidatesDropped\":207,\"entryPointsUnexplored\":0,\"walksCutByBudget\":62,\"tracesDepthCapped\":168,\"calleesDropped\":1157,\"processesDropped\":158},\"msg\":\"[processes] 603 flows reported, but whole flows are MISSING: 207 of 407 candidate entry point(s) never ranked in, 0 ranked entry point(s) never traced, 158 deduplicated flow(s) dropped at maxProcesses, 168 trace(s) cut at maxTraceDepth, 1157 callee(s) skipped at maxBranching, 62 walk(s) cut by the per-entry trace budget. An absent flow does NOT mean the code path does not exist.\"}\n{\"level\":40,\"time\":1798638117349,\"name\":\"gitnexus\",\"msg\":\"GitNexus: FTS extension unavailable; continuing without FTS features. extension install for fts failed with exit code 1: Error: IO exception: HTTP Returns: 404, Failed to download extension: \\\"fts\\\" from https://extension.ladybugdb.com/v0.18.1/win_amd64/fts/libfts.lbug_extension.; LOAD fts had failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts.\"}\n"
+  },
+  "index_seconds": 66.3,
+  "peak_memory_mb": 1840,
+  "queries_sha256": "5de34956cef4aceb5e958e2df108387875e6e142a21d5a8831ce777a6c2241ab",
+  "raw_published": true,
+  "raw_sha256": "21970104b347ee7e7c5efaa85bc335686534f37591145f876995714cb9e66055",
+  "repo": "hono__rename-unique",
+  "started": "2026-12-30T13:40:52+00:00",
+  "tool": "gitnexus",
+  "wall_seconds": 70.1
+}

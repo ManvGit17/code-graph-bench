@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "hono__rename-unique",
+    "--tool",
+    "repowise",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T13:45:27+00:00",
+  "index": {
+    "output": "    448 files \u00b7 1,659 symbols \u00b7 typescript 86%, json 6%, yaml 3%, markdown    \n                          2% +3 more                                                                \n  Documentation           286 pages built from code, not written by a model                         \n  Search                  full-text only                                                            \n  Elapsed                 1m 27s                                                                    \n\n  What stood out                                                                                    \n  Hotspot       src/adapter/aws-lambda/handler.ts, changed in 52 commits  \n                Also in the dashboard: health and dead code.                                        \n\n  Connected         Claude Code, VS Code  \n  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         \n  Also installed    OpenCode, GitHub Copilot CLI                         \n                    repowise agents add --target=opencode,copilot --yes  \n\n  Next              Ask your agent                                                                  \n                    \"Before I change src/adapter/aws-lambda/handler.ts, use Repowise to tell me     \n                    what depends on it, who knows it best, and what tends to break with it.\"        \n  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           \n  Repo report  .repowise/reports/repo-report.html  (template, free)                                 \n  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        \n  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   \n\n  Health check: 12/20 lowest-health files had a bug fix in the last 6 months, 3.37x the 18% \nbaseline.\n\nWarning: 2 pages were longer than the 16,000-character embedding input and were embedded from their start. Run with -v to list them.\n"
+  },
+  "index_seconds": 109.5,
+  "peak_memory_mb": 1155,
+  "queries_sha256": "5de34956cef4aceb5e958e2df108387875e6e142a21d5a8831ce777a6c2241ab",
+  "raw_published": true,
+  "raw_sha256": "6c48ffc09dab646b8103a7e555508bcc941fd9c320e525c980ab6aba4318fdb7",
+  "repo": "hono__rename-unique",
+  "started": "2026-12-30T13:43:30+00:00",
+  "tool": "repowise",
+  "wall_seconds": 117.5
+}

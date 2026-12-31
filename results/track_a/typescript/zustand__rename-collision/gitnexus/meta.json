@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand__rename-collision",
+    "--tool",
+    "gitnexus",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-29T16:30:07+00:00",
+  "index": {
+    "output": "auto) or pre-installed for offline use. Run `gitnexus doctor` for details.\n\n  Repository indexed successfully (11.2s)\n\n  1,483 nodes | 2,827 edges | 96 clusters | 31 flows\n  D:\\cgb-data\\work\\track_a\\gitnexus\\zustand__rename-collision\\zustand__rename-collision\n\n  Warning: full-text/BM25 search is disabled \u2014 the LadybugDB FTS extension was unavailable.\n  Install it once with network access (GITNEXUS_LBUG_EXTENSION_INSTALL=auto), then run\n  `gitnexus analyze --repair-fts` to build the search indexes. Run `gitnexus doctor` for details.\n\n\n  GitNexus Analyzer (1.6.12)\n\n  GitNexus Analyzer (1.6.12)\n(node:24476) [DEP0190] DeprecationWarning: Passing args to a child process with shell option true can lead to security vulnerabilities, as the arguments are not escaped, only concatenated.\n(Use `node --trace-deprecation ...` to show where the warning was created)\n{\"level\":40,\"time\":1798561799567,\"name\":\"gitnexus\",\"msg\":\"[scope-resolution] 8 property read/write site(s) name a field that IS defined in this workspace, but only in another language, so per-language inference declined to link them. Queries for these fields return an empty result that does NOT mean \\\"unused\\\" \u2014 it means the definition anchor is in a different language. Affected: count (typescript), value (typescript), version (typescript)\"}\n{\"level\":40,\"time\":1798561803462,\"name\":\"gitnexus\",\"msg\":\"GitNexus: FTS extension unavailable; continuing without FTS features. extension install for fts failed with exit code 1: Error: IO exception: HTTP Returns: 404, Failed to download extension: \\\"fts\\\" from https://extension.ladybugdb.com/v0.18.1/win_amd64/fts/libfts.lbug_extension.; LOAD fts had failed: Binder exception: Extension: fts is an official extension and has not been installed. You can install it by: install fts.\"}\n{\"level\":30,\"time\":1798561803517,\"name\":\"gitnexus\",\"msg\":\"name-fallback resolution: 8 call sites (8 distinct caller-file/name pairs), 0 refused as impossible (guessed/refused by language: javascript 8/0)\"}\n"
+  },
+  "index_seconds": 38.3,
+  "peak_memory_mb": 1281,
+  "queries_sha256": "add67a26316572843d5181a1ce85ec309120ef944a49cbc075336c8e814784b4",
+  "raw_published": true,
+  "raw_sha256": "6cc2db9aa21d8784f17be3535d4183a9738e811ed2fb88d3a6a23d0a26e09f78",
+  "repo": "zustand__rename-collision",
+  "started": "2026-12-29T16:29:26+00:00",
+  "tool": "gitnexus",
+  "wall_seconds": 41.8
+}

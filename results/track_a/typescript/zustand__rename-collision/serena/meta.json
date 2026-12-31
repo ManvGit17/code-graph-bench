@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand__rename-collision",
+    "--tool",
+    "serena",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-29T16:30:31+00:00",
+  "index": {
+    "output": "Generated project with language servers {typescript} at D:\\cgb-data\\work\\track_a\\serena\\zustand__rename-collision\\zustand__rename-collision\\.serena\\project.yml.\nIndexing project...\nIndexing symbols in Project[root='D:\\\\cgb-data\\\\work\\\\track_a\\\\serena\\\\zustand__rename-collision\\\\zustand__rename-collision', name=zustand__rename-collision] \u2026\nIndexed files per language: typescript=52\n\nIndexing:   0%|          | 0/52 [00:00<?, ?it/s]\nIndexing:   2%|\u258f         | 1/52 [00:00<00:25,  2.03it/s]\nIndexing:  15%|\u2588\u258c        | 8/52 [00:00<00:02, 17.02it/s]\nIndexing:  37%|\u2588\u2588\u2588\u258b      | 19/52 [00:00<00:00, 38.79it/s]\nIndexing:  56%|\u2588\u2588\u2588\u2588\u2588\u258c    | 29/52 [00:00<00:00, 48.70it/s]\nIndexing:  71%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588   | 37/52 [00:00<00:00, 50.56it/s]\nIndexing:  85%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d | 44/52 [00:01<00:00, 35.04it/s]\nIndexing: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 52/52 [00:01<00:00, 36.66it/s]\n"
+  },
+  "index_seconds": 8.5,
+  "peak_memory_mb": 803,
+  "queries_sha256": "add67a26316572843d5181a1ce85ec309120ef944a49cbc075336c8e814784b4",
+  "raw_published": true,
+  "raw_sha256": "2593f4072e6bb3e0b6dc0a6172af4ab384b2c32278c8408a65c31d2921ca7769",
+  "repo": "zustand__rename-collision",
+  "started": "2026-12-29T16:30:19+00:00",
+  "tool": "serena",
+  "wall_seconds": 12.3
+}

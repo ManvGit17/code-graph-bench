@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand__move",
+    "--tool",
+    "graphify",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-30T11:53:34+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\zustand__move\\zustand__move (no LLM needed)...\n[graphify watch] 5 file(s) not classified (no supported extension or shebang), skipped: .gitignore, .prettierignore, LICENSE, favicon.ico\n  AST cache: 0/91 files served from cache (0%); 91 to extract\n[graphify watch] Rebuilt: 910 nodes, 1266 edges, 65 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\zustand__move\\zustand__move\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 3 file(s) had syntax errors and may be partially extracted: src/react.ts (error region at line 40, 6 symbol(s) extracted), src/traditional.ts (error region at line 48, 6 symbol(s) extracted), src/vanilla.ts (error region at line 46, 17 symbol(s) extracted)\n  warning: 18 code file(s) yielded no symbols (0.02 MB) \u2014 a data file, or source this extractor models no symbols for: eslint.config.mjs, examples/demo/eslint.config.js, examples/demo/src/main.jsx, examples/demo/src/resources/javascript-code.js, examples/demo/src/resources/typescript-code.js (+13 more)\n"
+  },
+  "index_seconds": 9.1,
+  "peak_memory_mb": 804,
+  "queries_sha256": "c6a37cb6efafc738b2102cf19618aee3016ffb2e780f946d5b494f0f466a6fcf",
+  "raw_published": true,
+  "raw_sha256": "40cc5f4b417ce83edf20c45adc52960cb9a5c0f3338cac92156b7a31b1c203e3",
+  "repo": "zustand__move",
+  "started": "2026-12-30T11:53:19+00:00",
+  "tool": "graphify",
+  "wall_seconds": 15.0
+}
