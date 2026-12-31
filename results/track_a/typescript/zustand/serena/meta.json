@@ -1,0 +1,27 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "zustand",
+    "--tool",
+    "serena",
+    "--force",
+    "--lang",
+    "typescript"
+  ],
+  "finished": "2026-12-29T13:18:41+00:00",
+  "index": {
+    "output": "Generated project with language servers {typescript} at D:\\cgb-data\\work\\track_a\\serena\\zustand\\zustand\\.serena\\project.yml.\nIndexing project...\nIndexing symbols in Project[root='D:\\\\cgb-data\\\\work\\\\track_a\\\\serena\\\\zustand\\\\zustand', name=zustand] \u2026\nIndexed files per language: typescript=52\n\nIndexing:   0%|          | 0/52 [00:00<?, ?it/s]\nIndexing:   2%|\u258f         | 1/52 [00:00<00:33,  1.51it/s]\nIndexing:  10%|\u2589         | 5/52 [00:00<00:05,  8.25it/s]\nIndexing:  19%|\u2588\u2589        | 10/52 [00:00<00:02, 16.58it/s]\nIndexing:  31%|\u2588\u2588\u2588       | 16/52 [00:00<00:01, 25.99it/s]\nIndexing:  46%|\u2588\u2588\u2588\u2588\u258c     | 24/52 [00:01<00:00, 37.88it/s]\nIndexing:  58%|\u2588\u2588\u2588\u2588\u2588\u258a    | 30/52 [00:01<00:00, 36.71it/s]\nIndexing:  69%|\u2588\u2588\u2588\u2588\u2588\u2588\u2589   | 36/52 [00:01<00:00, 41.50it/s]\nIndexing:  81%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588  | 42/52 [00:01<00:00, 25.88it/s]\nIndexing:  88%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a | 46/52 [00:01<00:00, 26.60it/s]\nIndexing:  98%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a| 51/52 [00:02<00:00, 30.48it/s]\nIndexing: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 52/52 [00:02<00:00, 25.36it/s]\n"
+  },
+  "index_seconds": 10.8,
+  "peak_memory_mb": 983,
+  "queries_sha256": "fb2714e3b9098adf0d2c72db8fac0b084dfd8355795a472b6df786765fbe102a",
+  "raw_published": true,
+  "raw_sha256": "cabc584dc9f2d0fbe9e3fd474f7adc959b1dd3da26d781fd3cef887008e3d984",
+  "repo": "zustand",
+  "started": "2026-12-29T13:18:03+00:00",
+  "tool": "serena",
+  "wall_seconds": 38.4
+}

@@ -1,0 +1,19 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "track_a/serena_notes.py",
+    "run",
+    "spring-petclinic"
+  ],
+  "finished": "2026-12-29T12:47:42+00:00",
+  "index": {
+    "output": " Project[root='D:\\\\cgb-data\\\\work\\\\track_a\\\\serena\\\\spring-petclinic\\\\spring-petclinic', name=spring-petclinic] \u2026\nWARNING 2026-12-29 18:13:48,029 solidlsp.ls_process:_notification_handler:483 - Unhandled method 'language/eventNotification'\nIndexed files per language: java=50\n\nIndexing:   0%|          | 0/50 [00:00<?, ?it/s]\nIndexing:   2%|\u258f         | 1/50 [00:03<03:15,  3.99s/it]\nIndexing:   4%|\u258d         | 2/50 [00:04<01:35,  1.98s/it]\nIndexing:   6%|\u258c         | 3/50 [00:04<00:53,  1.14s/it]\nIndexing:   8%|\u258a         | 4/50 [00:04<00:33,  1.35it/s]\nIndexing:  10%|\u2588         | 5/50 [00:04<00:23,  1.94it/s]\nIndexing:  14%|\u2588\u258d        | 7/50 [00:05<00:13,  3.30it/s]\nIndexing:  16%|\u2588\u258c        | 8/50 [00:05<00:11,  3.59it/s]\nIndexing:  18%|\u2588\u258a        | 9/50 [00:05<00:10,  3.83it/s]\nIndexing:  22%|\u2588\u2588\u258f       | 11/50 [00:05<00:06,  5.93it/s]\nIndexing:  26%|\u2588\u2588\u258c       | 13/50 [00:05<00:05,  6.93it/s]\nIndexing:  30%|\u2588\u2588\u2588       | 15/50 [00:06<00:04,  8.45it/s]\nIndexing:  34%|\u2588\u2588\u2588\u258d      | 17/50 [00:06<00:03,  8.71it/s]\nIndexing:  38%|\u2588\u2588\u2588\u258a      | 19/50 [00:06<00:03,  9.30it/s]\nIndexing:  42%|\u2588\u2588\u2588\u2588\u258f     | 21/50 [00:06<00:02, 10.26it/s]\nIndexing:  46%|\u2588\u2588\u2588\u2588\u258c     | 23/50 [00:06<00:02, 10.47it/s]\nIndexing:  50%|\u2588\u2588\u2588\u2588\u2588     | 25/50 [00:06<00:02, 11.15it/s]\nIndexing:  54%|\u2588\u2588\u2588\u2588\u2588\u258d    | 27/50 [00:07<00:01, 11.77it/s]\nIndexing:  58%|\u2588\u2588\u2588\u2588\u2588\u258a    | 29/50 [00:07<00:01, 13.00it/s]\nIndexing:  62%|\u2588\u2588\u2588\u2588\u2588\u2588\u258f   | 31/50 [00:07<00:01, 12.87it/s]\nIndexing:  66%|\u2588\u2588\u2588\u2588\u2588\u2588\u258c   | 33/50 [00:07<00:01, 12.14it/s]\nIndexing:  70%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588   | 35/50 [00:07<00:01, 10.53it/s]\nIndexing:  74%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d  | 37/50 [00:08<00:01,  9.09it/s]\nIndexing:  78%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a  | 39/50 [00:08<00:01, 10.23it/s]\nIndexing:  82%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258f | 41/50 [00:08<00:00,  9.95it/s]\nIndexing:  86%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c | 43/50 [00:08<00:00,  9.73it/s]\nIndexing:  90%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 | 45/50 [00:08<00:00, 10.21it/s]\nIndexing:  94%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d| 47/50 [00:08<00:00, 10.45it/s]\nIndexing:  98%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a| 49/50 [00:09<00:00, 10.06it/s]\nIndexing: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [00:09<00:00,  5.40it/s]\n"
+  },
+  "index_seconds": 77.7,
+  "peak_memory_mb": 2689,
+  "queries_sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
+  "repo": "spring-petclinic",
+  "started": "2026-12-29T12:43:21+00:00",
+  "tool": "serena",
+  "wall_seconds": 261.0
+}
