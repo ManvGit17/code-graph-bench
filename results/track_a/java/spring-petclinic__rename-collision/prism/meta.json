@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic__rename-collision",
+    "--tool",
+    "prism",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-31T07:24:45+00:00",
+  "index": {
+    "output": "no index step: `--path` indexes in memory on every query"
+  },
+  "index_seconds": 0.5,
+  "peak_memory_mb": 70,
+  "queries_sha256": "16626190fb5132ced894d02083022e34929a264329a3c392752a32927c386b1d",
+  "raw_published": true,
+  "raw_sha256": "435770335eadf4029e18d9ac8bd81324de0d0ac8bd7bf5c2bcdecd914afe2fa1",
+  "repo": "spring-petclinic__rename-collision",
+  "started": "2026-12-31T07:24:29+00:00",
+  "tool": "prism",
+  "wall_seconds": 15.5
+}

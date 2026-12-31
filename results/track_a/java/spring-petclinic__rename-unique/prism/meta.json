@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic__rename-unique",
+    "--tool",
+    "prism",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-31T07:25:19+00:00",
+  "index": {
+    "output": "no index step: `--path` indexes in memory on every query"
+  },
+  "index_seconds": 0.8,
+  "peak_memory_mb": 70,
+  "queries_sha256": "935d96dcab57ed9a85b9563356b42f6351a3720c4a83306a4e54af631fb517e3",
+  "raw_published": true,
+  "raw_sha256": "0e436bea4feddb4654f0f35b47462c36dfc54b88571e15f42d58e24ea6a3d4b3",
+  "repo": "spring-petclinic__rename-unique",
+  "started": "2026-12-31T07:25:02+00:00",
+  "tool": "prism",
+  "wall_seconds": 16.9
+}

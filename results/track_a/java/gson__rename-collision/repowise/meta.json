@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "gson__rename-collision",
+    "--tool",
+    "repowise",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:44:51+00:00",
+  "index": {
+    "output": "ask unless your Claude Code allow rules cover them. Run 'repowise hook rewrite uninstall' \nor re-run init with --no-distill-hook to turn them off.\n\n{\u2022,\u2022}  Index ready, documentation built from code\n  Scope                   Built from code \u00b7 git full \u00b7 last 5,000 commits     \n  Indexed                 215 files \u00b7 3,900 symbols \u00b7 java 100%, markdown 0%  \n  Documentation           150 pages built from code, not written by a model   \n  Search                  full-text only                                      \n  Elapsed                 35.3s                                               \n\n  What stood out                                                                                    \n  Health        8.9/10 Excellent  src/main/java/com/google/gson/stream/JsonReader.java is lowest    \n                at 2.6                                                                              \n                Also in the dashboard: dead code.                                                   \n\n  Connected         Claude Code, VS Code  \n  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         \n  Also installed    OpenCode, GitHub Copilot CLI                         \n                    repowise agents add --target=opencode,copilot --yes  \n\n  Next              Ask your agent                                                                  \n                    \"Use Repowise to give me a tour of gson__rename-collision: what it does, its    \n                    main modules, and where I should start reading.\"                                \n  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           \n  Repo report  .repowise/reports/repo-report.html  (template, free)                                 \n  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        \n  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   \n\n"
+  },
+  "index_seconds": 40.2,
+  "peak_memory_mb": 1021,
+  "queries_sha256": "e5500a97e8abed66ab13fb12fceb856febcef5d1d1c7fd673cac3d0e86cd7149",
+  "raw_published": true,
+  "raw_sha256": "a6ba122605a741a1b19e8b9fc974291b5a27dd9e42565dfcd109b34dd682c10d",
+  "repo": "gson__rename-collision",
+  "started": "2026-12-30T12:44:03+00:00",
+  "tool": "repowise",
+  "wall_seconds": 47.7
+}

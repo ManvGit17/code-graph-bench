@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "gson__rename-collision",
+    "--tool",
+    "code-review-graph",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:42:10+00:00",
+  "index": {
+    "output": "Full build: 214 files, 4119 nodes, 46221 edges (postprocess=full)\nNext: code-review-graph detect-changes --brief, or ask your assistant \"Review my changes\".\nINFO: Created graph database (schema v15).\nINFO: Progress: 200/214 files parsed\nINFO: Progress: 214/214 files parsed\nINFO: Spring resolver: no INJECTS edges with field_name found, skipping\nINFO: AOP resolver: no @Aspect classes found, skipping\nINFO: Temporal resolver: no Workflow/ActivityInterface nodes, skipping\nINFO: Resolved 554 evidence-backed bare CALLS targets\nINFO: Resolved 383 evidence-backed bare TESTED_BY sources\nINFO: FTS index rebuilt: 4119 rows indexed\nINFO: Tip: pip install \"code-review-graph[communities]\" for finer communities (grouping by file for now).\n"
+  },
+  "index_seconds": 13.4,
+  "peak_memory_mb": 171,
+  "queries_sha256": "e5500a97e8abed66ab13fb12fceb856febcef5d1d1c7fd673cac3d0e86cd7149",
+  "raw_published": true,
+  "raw_sha256": "a2933ef3a0cfd28cb4122733a6a9b6bfe98101d59d548645354885be37b8d460",
+  "repo": "gson__rename-collision",
+  "started": "2026-12-30T12:41:53+00:00",
+  "tool": "code-review-graph",
+  "wall_seconds": 17.1
+}

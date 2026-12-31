@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "gson__rename-collision",
+    "--tool",
+    "graphify",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:39:53+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\gson__rename-collision\\gson__rename-collision (no LLM needed)...\n[graphify watch] 3 file(s) not classified (no supported extension or shebang), skipped: LICENSE, gson.pro, testcases-proguard.conf\n  AST cache: 0/216 files served from cache (0%); 216 to extract\n  AST extraction: 100/216 uncached files (46%) [4 workers]\n  AST extraction: 200/216 uncached files (92%) [4 workers]\n  AST extraction: 216/216 uncached files (100%) [4 workers]\n[graphify watch] Rebuilt: 4499 nodes, 16962 edges, 153 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\gson__rename-collision\\gson__rename-collision\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 7 code file(s) yielded no symbols (0.03 MB) \u2014 a data file, or source this extractor models no symbols for: pom.xml, src/main/java/com/google/gson/annotations/package-info.java, src/main/java/com/google/gson/internal/package-info.java, src/main/java/com/google/gson/package-info.java, src/main/java/com/google/gson/reflect/package-info.java (+2 more)\n"
+  },
+  "index_seconds": 10.1,
+  "peak_memory_mb": 920,
+  "queries_sha256": "e5500a97e8abed66ab13fb12fceb856febcef5d1d1c7fd673cac3d0e86cd7149",
+  "raw_published": true,
+  "raw_sha256": "6b13b9371dd66304e593dd5cf8d0ca152a7b3e9a365eb2f4f0d9d688a7f0a7e3",
+  "repo": "gson__rename-collision",
+  "started": "2026-12-30T12:39:40+00:00",
+  "tool": "graphify",
+  "wall_seconds": 13.5
+}

@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "gson__rename-collision",
+    "--tool",
+    "codegraph",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:40:18+00:00",
+  "index": {
+    "output": "\u250c  Initializing CodeGraph\n\u2502\n\u25c6  Initialized in D:\\cgb-data\\work\\track_a\\codegraph\\gson__rename-collision\\gson__rename-collision\n\u2502\nScanning files...\nParsing code...\nResolving refs...\nLinking dynamic dispatch...\n\u2502\n\u25c6  Indexed 215 files\n\u2502\n\u25cf  8,049 nodes, 22,563 edges in 4.4s\n\u2502\n\u2514  Done\n\n"
+  },
+  "index_seconds": 5.8,
+  "peak_memory_mb": 602,
+  "queries_sha256": "e5500a97e8abed66ab13fb12fceb856febcef5d1d1c7fd673cac3d0e86cd7149",
+  "raw_published": true,
+  "raw_sha256": "4e21e40c967749461d71631f9f8ab7794018a330b636b8a740660b3c13801d5b",
+  "repo": "gson__rename-collision",
+  "started": "2026-12-30T12:40:11+00:00",
+  "tool": "codegraph",
+  "wall_seconds": 7.6
+}

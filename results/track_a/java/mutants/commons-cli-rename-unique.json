@@ -1,0 +1,333 @@
+{
+  "broke_tests": [],
+  "candidates": 84,
+  "changes": [
+    {
+      "new": "src/main/java/org/apache/commons/cli/Option.java::Option.requiresArg_zq0()",
+      "old": "src/main/java/org/apache/commons/cli/Option.java::Option.requiresArg()"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/PatternOptionBuilder.java::PatternOptionBuilder.getValueType_zq1(char)",
+      "old": "src/main/java/org/apache/commons/cli/PatternOptionBuilder.java::PatternOptionBuilder.getValueType(char)"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/help/TextStyle.java::TextStyle.Builder.setMinWidth_zq2(int)",
+      "old": "src/main/java/org/apache/commons/cli/help/TextStyle.java::TextStyle.Builder.setMinWidth(int)"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/Option.java::Option.clearValues_zq3()",
+      "old": "src/main/java/org/apache/commons/cli/Option.java::Option.clearValues()"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/help/OptionFormatter.java::OptionFormatter.Builder.setDeprecatedFormatFunction_zq4(Function)",
+      "old": "src/main/java/org/apache/commons/cli/help/OptionFormatter.java::OptionFormatter.Builder.setDeprecatedFormatFunction(Function)"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.processPropertiesFromValues_zq5(Properties,List)",
+      "old": "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.processPropertiesFromValues(Properties,List)"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/DeprecatedAttributes.java::DeprecatedAttributes.toEmpty_zq6(String)",
+      "old": "src/main/java/org/apache/commons/cli/DeprecatedAttributes.java::DeprecatedAttributes.toEmpty(String)"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/DefaultParser.java::DefaultParser.handleProperties_zq7(Properties)",
+      "old": "src/main/java/org/apache/commons/cli/DefaultParser.java::DefaultParser.handleProperties(Properties)"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/Option.java::Option.acceptsArg_zq8()",
+      "old": "src/main/java/org/apache/commons/cli/Option.java::Option.acceptsArg()"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/Options.java::Options.getOptionGroups_zq9()",
+      "old": "src/main/java/org/apache/commons/cli/Options.java::Options.getOptionGroups()"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/HelpFormatter.java::HelpFormatter.appendOptions_zq10(A,int,Options,int,int)",
+      "old": "src/main/java/org/apache/commons/cli/HelpFormatter.java::HelpFormatter.appendOptions(A,int,Options,int,int)"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/help/OptionFormatter.java::OptionFormatter.Builder.setArgumentNameDelimiters_zq11(String,String)",
+      "old": "src/main/java/org/apache/commons/cli/help/OptionFormatter.java::OptionFormatter.Builder.setArgumentNameDelimiters(String,String)"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/help/HelpAppendable.java::HelpAppendable.appendFormat_zq12(String,Object[])",
+      "old": "src/main/java/org/apache/commons/cli/help/HelpAppendable.java::HelpAppendable.appendFormat(String,Object[])"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/help/TextHelpAppendable.java::TextHelpAppendable.adjustTableFormat_zq13(TableDefinition)",
+      "old": "src/main/java/org/apache/commons/cli/help/TextHelpAppendable.java::TextHelpAppendable.adjustTableFormat(TableDefinition)"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/help/TextStyle.java::TextStyle.getAlignment_zq14()",
+      "old": "src/main/java/org/apache/commons/cli/help/TextStyle.java::TextStyle.getAlignment()"
+    },
+    {
+      "new": "src/main/java/org/apache/commons/cli/help/AbstractHelpFormatter.java::AbstractHelpFormatter.getOptionFormatter_zq15(Option)",
+      "old": "src/main/java/org/apache/commons/cli/help/AbstractHelpFormatter.java::AbstractHelpFormatter.getOptionFormatter(Option)"
+    }
+  ],
+  "commit": "dd32fcc838cc5f7ad19e9848d0fc964a6013b345",
+  "kept": true,
+  "mutation": "rename-unique",
+  "queries": [
+    {
+      "end": 883,
+      "kind": "method",
+      "line": 878,
+      "name": "requiresArg_zq0",
+      "path": "src/main/java/org/apache/commons/cli/Option.java",
+      "qualname": "Option.requiresArg_zq0",
+      "query_id": "commons-cli-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 878,
+      "symbol": "src/main/java/org/apache/commons/cli/Option.java::Option.requiresArg_zq0()"
+    },
+    {
+      "end": 189,
+      "kind": "method",
+      "line": 166,
+      "name": "getValueType_zq1",
+      "path": "src/main/java/org/apache/commons/cli/PatternOptionBuilder.java",
+      "qualname": "PatternOptionBuilder.getValueType_zq1",
+      "query_id": "commons-cli-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 166,
+      "symbol": "src/main/java/org/apache/commons/cli/PatternOptionBuilder.java::PatternOptionBuilder.getValueType_zq1(char)"
+    },
+    {
+      "end": 197,
+      "kind": "method",
+      "line": 194,
+      "name": "setMinWidth_zq2",
+      "path": "src/main/java/org/apache/commons/cli/help/TextStyle.java",
+      "qualname": "TextStyle.Builder.setMinWidth_zq2",
+      "query_id": "commons-cli-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 194,
+      "symbol": "src/main/java/org/apache/commons/cli/help/TextStyle.java::TextStyle.Builder.setMinWidth_zq2(int)"
+    },
+    {
+      "end": 545,
+      "kind": "method",
+      "line": 543,
+      "name": "clearValues_zq3",
+      "path": "src/main/java/org/apache/commons/cli/Option.java",
+      "qualname": "Option.clearValues_zq3",
+      "query_id": "commons-cli-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 543,
+      "symbol": "src/main/java/org/apache/commons/cli/Option.java::Option.clearValues_zq3()"
+    },
+    {
+      "end": 145,
+      "kind": "method",
+      "line": 142,
+      "name": "setDeprecatedFormatFunction_zq4",
+      "path": "src/main/java/org/apache/commons/cli/help/OptionFormatter.java",
+      "qualname": "OptionFormatter.Builder.setDeprecatedFormatFunction_zq4",
+      "query_id": "commons-cli-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 142,
+      "symbol": "src/main/java/org/apache/commons/cli/help/OptionFormatter.java::OptionFormatter.Builder.setDeprecatedFormatFunction_zq4(Function)"
+    },
+    {
+      "end": 1032,
+      "kind": "method",
+      "line": 1028,
+      "name": "processPropertiesFromValues_zq5",
+      "path": "src/main/java/org/apache/commons/cli/CommandLine.java",
+      "qualname": "CommandLine.processPropertiesFromValues_zq5",
+      "query_id": "commons-cli-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 1028,
+      "symbol": "src/main/java/org/apache/commons/cli/CommandLine.java::CommandLine.processPropertiesFromValues_zq5(Properties,List)"
+    },
+    {
+      "end": 178,
+      "kind": "method",
+      "line": 176,
+      "name": "toEmpty_zq6",
+      "path": "src/main/java/org/apache/commons/cli/DeprecatedAttributes.java",
+      "qualname": "DeprecatedAttributes.toEmpty_zq6",
+      "query_id": "commons-cli-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 176,
+      "symbol": "src/main/java/org/apache/commons/cli/DeprecatedAttributes.java::DeprecatedAttributes.toEmpty_zq6(String)"
+    },
+    {
+      "end": 522,
+      "kind": "method",
+      "line": 492,
+      "name": "handleProperties_zq7",
+      "path": "src/main/java/org/apache/commons/cli/DefaultParser.java",
+      "qualname": "DefaultParser.handleProperties_zq7",
+      "query_id": "commons-cli-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 492,
+      "symbol": "src/main/java/org/apache/commons/cli/DefaultParser.java::DefaultParser.handleProperties_zq7(Properties)"
+    },
+    {
+      "end": 509,
+      "kind": "method",
+      "line": 507,
+      "name": "acceptsArg_zq8",
+      "path": "src/main/java/org/apache/commons/cli/Option.java",
+      "qualname": "Option.acceptsArg_zq8",
+      "query_id": "commons-cli-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 507,
+      "symbol": "src/main/java/org/apache/commons/cli/Option.java::Option.acceptsArg_zq8()"
+    },
+    {
+      "end": 271,
+      "kind": "method",
+      "line": 264,
+      "name": "getOptionGroups_zq9",
+      "path": "src/main/java/org/apache/commons/cli/Options.java",
+      "qualname": "Options.getOptionGroups_zq9",
+      "query_id": "commons-cli-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 264,
+      "symbol": "src/main/java/org/apache/commons/cli/Options.java::Options.getOptionGroups_zq9()"
+    },
+    {
+      "end": 494,
+      "kind": "method",
+      "line": 423,
+      "name": "appendOptions_zq10",
+      "path": "src/main/java/org/apache/commons/cli/HelpFormatter.java",
+      "qualname": "HelpFormatter.appendOptions_zq10",
+      "query_id": "commons-cli-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 423,
+      "symbol": "src/main/java/org/apache/commons/cli/HelpFormatter.java::HelpFormatter.appendOptions_zq10(A,int,Options,int,int)"
+    },
+    {
+      "end": 123,
+      "kind": "method",
+      "line": 119,
+      "name": "setArgumentNameDelimiters_zq11",
+      "path": "src/main/java/org/apache/commons/cli/help/OptionFormatter.java",
+      "qualname": "OptionFormatter.Builder.setArgumentNameDelimiters_zq11",
+      "query_id": "commons-cli-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 119,
+      "symbol": "src/main/java/org/apache/commons/cli/help/OptionFormatter.java::OptionFormatter.Builder.setArgumentNameDelimiters_zq11(String,String)"
+    },
+    {
+      "end": 59,
+      "kind": "method",
+      "line": 57,
+      "name": "appendFormat_zq12",
+      "path": "src/main/java/org/apache/commons/cli/help/HelpAppendable.java",
+      "qualname": "HelpAppendable.appendFormat_zq12",
+      "query_id": "commons-cli-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 57,
+      "symbol": "src/main/java/org/apache/commons/cli/help/HelpAppendable.java::HelpAppendable.appendFormat_zq12(String,Object[])"
+    },
+    {
+      "end": 200,
+      "kind": "method",
+      "line": 152,
+      "name": "adjustTableFormat_zq13",
+      "path": "src/main/java/org/apache/commons/cli/help/TextHelpAppendable.java",
+      "qualname": "TextHelpAppendable.adjustTableFormat_zq13",
+      "query_id": "commons-cli-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 152,
+      "symbol": "src/main/java/org/apache/commons/cli/help/TextHelpAppendable.java::TextHelpAppendable.adjustTableFormat_zq13(TableDefinition)"
+    },
+    {
+      "end": 286,
+      "kind": "method",
+      "line": 284,
+      "name": "getAlignment_zq14",
+      "path": "src/main/java/org/apache/commons/cli/help/TextStyle.java",
+      "qualname": "TextStyle.getAlignment_zq14",
+      "query_id": "commons-cli-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 284,
+      "symbol": "src/main/java/org/apache/commons/cli/help/TextStyle.java::TextStyle.getAlignment_zq14()"
+    },
+    {
+      "end": 250,
+      "kind": "method",
+      "line": 248,
+      "name": "getOptionFormatter_zq15",
+      "path": "src/main/java/org/apache/commons/cli/help/AbstractHelpFormatter.java",
+      "qualname": "AbstractHelpFormatter.getOptionFormatter_zq15",
+      "query_id": "commons-cli-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "commons-cli",
+      "start": 248,
+      "symbol": "src/main/java/org/apache/commons/cli/help/AbstractHelpFormatter.java::AbstractHelpFormatter.getOptionFormatter_zq15(Option)"
+    }
+  ],
+  "refused": {
+    "a constructor": 4,
+    "its bean property is named in a string or a template": 6,
+    "its name is defined in more than one place": 52,
+    "its name is in a string or a config file": 6
+  },
+  "repo": "commons-cli",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 941,
+    "skipped": 61
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 941,
+    "skipped": 61
+  }
+}

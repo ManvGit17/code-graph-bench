@@ -1,0 +1,239 @@
+{
+  "broke_tests": [],
+  "candidates": 50,
+  "changes": [
+    {
+      "file": [
+        "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/moved/PetTypeRepository.java"
+      ],
+      "new": "src/main/java/org/springframework/samples/petclinic/owner/moved/PetTypeRepository.java::PetTypeRepository.findPetTypes()",
+      "old": "src/main/java/org/springframework/samples/petclinic/owner/PetTypeRepository.java::PetTypeRepository.findPetTypes()"
+    },
+    {
+      "file": [
+        "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java",
+        "src/main/java/org/springframework/samples/petclinic/system/moved/WebConfiguration.java"
+      ],
+      "new": "src/main/java/org/springframework/samples/petclinic/system/moved/WebConfiguration.java::WebConfiguration.localeChangeInterceptor()",
+      "old": "src/main/java/org/springframework/samples/petclinic/system/WebConfiguration.java::WebConfiguration.localeChangeInterceptor()"
+    },
+    {
+      "file": [
+        "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java",
+        "src/main/java/org/springframework/samples/petclinic/system/moved/CacheConfiguration.java"
+      ],
+      "new": "src/main/java/org/springframework/samples/petclinic/system/moved/CacheConfiguration.java::CacheConfiguration.cacheConfiguration()",
+      "old": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java::CacheConfiguration.cacheConfiguration()"
+    },
+    {
+      "file": [
+        "src/main/java/org/springframework/samples/petclinic/owner/Visit.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/moved/Visit.java"
+      ],
+      "new": "src/main/java/org/springframework/samples/petclinic/owner/moved/Visit.java::Visit.setDescription(String)",
+      "old": "src/main/java/org/springframework/samples/petclinic/owner/Visit.java::Visit.setDescription(String)"
+    },
+    {
+      "file": [
+        "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+        "src/main/java/org/springframework/samples/petclinic/vet/moved/Vet.java"
+      ],
+      "new": "src/main/java/org/springframework/samples/petclinic/vet/moved/Vet.java::Vet.addSpecialty(Specialty)",
+      "old": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java::Vet.addSpecialty(Specialty)"
+    },
+    {
+      "file": [
+        "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java",
+        "src/main/java/org/springframework/samples/petclinic/model/moved/BaseEntity.java"
+      ],
+      "new": "src/main/java/org/springframework/samples/petclinic/model/moved/BaseEntity.java::BaseEntity.isNew()",
+      "old": "src/main/java/org/springframework/samples/petclinic/model/BaseEntity.java::BaseEntity.isNew()"
+    },
+    {
+      "file": [
+        "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/moved/Owner.java"
+      ],
+      "new": "src/main/java/org/springframework/samples/petclinic/owner/moved/Owner.java::Owner.setTelephone(String)",
+      "old": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java::Owner.setTelephone(String)"
+    },
+    {
+      "file": [
+        "src/main/java/org/springframework/samples/petclinic/model/Person.java",
+        "src/main/java/org/springframework/samples/petclinic/model/moved/Person.java"
+      ],
+      "new": "src/main/java/org/springframework/samples/petclinic/model/moved/Person.java::Person.getLastName()",
+      "old": "src/main/java/org/springframework/samples/petclinic/model/Person.java::Person.getLastName()"
+    },
+    {
+      "file": [
+        "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java",
+        "src/main/java/org/springframework/samples/petclinic/owner/moved/PetValidator.java"
+      ],
+      "new": "src/main/java/org/springframework/samples/petclinic/owner/moved/PetValidator.java::PetValidator.supports(Class)",
+      "old": "src/main/java/org/springframework/samples/petclinic/owner/PetValidator.java::PetValidator.supports(Class)"
+    }
+  ],
+  "commit": "500158f732419217507c7656904b8e6aa1bcc0d6",
+  "kept": true,
+  "key_check": {
+    "edges": 299,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "move",
+  "queries": [
+    {
+      "end": 38,
+      "kind": "method",
+      "line": 38,
+      "name": "findPetTypes",
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/moved/PetTypeRepository.java",
+      "qualname": "PetTypeRepository.findPetTypes",
+      "query_id": "spring-petclinic-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 37,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/owner/moved/PetTypeRepository.java::PetTypeRepository.findPetTypes()"
+    },
+    {
+      "end": 49,
+      "kind": "method",
+      "line": 45,
+      "name": "localeChangeInterceptor",
+      "path": "src/main/java/org/springframework/samples/petclinic/system/moved/WebConfiguration.java",
+      "qualname": "WebConfiguration.localeChangeInterceptor",
+      "query_id": "spring-petclinic-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 44,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/system/moved/WebConfiguration.java::WebConfiguration.localeChangeInterceptor()"
+    },
+    {
+      "end": 51,
+      "kind": "method",
+      "line": 49,
+      "name": "cacheConfiguration",
+      "path": "src/main/java/org/springframework/samples/petclinic/system/moved/CacheConfiguration.java",
+      "qualname": "CacheConfiguration.cacheConfiguration",
+      "query_id": "spring-petclinic-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 49,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/system/moved/CacheConfiguration.java::CacheConfiguration.cacheConfiguration()"
+    },
+    {
+      "end": 68,
+      "kind": "method",
+      "line": 66,
+      "name": "setDescription",
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/moved/Visit.java",
+      "qualname": "Visit.setDescription",
+      "query_id": "spring-petclinic-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 66,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/owner/moved/Visit.java::Visit.setDescription(String)"
+    },
+    {
+      "end": 73,
+      "kind": "method",
+      "line": 71,
+      "name": "addSpecialty",
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/moved/Vet.java",
+      "qualname": "Vet.addSpecialty",
+      "query_id": "spring-petclinic-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 71,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/vet/moved/Vet.java::Vet.addSpecialty(Specialty)"
+    },
+    {
+      "end": 49,
+      "kind": "method",
+      "line": 47,
+      "name": "isNew",
+      "path": "src/main/java/org/springframework/samples/petclinic/model/moved/BaseEntity.java",
+      "qualname": "BaseEntity.isNew",
+      "query_id": "spring-petclinic-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 47,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/model/moved/BaseEntity.java::BaseEntity.isNew()"
+    },
+    {
+      "end": 95,
+      "kind": "method",
+      "line": 93,
+      "name": "setTelephone",
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/moved/Owner.java",
+      "qualname": "Owner.setTelephone",
+      "query_id": "spring-petclinic-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 93,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/owner/moved/Owner.java::Owner.setTelephone(String)"
+    },
+    {
+      "end": 51,
+      "kind": "method",
+      "line": 49,
+      "name": "getLastName",
+      "path": "src/main/java/org/springframework/samples/petclinic/model/moved/Person.java",
+      "qualname": "Person.getLastName",
+      "query_id": "spring-petclinic-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 49,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/model/moved/Person.java::Person.getLastName()"
+    },
+    {
+      "end": 68,
+      "kind": "method",
+      "line": 66,
+      "name": "supports",
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/moved/PetValidator.java",
+      "qualname": "PetValidator.supports",
+      "query_id": "spring-petclinic-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 65,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/owner/moved/PetValidator.java::PetValidator.supports(Class)"
+    }
+  ],
+  "refused": {
+    "the project does not compile after the move": 5,
+    "the server did not move it": 5
+  },
+  "repo": "spring-petclinic",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 77,
+    "skipped": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 77,
+    "skipped": 0
+  }
+}

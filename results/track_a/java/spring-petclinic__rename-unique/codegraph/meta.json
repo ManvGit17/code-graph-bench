@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic__rename-unique",
+    "--tool",
+    "codegraph",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:19:09+00:00",
+  "index": {
+    "output": "\u250c  Initializing CodeGraph\n\u2502\n\u25c6  Initialized in D:\\cgb-data\\work\\track_a\\codegraph\\spring-petclinic__rename-unique\\spring-petclinic__rename-unique\n\u2502\nScanning files...\nParsing code...\nResolving refs...\nLinking dynamic dispatch...\n\u2502\n\u25c6  Indexed 77 files\n\u2502\n\u25cf  944 nodes, 1,450 edges in 1.1s\n\u2502\n\u2514  Done\n\n"
+  },
+  "index_seconds": 1.9,
+  "peak_memory_mb": 485,
+  "queries_sha256": "e489907a0093b4b52a3675293dab35a40fbc035f3ea67f839729c3b59707edd7",
+  "raw_published": true,
+  "raw_sha256": "be790858baca040c6515ab9fc403bc6006a8719e559a1bf1bd06d912d5d4e669",
+  "repo": "spring-petclinic__rename-unique",
+  "started": "2026-12-30T12:19:05+00:00",
+  "tool": "codegraph",
+  "wall_seconds": 3.7
+}

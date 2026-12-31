@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "commons-cli__rename-unique",
+    "--tool",
+    "prism",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:34:29+00:00",
+  "index": {
+    "output": "no index step: `--path` indexes in memory on every query"
+  },
+  "index_seconds": 0.4,
+  "peak_memory_mb": 91,
+  "queries_sha256": "ec9ceb11e233d6f0372c71aa22b00680fc9e64bd41d9c3db950a43b16b84648a",
+  "raw_published": true,
+  "raw_sha256": "b3289592c6730ab40160aca61c26bcbff55eda50ad331fd43d0ee296d83f71c6",
+  "repo": "commons-cli__rename-unique",
+  "started": "2026-12-30T12:33:56+00:00",
+  "tool": "prism",
+  "wall_seconds": 33.1
+}

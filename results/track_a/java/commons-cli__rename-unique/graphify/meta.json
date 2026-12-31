@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "commons-cli__rename-unique",
+    "--tool",
+    "graphify",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:28:57+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\commons-cli__rename-unique\\commons-cli__rename-unique (no LLM needed)...\n[graphify watch] 27 file(s) not classified (no supported extension or shebang), skipped: .gitattributes, .gitignore, .htaccess, bin.xml, changes.xml, checkstyle-suppressions.xml (+21 more)\n  AST cache: 0/103 files served from cache (0%); 103 to extract\n  AST extraction: 100/103 uncached files (97%) [2 workers]\n  AST extraction: 103/103 uncached files (100%) [2 workers]\n[graphify watch] Rebuilt: 1508 nodes, 5117 edges, 77 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\commons-cli__rename-unique\\commons-cli__rename-unique\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 9 code file(s) yielded no symbols (0.04 MB) \u2014 a data file, or source this extractor models no symbols for: pom.xml, src/main/java/org/apache/commons/cli/help/package-info.java, src/main/java/org/apache/commons/cli/package-info.java, src/site/resources/images/svg/diagrams-cli2.js, .github/pull_request_template.md (+4 more)\n"
+  },
+  "index_seconds": 6.0,
+  "peak_memory_mb": 816,
+  "queries_sha256": "ec9ceb11e233d6f0372c71aa22b00680fc9e64bd41d9c3db950a43b16b84648a",
+  "raw_published": true,
+  "raw_sha256": "255cf262d2a27bd557c6d5ac4cb1ed01d476f1a8d99ed15cd66f0c9414e90418",
+  "repo": "commons-cli__rename-unique",
+  "started": "2026-12-30T12:28:49+00:00",
+  "tool": "graphify",
+  "wall_seconds": 8.3
+}

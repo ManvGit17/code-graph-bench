@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic__rename-unique",
+    "--tool",
+    "graphify",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:18:59+00:00",
+  "index": {
+    "output": "Updating code graph in D:\\cgb-data\\work\\track_a\\graphify\\spring-petclinic__rename-unique\\spring-petclinic__rename-unique (no LLM needed)...\n[graphify watch] 36 file(s) not classified (no supported extension or shebang), skipped: .editorconfig, .gitattributes, .gitignore, Dockerfile, application-mysql.properties, application-postgres.properties (+30 more)\n[graphify watch] warning: 36 of 132 files seen (27%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.\n  AST cache: 0/73 files served from cache (0%); 73 to extract\n[graphify watch] Rebuilt: 692 nodes, 1569 edges, 37 communities\n[graphify watch] graph.json, graph.html and GRAPH_REPORT.md updated in D:\\cgb-data\\work\\track_a\\graphify\\spring-petclinic__rename-unique\\spring-petclinic__rename-unique\\graphify-out\nCode graph updated. For doc/paper/image changes run /graphify --update in your AI assistant.\nTip: set GEMINI_API_KEY or GOOGLE_API_KEY to use Gemini for semantic extraction.\n  warning: 7 .sql file(s) contributed nothing to the graph because a dependency is missing: tree_sitter_sql not installed. Install it with: pip install \"graphifyy[sql]\" (#1745)\n  warning: 8 code file(s) yielded no symbols (0.02 MB) \u2014 a data file, or source this extractor models no symbols for: build.gradle, pom.xml, settings.gradle, src/main/java/org/springframework/samples/petclinic/model/package-info.java, src/main/java/org/springframework/samples/petclinic/owner/package-info.java (+3 more)\n"
+  },
+  "index_seconds": 3.9,
+  "peak_memory_mb": 787,
+  "queries_sha256": "e489907a0093b4b52a3675293dab35a40fbc035f3ea67f839729c3b59707edd7",
+  "raw_published": true,
+  "raw_sha256": "16224f12a8f094cb19016c0539c608322e20c38607cdfae70ad0b6ed08e2d7e5",
+  "repo": "spring-petclinic__rename-unique",
+  "started": "2026-12-30T12:18:53+00:00",
+  "tool": "graphify",
+  "wall_seconds": 6.3
+}

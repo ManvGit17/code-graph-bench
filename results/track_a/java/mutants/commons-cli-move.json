@@ -1,0 +1,19 @@
+{
+  "broke_tests": [],
+  "candidates": 84,
+  "commit": "dd32fcc838cc5f7ad19e9848d0fc964a6013b345",
+  "kept": false,
+  "mutation": "move",
+  "reason": "only 1 symbols could be changed without breaking the copy",
+  "refused": {
+    "the project does not compile after the move": 9,
+    "the server did not move it": 9
+  },
+  "repo": "commons-cli",
+  "seed": 20261220,
+  "tests_original": {
+    "failed": 0,
+    "passed": 941,
+    "skipped": 61
+  }
+}

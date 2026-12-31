@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic__rename-unique",
+    "--tool",
+    "repowise",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:21:58+00:00",
+  "index": {
+    "output": "Indexed                 80 files \u00b7 266 symbols \u00b7 java 62%, html 15%, yaml 10%, sql 9% +3 more  \n  Documentation           42 pages built from code, not written by a model                       \n  Search                  full-text only                                                         \n  Elapsed                 14.3s                                                                  \n\n  What stood out                                                                                    \n  Health        9.2/10 Excellent                                                                    \n                src/main/java/org/springframework/samples/petclinic/owner/PetController.java is     \n                lowest at 6.9                                                                       \n                Also in the dashboard: dead code.                                                   \n\n  Connected         Claude Code, VS Code  \n  Restart both to load the repowise tools. In Claude Code, /mcp also works.                         \n  Also installed    OpenCode, GitHub Copilot CLI                         \n                    repowise agents add --target=opencode,copilot --yes  \n\n  Next              Ask your agent                                                                  \n                    \"Use Repowise to give me a tour of spring-petclinic__rename-unique: what it     \n                    does, its main modules, and where I should start reading.\"                      \n  Also              repowise serve to open the dashboard (keeps running; Ctrl+C stops it)           \n  Repo report  .repowise/reports/repo-report.html  (template, free)                                 \n  Files added: .claude/CLAUDE.md, .vscode/mcp.json, .vscode/extensions.json,                        \n  .github/copilot-instructions.md (not gitignored; --no-editor-setup skips them).                   \n\n  Health check: 5/20 lowest-health files had a bug fix in the last 6 months, 2.04x the 12% baseline.\n\n"
+  },
+  "index_seconds": 19.5,
+  "peak_memory_mb": 518,
+  "queries_sha256": "e489907a0093b4b52a3675293dab35a40fbc035f3ea67f839729c3b59707edd7",
+  "raw_published": true,
+  "raw_sha256": "9afa2dd474e3112ca0c0481ee3b3be872c17dae0d3c1c11b2db795a90fd32eac",
+  "repo": "spring-petclinic__rename-unique",
+  "started": "2026-12-30T12:21:31+00:00",
+  "tool": "repowise",
+  "wall_seconds": 26.5
+}

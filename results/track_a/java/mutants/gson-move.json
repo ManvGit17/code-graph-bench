@@ -1,0 +1,259 @@
+{
+  "broke_tests": [
+    "src/main/java/com/google/gson/FormattingStyle.java"
+  ],
+  "candidates": 84,
+  "changes": [
+    {
+      "file": [
+        "src/main/java/com/google/gson/ReflectionAccessFilter.java",
+        "src/main/java/com/google/gson/moved/ReflectionAccessFilter.java"
+      ],
+      "new": "src/main/java/com/google/gson/moved/ReflectionAccessFilter.java::ReflectionAccessFilter.check(Class)",
+      "old": "src/main/java/com/google/gson/ReflectionAccessFilter.java::ReflectionAccessFilter.check(Class)"
+    },
+    {
+      "file": [
+        "src/main/java/com/google/gson/internal/bind/TreeTypeAdapter.java",
+        "src/main/java/com/google/gson/internal/bind/moved/TreeTypeAdapter.java"
+      ],
+      "new": "src/main/java/com/google/gson/internal/bind/moved/TreeTypeAdapter.java::TreeTypeAdapter.delegate()",
+      "old": "src/main/java/com/google/gson/internal/bind/TreeTypeAdapter.java::TreeTypeAdapter.delegate()"
+    },
+    {
+      "file": [
+        "src/main/java/com/google/gson/annotations/JsonAdapter.java",
+        "src/main/java/com/google/gson/annotations/moved/JsonAdapter.java"
+      ],
+      "new": "src/main/java/com/google/gson/annotations/moved/JsonAdapter.java::JsonAdapter.value()",
+      "old": "src/main/java/com/google/gson/annotations/JsonAdapter.java::JsonAdapter.value()"
+    },
+    {
+      "file": [
+        "src/main/java/com/google/gson/reflect/TypeToken.java",
+        "src/main/java/com/google/gson/reflect/moved/TypeToken.java"
+      ],
+      "new": "src/main/java/com/google/gson/reflect/moved/TypeToken.java::TypeToken.isAssignableFrom(Type,ParameterizedType,Map)",
+      "old": "src/main/java/com/google/gson/reflect/TypeToken.java::TypeToken.isAssignableFrom(Type,ParameterizedType,Map)"
+    },
+    {
+      "file": [
+        "src/main/java/com/google/gson/FieldAttributes.java",
+        "src/main/java/com/google/gson/moved/FieldAttributes.java"
+      ],
+      "new": "src/main/java/com/google/gson/moved/FieldAttributes.java::FieldAttributes.getDeclaringClass()",
+      "old": "src/main/java/com/google/gson/FieldAttributes.java::FieldAttributes.getDeclaringClass()"
+    },
+    {
+      "file": [
+        "src/main/java/com/google/gson/InstanceCreator.java",
+        "src/main/java/com/google/gson/moved/InstanceCreator.java"
+      ],
+      "new": "src/main/java/com/google/gson/moved/InstanceCreator.java::InstanceCreator.createInstance(Type)",
+      "old": "src/main/java/com/google/gson/InstanceCreator.java::InstanceCreator.createInstance(Type)"
+    },
+    {
+      "file": [
+        "src/main/java/com/google/gson/internal/Excluder.java",
+        "src/main/java/com/google/gson/internal/moved/Excluder.java"
+      ],
+      "new": "src/main/java/com/google/gson/internal/moved/Excluder.java::Excluder.disableInnerClassSerialization()",
+      "old": "src/main/java/com/google/gson/internal/Excluder.java::Excluder.disableInnerClassSerialization()"
+    },
+    {
+      "file": [
+        "src/main/java/com/google/gson/internal/bind/JsonTreeReader.java",
+        "src/main/java/com/google/gson/internal/bind/moved/JsonTreeReader.java"
+      ],
+      "new": "src/main/java/com/google/gson/internal/bind/moved/JsonTreeReader.java::JsonTreeReader.push(Object)",
+      "old": "src/main/java/com/google/gson/internal/bind/JsonTreeReader.java::JsonTreeReader.push(Object)"
+    },
+    {
+      "file": [
+        "src/main/java/com/google/gson/internal/bind/JsonTreeWriter.java",
+        "src/main/java/com/google/gson/internal/bind/moved/JsonTreeWriter.java"
+      ],
+      "new": "src/main/java/com/google/gson/internal/bind/moved/JsonTreeWriter.java::JsonTreeWriter.peek()",
+      "old": "src/main/java/com/google/gson/internal/bind/JsonTreeWriter.java::JsonTreeWriter.peek()"
+    },
+    {
+      "file": [
+        "src/main/java/com/google/gson/internal/LinkedTreeMap.java",
+        "src/main/java/com/google/gson/internal/moved/LinkedTreeMap.java"
+      ],
+      "new": "src/main/java/com/google/gson/internal/moved/LinkedTreeMap.java::LinkedTreeMap.entrySet()",
+      "old": "src/main/java/com/google/gson/internal/LinkedTreeMap.java::LinkedTreeMap.entrySet()"
+    }
+  ],
+  "commit": "e44a74aa314719656369f5f6773fe0d358f8a8cd",
+  "kept": true,
+  "mutation": "move",
+  "queries": [
+    {
+      "end": 229,
+      "kind": "method",
+      "line": 229,
+      "name": "check",
+      "path": "src/main/java/com/google/gson/moved/ReflectionAccessFilter.java",
+      "qualname": "ReflectionAccessFilter.check",
+      "query_id": "gson-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 229,
+      "symbol": "src/main/java/com/google/gson/moved/ReflectionAccessFilter.java::ReflectionAccessFilter.check(Class)"
+    },
+    {
+      "end": 130,
+      "kind": "method",
+      "line": 122,
+      "name": "delegate",
+      "path": "src/main/java/com/google/gson/internal/bind/moved/TreeTypeAdapter.java",
+      "qualname": "TreeTypeAdapter.delegate",
+      "query_id": "gson-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 122,
+      "symbol": "src/main/java/com/google/gson/internal/bind/moved/TreeTypeAdapter.java::TreeTypeAdapter.delegate()"
+    },
+    {
+      "end": 125,
+      "kind": "method",
+      "line": 125,
+      "name": "value",
+      "path": "src/main/java/com/google/gson/annotations/moved/JsonAdapter.java",
+      "qualname": "JsonAdapter.value",
+      "query_id": "gson-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 125,
+      "symbol": "src/main/java/com/google/gson/annotations/moved/JsonAdapter.java::JsonAdapter.value()"
+    },
+    {
+      "end": 291,
+      "kind": "method",
+      "line": 244,
+      "name": "isAssignableFrom",
+      "path": "src/main/java/com/google/gson/reflect/moved/TypeToken.java",
+      "qualname": "TypeToken.isAssignableFrom",
+      "query_id": "gson-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 244,
+      "symbol": "src/main/java/com/google/gson/reflect/moved/TypeToken.java::TypeToken.isAssignableFrom(Type,ParameterizedType,Map)"
+    },
+    {
+      "end": 54,
+      "kind": "method",
+      "line": 52,
+      "name": "getDeclaringClass",
+      "path": "src/main/java/com/google/gson/moved/FieldAttributes.java",
+      "qualname": "FieldAttributes.getDeclaringClass",
+      "query_id": "gson-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 52,
+      "symbol": "src/main/java/com/google/gson/moved/FieldAttributes.java::FieldAttributes.getDeclaringClass()"
+    },
+    {
+      "end": 94,
+      "kind": "method",
+      "line": 94,
+      "name": "createInstance",
+      "path": "src/main/java/com/google/gson/moved/InstanceCreator.java",
+      "qualname": "InstanceCreator.createInstance",
+      "query_id": "gson-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 94,
+      "symbol": "src/main/java/com/google/gson/moved/InstanceCreator.java::InstanceCreator.createInstance(Type)"
+    },
+    {
+      "end": 88,
+      "kind": "method",
+      "line": 84,
+      "name": "disableInnerClassSerialization",
+      "path": "src/main/java/com/google/gson/internal/moved/Excluder.java",
+      "qualname": "Excluder.disableInnerClassSerialization",
+      "query_id": "gson-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 84,
+      "symbol": "src/main/java/com/google/gson/internal/moved/Excluder.java::Excluder.disableInnerClassSerialization()"
+    },
+    {
+      "end": 387,
+      "kind": "method",
+      "line": 379,
+      "name": "push",
+      "path": "src/main/java/com/google/gson/internal/bind/moved/JsonTreeReader.java",
+      "qualname": "JsonTreeReader.push",
+      "query_id": "gson-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 379,
+      "symbol": "src/main/java/com/google/gson/internal/bind/moved/JsonTreeReader.java::JsonTreeReader.push(Object)"
+    },
+    {
+      "end": 80,
+      "kind": "method",
+      "line": 78,
+      "name": "peek",
+      "path": "src/main/java/com/google/gson/internal/bind/moved/JsonTreeWriter.java",
+      "qualname": "JsonTreeWriter.peek",
+      "query_id": "gson-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 78,
+      "symbol": "src/main/java/com/google/gson/internal/bind/moved/JsonTreeWriter.java::JsonTreeWriter.peek()"
+    },
+    {
+      "end": 448,
+      "kind": "method",
+      "line": 442,
+      "name": "entrySet",
+      "path": "src/main/java/com/google/gson/internal/moved/LinkedTreeMap.java",
+      "qualname": "LinkedTreeMap.entrySet",
+      "query_id": "gson-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 441,
+      "symbol": "src/main/java/com/google/gson/internal/moved/LinkedTreeMap.java::LinkedTreeMap.entrySet()"
+    }
+  ],
+  "refused": {
+    "the project does not compile after the move": 12,
+    "the server did not move it": 10
+  },
+  "repo": "gson",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 4741,
+    "skipped": 21
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 4741,
+    "skipped": 21
+  }
+}

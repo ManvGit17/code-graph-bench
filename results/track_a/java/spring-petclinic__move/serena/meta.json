@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic__move",
+    "--tool",
+    "serena",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-29T16:36:04+00:00",
+  "index": {
+    "output": "Generated project with language servers {java} at D:\\cgb-data\\work\\track_a\\serena\\spring-petclinic__move\\spring-petclinic__move\\.serena\\project.yml.\nIndexing project...\nIndexing symbols in Project[root='D:\\\\cgb-data\\\\work\\\\track_a\\\\serena\\\\spring-petclinic__move\\\\spring-petclinic__move', name=spring-petclinic__move] \u2026\nWARNING 2026-12-29 22:05:19,255 solidlsp.ls_process:_notification_handler:483 - Unhandled method 'language/eventNotification'\nIndexed files per language: java=50\n\nIndexing:   0%|          | 0/50 [00:00<?, ?it/s]\nIndexing:   2%|\u258f         | 1/50 [00:01<01:10,  1.43s/it]\nIndexing:   4%|\u258d         | 2/50 [00:01<00:34,  1.40it/s]\nIndexing:   8%|\u258a         | 4/50 [00:01<00:13,  3.33it/s]\nIndexing:  14%|\u2588\u258d        | 7/50 [00:01<00:06,  6.20it/s]\nIndexing:  18%|\u2588\u258a        | 9/50 [00:02<00:05,  7.47it/s]\nIndexing:  24%|\u2588\u2588\u258d       | 12/50 [00:02<00:03,  9.72it/s]\nIndexing:  30%|\u2588\u2588\u2588       | 15/50 [00:02<00:02, 12.67it/s]\nIndexing:  36%|\u2588\u2588\u2588\u258c      | 18/50 [00:02<00:02, 14.29it/s]\nIndexing:  40%|\u2588\u2588\u2588\u2588      | 20/50 [00:02<00:02, 13.98it/s]\nIndexing:  44%|\u2588\u2588\u2588\u2588\u258d     | 22/50 [00:02<00:02, 13.62it/s]\nIndexing:  48%|\u2588\u2588\u2588\u2588\u258a     | 24/50 [00:02<00:01, 14.79it/s]\nIndexing:  52%|\u2588\u2588\u2588\u2588\u2588\u258f    | 26/50 [00:03<00:01, 15.62it/s]\nIndexing:  56%|\u2588\u2588\u2588\u2588\u2588\u258c    | 28/50 [00:03<00:01, 14.48it/s]\nIndexing:  60%|\u2588\u2588\u2588\u2588\u2588\u2588    | 30/50 [00:03<00:01, 13.86it/s]\nIndexing:  64%|\u2588\u2588\u2588\u2588\u2588\u2588\u258d   | 32/50 [00:03<00:01, 14.78it/s]\nIndexing:  68%|\u2588\u2588\u2588\u2588\u2588\u2588\u258a   | 34/50 [00:03<00:01, 15.07it/s]\nIndexing:  72%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258f  | 36/50 [00:03<00:01, 12.67it/s]\nIndexing:  78%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258a  | 39/50 [00:03<00:00, 15.60it/s]\nIndexing:  82%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258f | 41/50 [00:04<00:00, 13.74it/s]\nIndexing:  86%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c | 43/50 [00:04<00:00, 13.42it/s]\nIndexing:  90%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588 | 45/50 [00:04<00:00, 13.29it/s]\nIndexing:  94%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258d| 47/50 [00:04<00:00, 12.80it/s]\nIndexing: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 50/50 [00:04<00:00, 10.60it/s]\n"
+  },
+  "index_seconds": 39.1,
+  "peak_memory_mb": 2118,
+  "queries_sha256": "8b9cd50fce98622b6188e7fe1c6fd1259a6682a6a593bea912c10f61a08dd554",
+  "raw_published": true,
+  "raw_sha256": "a81708f7b8402ca95716d8b6a4febe96efe0494041db2f19522af64afd5d8178",
+  "repo": "spring-petclinic__move",
+  "started": "2026-12-29T16:35:02+00:00",
+  "tool": "serena",
+  "wall_seconds": 62.1
+}

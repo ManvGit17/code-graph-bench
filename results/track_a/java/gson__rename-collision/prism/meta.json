@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "gson__rename-collision",
+    "--tool",
+    "prism",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-31T07:28:22+00:00",
+  "index": {
+    "output": "no index step: `--path` indexes in memory on every query"
+  },
+  "index_seconds": 0.6,
+  "peak_memory_mb": 142,
+  "queries_sha256": "e5500a97e8abed66ab13fb12fceb856febcef5d1d1c7fd673cac3d0e86cd7149",
+  "raw_published": true,
+  "raw_sha256": "55989635cec601b01b16c09ef1e6ef23f22b25d9076c0edb94bc264241b52366",
+  "repo": "gson__rename-collision",
+  "started": "2026-12-31T07:27:20+00:00",
+  "tool": "prism",
+  "wall_seconds": 62.4
+}

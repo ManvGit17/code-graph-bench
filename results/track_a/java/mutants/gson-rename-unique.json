@@ -1,0 +1,412 @@
+{
+  "broke_tests": [],
+  "candidates": 84,
+  "changes": [
+    {
+      "new": "src/main/java/com/google/gson/GsonBuilder.java::GsonBuilder.addUserDefinedAdapters_zq0(List)",
+      "old": "src/main/java/com/google/gson/GsonBuilder.java::GsonBuilder.addUserDefinedAdapters(List)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/GsonTypes.java::GsonTypes.getGenericSupertype_zq1(Type,Class,Class)",
+      "old": "src/main/java/com/google/gson/internal/GsonTypes.java::GsonTypes.getGenericSupertype(Type,Class,Class)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/GsonTypes.java::GsonTypes.resolveTypeVariable_zq2(Type,Class,TypeVariable)",
+      "old": "src/main/java/com/google/gson/internal/GsonTypes.java::GsonTypes.resolveTypeVariable(Type,Class,TypeVariable)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/Gson.java::Gson.getDelegateAdapter_zq3(TypeAdapterFactory,TypeToken)",
+      "old": "src/main/java/com/google/gson/Gson.java::Gson.getDelegateAdapter(TypeAdapterFactory,TypeToken)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/reflect/TypeToken.java::TypeToken.isCapturingTypeVariablesForbidden_zq4()",
+      "old": "src/main/java/com/google/gson/reflect/TypeToken.java::TypeToken.isCapturingTypeVariablesForbidden()"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/LazilyParsedNumber.java::LazilyParsedNumber.isGuaranteedValidJsonNumber_zq5()",
+      "old": "src/main/java/com/google/gson/internal/LazilyParsedNumber.java::LazilyParsedNumber.isGuaranteedValidJsonNumber()"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/bind/TypeAdapters.java::TypeAdapters.atomicLongAdapter_zq6(TypeAdapter)",
+      "old": "src/main/java/com/google/gson/internal/bind/TypeAdapters.java::TypeAdapters.atomicLongAdapter(TypeAdapter)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/JsonArray.java::JsonArray.getAsSingleElement_zq7()",
+      "old": "src/main/java/com/google/gson/JsonArray.java::JsonArray.getAsSingleElement()"
+    },
+    {
+      "new": "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.consumeNonExecutePrefix_zq8()",
+      "old": "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.consumeNonExecutePrefix()"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/GsonTypes.java::GsonTypes.newParameterizedTypeWithOwner_zq9(Type,Class,Type[])",
+      "old": "src/main/java/com/google/gson/internal/GsonTypes.java::GsonTypes.newParameterizedTypeWithOwner(Type,Class,Type[])"
+    },
+    {
+      "new": "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.unexpectedTokenError_zq10(String)",
+      "old": "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.unexpectedTokenError(String)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java::ReflectionHelper.makeAccessible_zq11(AccessibleObject)",
+      "old": "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java::ReflectionHelper.makeAccessible(AccessibleObject)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java::MapTypeAdapterFactory.Adapter.readEntry_zq12(JsonReader,Map)",
+      "old": "src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java::MapTypeAdapterFactory.Adapter.readEntry(JsonReader,Map)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.syntaxError_zq13(String)",
+      "old": "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.syntaxError(String)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/TypeAdapter.java::TypeAdapter.fromJsonTree_zq14(JsonElement)",
+      "old": "src/main/java/com/google/gson/TypeAdapter.java::TypeAdapter.fromJsonTree(JsonElement)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/FormattingStyle.java::FormattingStyle.usesSpaceAfterSeparators_zq15()",
+      "old": "src/main/java/com/google/gson/FormattingStyle.java::FormattingStyle.usesSpaceAfterSeparators()"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/bind/ReflectiveTypeAdapterFactory.java::ReflectiveTypeAdapterFactory.createBoundField_zq16(Gson,Field,Method,String,TypeToken,boolean,boolean)",
+      "old": "src/main/java/com/google/gson/internal/bind/ReflectiveTypeAdapterFactory.java::ReflectiveTypeAdapterFactory.createBoundField(Gson,Field,Method,String,TypeToken,boolean,boolean)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/ReflectionAccessFilterHelper.java::ReflectionAccessFilterHelper.getFilterResult_zq17(List,Class)",
+      "old": "src/main/java/com/google/gson/internal/ReflectionAccessFilterHelper.java::ReflectionAccessFilterHelper.getFilterResult(List,Class)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/ConstructorConstructor.java::ConstructorConstructor.checkInstantiable_zq18(Class)",
+      "old": "src/main/java/com/google/gson/internal/ConstructorConstructor.java::ConstructorConstructor.checkInstantiable(Class)"
+    },
+    {
+      "new": "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java::ReflectionHelper.getInaccessibleTroubleshootingSuffix_zq19(Exception)",
+      "old": "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java::ReflectionHelper.getInaccessibleTroubleshootingSuffix(Exception)"
+    }
+  ],
+  "commit": "e44a74aa314719656369f5f6773fe0d358f8a8cd",
+  "kept": true,
+  "mutation": "rename-unique",
+  "queries": [
+    {
+      "end": 1039,
+      "kind": "method",
+      "line": 1026,
+      "name": "addUserDefinedAdapters_zq0",
+      "path": "src/main/java/com/google/gson/GsonBuilder.java",
+      "qualname": "GsonBuilder.addUserDefinedAdapters_zq0",
+      "query_id": "gson-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 1026,
+      "symbol": "src/main/java/com/google/gson/GsonBuilder.java::GsonBuilder.addUserDefinedAdapters_zq0(List)"
+    },
+    {
+      "end": 269,
+      "kind": "method",
+      "line": 237,
+      "name": "getGenericSupertype_zq1",
+      "path": "src/main/java/com/google/gson/internal/GsonTypes.java",
+      "qualname": "GsonTypes.getGenericSupertype_zq1",
+      "query_id": "gson-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 237,
+      "symbol": "src/main/java/com/google/gson/internal/GsonTypes.java::GsonTypes.getGenericSupertype_zq1(Type,Class,Class)"
+    },
+    {
+      "end": 470,
+      "kind": "method",
+      "line": 454,
+      "name": "resolveTypeVariable_zq2",
+      "path": "src/main/java/com/google/gson/internal/GsonTypes.java",
+      "qualname": "GsonTypes.resolveTypeVariable_zq2",
+      "query_id": "gson-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 454,
+      "symbol": "src/main/java/com/google/gson/internal/GsonTypes.java::GsonTypes.resolveTypeVariable_zq2(Type,Class,TypeVariable)"
+    },
+    {
+      "end": 503,
+      "kind": "method",
+      "line": 472,
+      "name": "getDelegateAdapter_zq3",
+      "path": "src/main/java/com/google/gson/Gson.java",
+      "qualname": "Gson.getDelegateAdapter_zq3",
+      "query_id": "gson-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 472,
+      "symbol": "src/main/java/com/google/gson/Gson.java::Gson.getDelegateAdapter_zq3(TypeAdapterFactory,TypeToken)"
+    },
+    {
+      "end": 89,
+      "kind": "method",
+      "line": 87,
+      "name": "isCapturingTypeVariablesForbidden_zq4",
+      "path": "src/main/java/com/google/gson/reflect/TypeToken.java",
+      "qualname": "TypeToken.isCapturingTypeVariablesForbidden_zq4",
+      "query_id": "gson-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 87,
+      "symbol": "src/main/java/com/google/gson/reflect/TypeToken.java::TypeToken.isCapturingTypeVariablesForbidden_zq4()"
+    },
+    {
+      "end": 51,
+      "kind": "method",
+      "line": 49,
+      "name": "isGuaranteedValidJsonNumber_zq5",
+      "path": "src/main/java/com/google/gson/internal/LazilyParsedNumber.java",
+      "qualname": "LazilyParsedNumber.isGuaranteedValidJsonNumber_zq5",
+      "query_id": "gson-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 49,
+      "symbol": "src/main/java/com/google/gson/internal/LazilyParsedNumber.java::LazilyParsedNumber.isGuaranteedValidJsonNumber_zq5()"
+    },
+    {
+      "end": 330,
+      "kind": "method",
+      "line": 316,
+      "name": "atomicLongAdapter_zq6",
+      "path": "src/main/java/com/google/gson/internal/bind/TypeAdapters.java",
+      "qualname": "TypeAdapters.atomicLongAdapter_zq6",
+      "query_id": "gson-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 316,
+      "symbol": "src/main/java/com/google/gson/internal/bind/TypeAdapters.java::TypeAdapters.atomicLongAdapter_zq6(TypeAdapter)"
+    },
+    {
+      "end": 241,
+      "kind": "method",
+      "line": 235,
+      "name": "getAsSingleElement_zq7",
+      "path": "src/main/java/com/google/gson/JsonArray.java",
+      "qualname": "JsonArray.getAsSingleElement_zq7",
+      "query_id": "gson-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 235,
+      "symbol": "src/main/java/com/google/gson/JsonArray.java::JsonArray.getAsSingleElement_zq7()"
+    },
+    {
+      "end": 2018,
+      "kind": "method",
+      "line": 1997,
+      "name": "consumeNonExecutePrefix_zq8",
+      "path": "src/main/java/com/google/gson/stream/JsonReader.java",
+      "qualname": "JsonReader.consumeNonExecutePrefix_zq8",
+      "query_id": "gson-08",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 1997,
+      "symbol": "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.consumeNonExecutePrefix_zq8()"
+    },
+    {
+      "end": 59,
+      "kind": "method",
+      "line": 56,
+      "name": "newParameterizedTypeWithOwner_zq9",
+      "path": "src/main/java/com/google/gson/internal/GsonTypes.java",
+      "qualname": "GsonTypes.newParameterizedTypeWithOwner_zq9",
+      "query_id": "gson-09",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 56,
+      "symbol": "src/main/java/com/google/gson/internal/GsonTypes.java::GsonTypes.newParameterizedTypeWithOwner_zq9(Type,Class,Type[])"
+    },
+    {
+      "end": 1994,
+      "kind": "method",
+      "line": 1982,
+      "name": "unexpectedTokenError_zq10",
+      "path": "src/main/java/com/google/gson/stream/JsonReader.java",
+      "qualname": "JsonReader.unexpectedTokenError_zq10",
+      "query_id": "gson-10",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 1982,
+      "symbol": "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.unexpectedTokenError_zq10(String)"
+    },
+    {
+      "end": 79,
+      "kind": "method",
+      "line": 66,
+      "name": "makeAccessible_zq11",
+      "path": "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java",
+      "qualname": "ReflectionHelper.makeAccessible_zq11",
+      "query_id": "gson-11",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 66,
+      "symbol": "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java::ReflectionHelper.makeAccessible_zq11(AccessibleObject)"
+    },
+    {
+      "end": 231,
+      "kind": "method",
+      "line": 204,
+      "name": "readEntry_zq12",
+      "path": "src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java",
+      "qualname": "MapTypeAdapterFactory.Adapter.readEntry_zq12",
+      "query_id": "gson-12",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 204,
+      "symbol": "src/main/java/com/google/gson/internal/bind/MapTypeAdapterFactory.java::MapTypeAdapterFactory.Adapter.readEntry_zq12(JsonReader,Map)"
+    },
+    {
+      "end": 1980,
+      "kind": "method",
+      "line": 1977,
+      "name": "syntaxError_zq13",
+      "path": "src/main/java/com/google/gson/stream/JsonReader.java",
+      "qualname": "JsonReader.syntaxError_zq13",
+      "query_id": "gson-13",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 1977,
+      "symbol": "src/main/java/com/google/gson/stream/JsonReader.java::JsonReader.syntaxError_zq13(String)"
+    },
+    {
+      "end": 249,
+      "kind": "method",
+      "line": 242,
+      "name": "fromJsonTree_zq14",
+      "path": "src/main/java/com/google/gson/TypeAdapter.java",
+      "qualname": "TypeAdapter.fromJsonTree_zq14",
+      "query_id": "gson-14",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 242,
+      "symbol": "src/main/java/com/google/gson/TypeAdapter.java::TypeAdapter.fromJsonTree_zq14(JsonElement)"
+    },
+    {
+      "end": 155,
+      "kind": "method",
+      "line": 153,
+      "name": "usesSpaceAfterSeparators_zq15",
+      "path": "src/main/java/com/google/gson/FormattingStyle.java",
+      "qualname": "FormattingStyle.usesSpaceAfterSeparators_zq15",
+      "query_id": "gson-15",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 153,
+      "symbol": "src/main/java/com/google/gson/FormattingStyle.java::FormattingStyle.usesSpaceAfterSeparators_zq15()"
+    },
+    {
+      "end": 310,
+      "kind": "method",
+      "line": 181,
+      "name": "createBoundField_zq16",
+      "path": "src/main/java/com/google/gson/internal/bind/ReflectiveTypeAdapterFactory.java",
+      "qualname": "ReflectiveTypeAdapterFactory.createBoundField_zq16",
+      "query_id": "gson-16",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 181,
+      "symbol": "src/main/java/com/google/gson/internal/bind/ReflectiveTypeAdapterFactory.java::ReflectiveTypeAdapterFactory.createBoundField_zq16(Gson,Field,Method,String,TypeToken,boolean,boolean)"
+    },
+    {
+      "end": 73,
+      "kind": "method",
+      "line": 64,
+      "name": "getFilterResult_zq17",
+      "path": "src/main/java/com/google/gson/internal/ReflectionAccessFilterHelper.java",
+      "qualname": "ReflectionAccessFilterHelper.getFilterResult_zq17",
+      "query_id": "gson-17",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 64,
+      "symbol": "src/main/java/com/google/gson/internal/ReflectionAccessFilterHelper.java::ReflectionAccessFilterHelper.getFilterResult_zq17(List,Class)"
+    },
+    {
+      "end": 89,
+      "kind": "method",
+      "line": 66,
+      "name": "checkInstantiable_zq18",
+      "path": "src/main/java/com/google/gson/internal/ConstructorConstructor.java",
+      "qualname": "ConstructorConstructor.checkInstantiable_zq18",
+      "query_id": "gson-18",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 66,
+      "symbol": "src/main/java/com/google/gson/internal/ConstructorConstructor.java::ConstructorConstructor.checkInstantiable_zq18(Class)"
+    },
+    {
+      "end": 57,
+      "kind": "method",
+      "line": 46,
+      "name": "getInaccessibleTroubleshootingSuffix_zq19",
+      "path": "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java",
+      "qualname": "ReflectionHelper.getInaccessibleTroubleshootingSuffix_zq19",
+      "query_id": "gson-19",
+      "questions": [
+        "callers"
+      ],
+      "repo": "gson",
+      "start": 46,
+      "symbol": "src/main/java/com/google/gson/internal/reflect/ReflectionHelper.java::ReflectionHelper.getInaccessibleTroubleshootingSuffix_zq19(Exception)"
+    }
+  ],
+  "refused": {
+    "a constructor": 2,
+    "a framework may call it": 4,
+    "it overrides a library's method": 1,
+    "its bean property is named in a string or a template": 2,
+    "its name is defined in more than one place": 44,
+    "its name is in a string or a config file": 3,
+    "the old name is still used in": 4
+  },
+  "repo": "gson",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 4741,
+    "skipped": 21
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 4741,
+    "skipped": 21
+  }
+}

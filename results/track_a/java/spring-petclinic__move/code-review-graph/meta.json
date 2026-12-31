@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic__move",
+    "--tool",
+    "code-review-graph",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-29T16:34:56+00:00",
+  "index": {
+    "output": "Full build: 83 files, 649 nodes, 4286 edges (postprocess=full)\nNext: code-review-graph detect-changes --brief, or ask your assistant \"Review my changes\".\nINFO: Created graph database (schema v15).\nINFO: Progress: 83/83 files parsed\nINFO: Spring DI resolver: resolved 88 CALLS edges in 50 Java files\nINFO: AOP resolver: no @Aspect classes found, skipping\nINFO: Temporal resolver: no Workflow/ActivityInterface nodes, skipping\nINFO: FTS index rebuilt: 649 rows indexed\nINFO: Tip: pip install \"code-review-graph[communities]\" for finer communities (grouping by file for now).\n"
+  },
+  "index_seconds": 3.0,
+  "peak_memory_mb": 159,
+  "queries_sha256": "8b9cd50fce98622b6188e7fe1c6fd1259a6682a6a593bea912c10f61a08dd554",
+  "raw_published": true,
+  "raw_sha256": "a7c6f7f64cdb2449c3fd5a25e6f15bd2b8a90c987457fc0d968b4a1ec1d714b5",
+  "repo": "spring-petclinic__move",
+  "started": "2026-12-29T16:34:49+00:00",
+  "tool": "code-review-graph",
+  "wall_seconds": 6.5
+}

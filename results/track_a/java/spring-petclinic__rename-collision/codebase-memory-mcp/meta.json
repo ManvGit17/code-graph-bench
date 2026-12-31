@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic__rename-collision",
+    "--tool",
+    "codebase-memory-mcp",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T12:16:12+00:00",
+  "index": {
+    "output": "{\"project\":\"D-cgb-data-work-track_a-codebase-memory-mcp-spring-petclinic__rename-collision-spring-petclinic__rename-collision\",\"excluded\":{\"dirs\":[\".git\"],\"count\":1,\"truncated\":false},\"not_indexed_files_count\":13,\"not_indexed_files\":{\"files\":[{\"path\":\"src/main/resources/static/resources/images/favicon.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"src/main/resources/static/resources/images/pets.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"src/main/resources/static/resources/images/spring-logo-dataflow-mobile.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"src/main/resources/static/resources/images/spring-logo-dataflow.png\",\"reason\":\"ignored-suffix\"},{\"path\":\"src/main/resources/static/resources/images/spring-logo.svg\",\"reason\":\"ignored-suffix\"}],\"count\":13,\"truncated\":true,\"note\":\"Excluded by design (gitignore/.cbmignore/skip-lists); examples only \u2014 full list in 'logfile'.\"},\"skipped_count\":0,\"unresolved_calls_count\":24,\"logfile\":\"D:/cgb-data/cbm-private/cache/logs/D-cgb-data-work-track_a-codebase-memory-mcp-spring-petclinic__rename-collision-spring-petclinic__rename-collision-1798632964.log\",\"parse_partial_count\":5,\"parse_partial\":{\"files\":[{\"path\":\"gradlew\",\"error_ranges\":\"178-178\"},{\"path\":\"src/main/resources/db/h2/schema.sql\",\"error_ranges\":\"1-1,2-2,3-3,4-4,5-5,6-6,7-7,11-11,18-18,31-31,37-37,39-39,39-43,47-47,48-48,48-52,59-59\"},{\"path\":\"src/main/resources/db/mysql/user.sql\",\"error_ranges\":\"4-4,5-9,9-9,11-11\"},{\"path\":\"src/main/resources/db/postgres/data.sql\",\"error_ranges\":\"1-1,2-2,3-3,4-4,5-5,6-6,8-8,9-9,10-10,12-12,13-13,14-14,15-15,16-16,18-18,19-19,20-20,21-21,22-22,23-23,25-25,26-26,27-27,28-28,29-29,30-30,31-31,32-32,33-33,34-34,36-36,37-37,38-38,39-39,40-40,41-41,42-42,43-43,44-44,45-45,46-46,47-47,48-48,50-50,51-51,52-52,53-53\"},{\"path\":\"src/main/resources/db/postgres/schema.sql\",\"error_ranges\":\"2-2,9-9,21-21,27-27,37-37,48-48\"}],\"count\":5,\"truncated\":false,\"note\":\"Indexed, but constructs in these line ranges may be missing (best-effort signal); examples only \u2014 full lis"
+  },
+  "index_seconds": 19.9,
+  "peak_memory_mb": 52,
+  "queries_sha256": "92e8f5eb568c84e0cb20ef34e26480890c5562086068a536dc4b96434d5bb2c1",
+  "raw_published": true,
+  "raw_sha256": "b8f9a672787e3f0ede56ce417331fddaf851e442edc829e1f4b2adce234ed019",
+  "repo": "spring-petclinic__rename-collision",
+  "started": "2026-12-30T12:15:51+00:00",
+  "tool": "codebase-memory-mcp",
+  "wall_seconds": 20.5
+}

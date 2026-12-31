@@ -1,0 +1,189 @@
+{
+  "broke_tests": [
+    "src/main/java/org/springframework/samples/petclinic/owner/OwnerRepository.java::OwnerRepository.findByLastNameStartingWith(String,Pageable)"
+  ],
+  "candidates": 50,
+  "changes": [
+    {
+      "new": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java::VetController.getPets(int)",
+      "old": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java::VetController.findPaginated(int)"
+    },
+    {
+      "new": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::PetController.getVisits(DataIntegrityViolationException)",
+      "old": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::PetController.isDuplicatePetNameViolation(DataIntegrityViolationException)"
+    },
+    {
+      "new": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java::CacheConfiguration.getSpecialties()",
+      "old": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java::CacheConfiguration.cacheConfiguration()"
+    },
+    {
+      "new": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java::OwnerController.setTelephone(int,String)",
+      "old": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java::OwnerController.findPaginatedForOwnersLastName(int,String)"
+    },
+    {
+      "new": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java::Owner.cacheConfiguration(Pet)",
+      "old": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java::Owner.addPet(Pet)"
+    },
+    {
+      "new": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java::Vet.processUpdateForm(Specialty)",
+      "old": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java::Vet.addSpecialty(Specialty)"
+    },
+    {
+      "new": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java::Vet.initPetBinder()",
+      "old": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java::Vet.getSpecialtiesInternal()"
+    },
+    {
+      "new": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::PetController.findPaginated(Owner,Pet)",
+      "old": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::PetController.updatePetDetails(Owner,Pet)"
+    }
+  ],
+  "commit": "500158f732419217507c7656904b8e6aa1bcc0d6",
+  "kept": true,
+  "key_check": {
+    "edges": 299,
+    "only_extracted_again": [],
+    "only_mapped": []
+  },
+  "mutation": "rename-collision",
+  "queries": [
+    {
+      "end": 70,
+      "kind": "method",
+      "line": 65,
+      "name": "getPets",
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java",
+      "qualname": "VetController.getPets",
+      "query_id": "spring-petclinic-00",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 65,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/vet/VetController.java::VetController.getPets(int)"
+    },
+    {
+      "end": 205,
+      "kind": "method",
+      "line": 202,
+      "name": "getVisits",
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "qualname": "PetController.getVisits",
+      "query_id": "spring-petclinic-01",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 202,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::PetController.getVisits(DataIntegrityViolationException)"
+    },
+    {
+      "end": 51,
+      "kind": "method",
+      "line": 49,
+      "name": "getSpecialties",
+      "path": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java",
+      "qualname": "CacheConfiguration.getSpecialties",
+      "query_id": "spring-petclinic-02",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 49,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/system/CacheConfiguration.java::CacheConfiguration.getSpecialties()"
+    },
+    {
+      "end": 146,
+      "kind": "method",
+      "line": 141,
+      "name": "setTelephone",
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java",
+      "qualname": "OwnerController.setTelephone",
+      "query_id": "spring-petclinic-03",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 141,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/owner/OwnerController.java::OwnerController.setTelephone(int,String)"
+    },
+    {
+      "end": 113,
+      "kind": "method",
+      "line": 100,
+      "name": "cacheConfiguration",
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java",
+      "qualname": "Owner.cacheConfiguration",
+      "query_id": "spring-petclinic-04",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 100,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/owner/Owner.java::Owner.cacheConfiguration(Pet)"
+    },
+    {
+      "end": 72,
+      "kind": "method",
+      "line": 70,
+      "name": "processUpdateForm",
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "qualname": "Vet.processUpdateForm",
+      "query_id": "spring-petclinic-05",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 70,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java::Vet.processUpdateForm(Specialty)"
+    },
+    {
+      "end": 57,
+      "kind": "method",
+      "line": 52,
+      "name": "initPetBinder",
+      "path": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java",
+      "qualname": "Vet.initPetBinder",
+      "query_id": "spring-petclinic-06",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 52,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/vet/Vet.java::Vet.initPetBinder()"
+    },
+    {
+      "end": 200,
+      "kind": "method",
+      "line": 186,
+      "name": "findPaginated",
+      "path": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java",
+      "qualname": "PetController.findPaginated",
+      "query_id": "spring-petclinic-07",
+      "questions": [
+        "callers"
+      ],
+      "repo": "spring-petclinic",
+      "start": 186,
+      "symbol": "src/main/java/org/springframework/samples/petclinic/owner/PetController.java::PetController.findPaginated(Owner,Pet)"
+    }
+  ],
+  "refused": {
+    "a framework may call it": 4,
+    "it overrides a library's method": 3,
+    "its bean property is named in a string or a template": 22,
+    "its name is defined in more than one place": 11,
+    "the server refused the rename": 1
+  },
+  "repo": "spring-petclinic",
+  "seed": 20261220,
+  "tests_mutant": {
+    "failed": 0,
+    "passed": 77,
+    "skipped": 0
+  },
+  "tests_original": {
+    "failed": 0,
+    "passed": 77,
+    "skipped": 0
+  }
+}
