@@ -1,0 +1,26 @@
+{
+  "command": [
+    "D:\\cgb-data\\venvs\\fixture\\Scripts\\python.exe",
+    "D:\\gh-code-graph-bench\\track_a\\run.py",
+    "--one",
+    "--repo",
+    "spring-petclinic",
+    "--tool",
+    "prism",
+    "--lang",
+    "java"
+  ],
+  "finished": "2026-12-30T14:52:28+00:00",
+  "index": {
+    "output": "no index step: `--path` indexes in memory on every query"
+  },
+  "index_seconds": 0.5,
+  "peak_memory_mb": 70,
+  "queries_sha256": "00a64705c1281b6fdbddc5961333a53393e543001baf851dc81220892a50dc30",
+  "raw_published": true,
+  "raw_sha256": "8c9734ae0e9bd316a500b39fd1e1b0a43d36ab4d0eb22f7d8600a04dcb9c4936",
+  "repo": "spring-petclinic",
+  "started": "2026-12-30T14:44:51+00:00",
+  "tool": "prism",
+  "wall_seconds": 456.5
+}

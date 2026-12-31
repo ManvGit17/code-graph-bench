@@ -46,7 +46,7 @@ Where not said, the rules are Python's (`track-a.md`) and TypeScript's.
 - **A class or a file as a caller.** Tools have no name for a field initialiser or `static {}` block: they give the class, or the file. When the key has a call from an initialiser there, such an answer means that initialiser and is scored apart, like Python's module-level code. When it has none, the answer is wrong.
 - **A method of an anonymous or local class** (`Excluder$1.read`, `GsonTest$1Helper.run`) is read as a caller as the code around it, which is where the key puts its calls. `truth/java/ListFolded.java` lists them by Java's own numbering; all 139 such names GitNexus printed for gson and commons-cli are in the list. As a callee it is finer than the key's symbols, and set aside.
 - **Known limit:** GitNexus names a nested class without its outer class. Where one file has several of the same name (`Factory` in two gson test files), its answer fits more than one symbol and counts as wrong: 46 entries.
-- **codebase-memory-mcp and memory.** It sets its indexer's memory limit from the memory free at the time. With little free on 2026-12-26 it chose its minimum (512 MB), and its indexer crashed on gson on all its own retries. That is the machine's state as much as the tool, so the cell is run once more with memory free, and whatever it does then is reported.
+- **codebase-memory-mcp and memory.** It sets its indexer's memory limit from the memory free at the time. With little free on 2026-12-26 it chose its minimum (512 MB), and its indexer crashed on gson on all its own retries. That is the machine's state as much as the tool, so the cell was to be run once more with memory free, and whatever it did then reported. On 2026-12-30, with 5 GB free, it indexed gson and answered all 398 questions. That run is the one scored.
 - **Implementations are neutral**, as in TypeScript. The pairs come from JDT LS's "go to implementation" (`overrides.jsonl`), not from the key.
 - **`C.<init>(...)`** is treated as Python's `C.__init__`.
 - **Two rules for the runtime key only,** fixed on 2026-12-28 before any Java runtime score was seen:
@@ -54,7 +54,7 @@ Where not said, the rules are Python's (`track-a.md`) and TypeScript's.
   - A method with no body (an interface's or an abstract one) never runs: a lambda, a proxy or a mock does. The key does not judge it, as a callee or as the symbol asked about. That removes 14 of the 312 symbols.
 - **Scored apart:** `reference` edges, with decorators (none in Java), module code and via-external edges.
 - **Tools read the key's root** without `target/`: the whole clone, or gson's `gson/` module (decision 2).
-- prism supports Java. Serena is not scored against this key: it is LSP-backed, and its Java score waits for runtime truth (Part 4).
+- prism supports Java. Serena is never scored against the static key: it is LSP-backed. It is scored against the runtime key.
 
 ## How static truth is extracted
 
@@ -99,6 +99,8 @@ Tools are treated the same way: an override of an expected callee is neutral, ne
 ## Known misses
 
 **Hand-check (2026-12-24):** 25 symbols, drawn with seed 20261224 (`truth/java/handcheck_symbols.csv`). Their callers were listed from the source without looking at the key (`truth/java/handcheck.csv`, 88 callers of 13 symbols; the other 12 have none). The key had 87 of the 88, and nothing wrong. The one it missed led to the Java level fix above: `out.value(value ? 1 : 0)` in `OverrideCoreTypeAdaptersTest`, inside an anonymous class written with `<>`. After the fix the key has all 88 (table under Results, regenerated after every key run). Because the fix was found with this sample, its 88/88 is not an independent test of the fix; the drop in unresolved call sites (591 to 38) is the wider evidence.
+
+The user re-checked 5 of the 25 on 2026-12-31. As for Python, this was not blind: the user was given the listed callers with their file and line, and a search command, and said whether the lists were right. It is weaker evidence than a second independent list.
 
 Points the hand-check had to settle, decided by the rules above:
 - `JsonWriter.value(long)` is the target for an `int` argument too (`writer.value(1)`): Java widens `int` to `long` before it considers `float`, `double` or boxing. On a `JsonTreeWriter` variable, the call names `JsonTreeWriter.value(long)`, a different symbol. `writer.name("A").value(1)` names `JsonWriter.value(long)`, because `name()` returns `JsonWriter`.
@@ -161,7 +163,7 @@ Hand-check of 25 symbols (their callers), with 95% Wilson intervals. 0 of the 25
 | --- | --- | --- | --- | --- | --- |
 | static | 88 | 1.00 [0.96, 1.00] (88/88) | 1.00 [0.96, 1.00] (88/88) | 1.00 [0.96, 1.00] (88/88) | 1.00 (13 symbols) |
 
-User re-check: 0 of 5 done; agreed on n/a.
+User re-check: 5 of 5 done; agreed on 1.00 [0.57, 1.00] (5/5).
 <!-- generated: end -->
 
 ## Running it
