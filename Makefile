@@ -8,11 +8,12 @@ RUN = PYTHONUTF8=1 PYTHONDONTWRITEBYTECODE=1 $(PY)
 track-a:
 	set -e; for language in $(LANGS); do $(RUN) track_a/table.py $$language; done
 	$(if $(filter python,$(LANGS)),$(RUN) track_a/classify.py)
-	$(if $(filter python,$(LANGS)),$(RUN) track_a/invariance.py)
+	set -e; for language in $(LANGS); do $(RUN) track_a/invariance.py $$language; done
 	$(if $(filter typescript,$(LANGS)),$(RUN) track_a/calibrate_hono.py)
 	$(if $(filter typescript,$(LANGS)),$(RUN) track_a/classify_lines.py typescript)
 	$(if $(filter java,$(LANGS)),$(RUN) track_a/classify_lines.py java)
 	$(if $(filter java,$(LANGS)),$(RUN) track_a/calibrate_petclinic.py)
+	$(if $(filter all,$(LANG)),$(RUN) track_a/serena_notes.py)
 	$(if $(filter all,$(LANG)),$(RUN) track_a/summary.py)
 
 test:

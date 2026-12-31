@@ -4,7 +4,7 @@
     python track_a/run.py --repo requests --tool all --rerun    a second run, kept apart
     python track_a/run.py --repo requests --tool all --reparse  re-read stored raw output only
     python track_a/run.py --repo fixture --tool all             a smoke test on fixture/python
-    python track_a/run.py --repo requests --tool all --mutants  the mutant copies (mutate.py)
+    python track_a/run.py --repo requests --tool all --mutants  the mutant copies (mutate.py, mutate_lines.py)
     python track_a/run.py --lang typescript --repo zustand --tool all
     python track_a/run.py --lang java --repo commons-cli --tool all
 
@@ -76,6 +76,18 @@ def queries_hash(repo):
     return None if repo == FIXTURE else hashlib.sha256(file.read_bytes()).hexdigest()
 
 
+def restart_if_changed(repo, out):
+    """The questions about a mutant are numbered, so a copy that was made again reuses the numbers
+    of the old one: its old answers must go."""
+    asked = hashlib.sha256(json.dumps(queries_for(repo), sort_keys=True).encode()).hexdigest()
+    note = out / "asked.txt"
+    if note.exists() and note.read_text(encoding="utf-8") != asked:
+        print("  the mutant has changed: starting over")
+        remove(out)
+    out.mkdir(parents=True, exist_ok=True)
+    note.write_text(asked, encoding="utf-8")
+
+
 def queries_for(repo):
     if "__" in repo:
         return json.loads(mutant_record(repo).read_text(encoding="utf-8"))["queries"]
@@ -95,11 +107,18 @@ def queries_for(repo):
     return rows
 
 
+# hono's tests cannot load Node's `stream` module from a folder whose path is exactly 49 characters
+# long (48 and 50 work), which this copy's would be. The cause is in its test tool, not in the copy.
+MUTANT_FOLDERS = {"hono-rename-unique": "hono-rename-unique-copy"}
+
+
 def source_of(repo):
     if repo == FIXTURE:
         return base.PROJECT / "fixture" / LANGUAGE
     if "__" in repo:
-        return common.DATA / "mutants" / "python" / repo.replace("__", "-")
+        name = repo.replace("__", "-")
+        copy = common.DATA / "mutants" / LANGUAGE / MUTANT_FOLDERS.get(name, name)
+        return copy / pipeline.load_corpus(LANGUAGE)[repo.split("__")[0]].get("root", "")
     if LANGUAGE == "java":  # the clone, or the one module the key covers
         return java_static.source_root(pipeline.load_corpus(LANGUAGE)[repo])
     return pipeline.clone_dir(LANGUAGE, pipeline.load_corpus(LANGUAGE)[repo])
@@ -199,7 +218,8 @@ def remove(path):
         os.chmod(name, stat.S_IWRITE)  # git's object files are read-only
         function(name)
     if path.exists():
-        shutil.rmtree(path, onexc=writable)
+        # The prefix lifts Windows' limit of 260 characters: Serena's Java server has longer paths.
+        shutil.rmtree(("\\\\?\\" if os.name == "nt" else "") + str(path.resolve()), onexc=writable)
 
 
 def fresh_copy(repo, tool):
@@ -208,8 +228,13 @@ def fresh_copy(repo, tool):
     remove(root)
     (root / "work").mkdir(parents=True)
     copy = root / repo
-    # Without installed dependencies, as for Python, where the clone holds none.
-    shutil.copytree(source_of(repo), copy, ignore=shutil.ignore_patterns("__pycache__", "node_modules", "target"))
+    # Without installed dependencies, as for Python, where the clone holds none. The Eclipse files
+    # are what our own Java key step (JDT LS) left in the clones; Serena's Java server reads them.
+    shutil.copytree(source_of(repo), copy, ignore=shutil.ignore_patterns(
+        "__pycache__", "node_modules", "target", ".classpath", ".project", ".settings", "replay_pid*.log"))
+    parent = source_of(repo).parent / "pom.xml"
+    if LANGUAGE == "java" and parent.exists():  # gson is one module; Maven reads its parent's file
+        shutil.copy(parent, root / "pom.xml")
     env = base.environment(tool, root / "home")
     return copy, root / "work", env
 
@@ -249,6 +274,8 @@ def run_cell(repo, tool, args):
     out = folder(repo, tool, args)
     if args.force:
         remove(out)
+    if "__" in repo:
+        restart_if_changed(repo, out)
     (out / "raw").mkdir(parents=True, exist_ok=True)
     modules = symbols_by_file(source_of(repo))
     queries = [whole_span(q, modules) for q in queries_for(repo)]
@@ -322,17 +349,21 @@ def run_cell(repo, tool, args):
 
 
 def mutant_cells(repos, tools):
-    """Every kept mutant x tool, except where the tool was stopped on the untouched repo."""
+    """Every kept mutant x tool, except where the tool has nothing on the untouched repo to compare with."""
     cells = []
     for repo in repos:
         records = sorted((PUBLISHED / "mutants").glob(f"{repo}-*.json"))
         if not records:
-            raise SystemExit(f"no mutants for {repo}: run track_a\\mutate.ps1 -Repo {repo} first")
+            print(f"[track_a] no mutants for {repo}: run track_a\\mutate.ps1 -Lang {LANGUAGE} -Repo {repo} first")
         for path in records:
             record = json.loads(path.read_text(encoding="utf-8"))
             for tool in tools:
                 meta = PUBLISHED / repo / tool / "meta.json"
-                if meta.exists() and "stopped" in json.loads(meta.read_text(encoding="utf-8")):
+                if not ADAPTERS[tool].supports_in(LANGUAGE):
+                    continue
+                if not meta.exists():
+                    print(f"[track_a] {repo} x {tool}: no result on the untouched repo, not asked")
+                elif "stopped" in json.loads(meta.read_text(encoding="utf-8")):
                     print(f"[track_a] {repo} x {tool}: stopped on the untouched repo, not asked")
                 elif record["kept"]:
                     cells.append((f"{repo}__{record['mutation']}", tool))

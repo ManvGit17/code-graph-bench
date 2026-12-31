@@ -65,13 +65,19 @@ def outcomes(reports):
     return found
 
 
-def run_tests(root, java_options=None):
+# These run only where Docker is up, and then start databases in it. The truth was recorded with
+# Docker off, where they skip themselves.
+NEEDS_DOCKER = {"spring-petclinic": ("MySqlIntegrationTests", "PostgresIntegrationTests")}
+
+
+def run_tests(root, java_options=None, offline=False, left_out=(), options=()):
     """One `mvn test`. The untraced run may download the JUnit runner Maven needs; the traced
     run is offline, so both use the same files."""
     reports = root / "target" / "surefire-reports"
     shutil.rmtree(reports, ignore_errors=True)
     command = [str(java_envs.MAVEN), "-B", "-s", str(java_static.MAVEN_SETTINGS),
-               *(["-o"] if java_options else []), "test"]
+               *(["-o"] if java_options or offline else []),
+               *(["-Dtest=" + ",".join(f"!{name}" for name in left_out)] if left_out else []), *options, "test"]
     env = {**os.environ, "MAVEN_OPTS": "-Xmx1g"}
     env.pop("JAVA_TOOL_OPTIONS", None)
     if java_options:
